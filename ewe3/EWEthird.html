@@ -1,0 +1,39 @@
+{{ extends 'global/Page.html' }}
+{{ block title }}
+<p><b>Part 2: Survey</b></p>
+{{ endblock }}
+
+{{ block content }}
+
+<p>Over the <b>next decades</b>, how do you think that the number or severity of the following will change in your
+    community?</p>
+
+<table class="table table-striped">
+    <tr>
+        <th>
+        </th>
+        <th><br>Will decrease</th>
+        <th><br>Will stay about the same</th>
+        <th><br>Will increase</th>
+        <th><br>Don't know</th>
+    </tr>
+    {{ for field in form }}
+    <tr>
+        <th>{{ field.label }}</th>
+        {{ for option in field }}
+        <td>{{ option }}</td>
+        {{ endfor }}
+    </tr>
+    {{ endfor }}
+</table>
+
+{{ next_button }}
+
+<script>
+    // workaround needed until wtforms #615 is published
+    for (let option of document.querySelectorAll('input[type=radio]')) {
+        option.required = 'required';
+    }
+</script>
+
+{{ endblock }}

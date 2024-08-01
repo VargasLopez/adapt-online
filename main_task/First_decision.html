@@ -1,0 +1,22 @@
+{{ extends 'global/Page.html' }}
+{{ block title }}
+<p><b>Part 1: Your decision</b></p>
+{{ endblock }}
+
+{{ block content }}
+
+<p><h4>We now ask you to make your actual, pay-off relevant decision</h4></p>
+
+<p><b>Remember</b></p>
+<p>
+    1. Adaptation Option B reduces the probability of losing your endowment at a <b>significantly lower</b> cost
+    to you than Adaptation Option A.
+</p>
+<p>
+    2. If you decide on Adaptation Option B, the donation to <b>{{ participant.charity }}</b> will not happen.
+</p>
+{{formfields}}
+
+{{ next_button }}
+
+{{ endblock }}

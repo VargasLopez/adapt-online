@@ -1,0 +1,21 @@
+{{ extends 'global/Page.html' }}
+{{ block title }}
+<p><b>Part 2: Survey</b></p>
+{{ endblock }}
+
+{{ block content }}
+
+<p>
+  Did this task trigger any <b>memory of an Extreme Weather Event experience</b>?
+  <br><br>If so, we would appreciate if you share the experience with us
+  (i.e., what type of event, when was this, did it happen to you, etc.)
+</p>
+
+<p>
+  <textarea class="form-control" rows="7" id="id_comment" name="comment"></textarea>
+{% formfield_errors 'comment' %}
+</p>
+
+{{ next_button }}
+
+{{ endblock }}

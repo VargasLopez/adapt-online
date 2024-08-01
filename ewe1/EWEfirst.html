@@ -1,0 +1,75 @@
+{% extends 'global/Page.html' %}
+{% block title %}
+<p><b>Part 2: Survey</b></p>
+{% endblock %}
+
+{% block content %}
+
+<p>Below are some of the impacts of Extreme Weather Events. Have they affected you in the past? <em>Please select
+    all that apply for each row.</em></p>
+
+<form method="post" id="my_form">
+    <table class="table table-striped">
+        <tr>
+            <th></th>
+            <th><br>Affected <br> me</th>
+            <th><br>Affected <br>people that<br> I know</th>
+            <th><br>Not affected<br>in any way</th>
+            <th><br>Don't know</th>
+        </tr>
+        {% for field in form %}
+        <tr>
+            <th>{{ field.label }}</th>
+            <td>
+                <input type="checkbox" name="{{ field.name }}" value="1">
+            </td>
+            <td>
+                <input type="checkbox" name="{{ field.name }}" value="2">
+            </td>
+            <td>
+                <input type="checkbox" name="{{ field.name }}" value="3">
+            </td>
+            <td>
+                <input type="checkbox" name="{{ field.name }}" value="4">
+            </td>
+        </tr>
+        {% endfor %}
+    </table>
+</form>
+
+{{ formfield_errors 'q1' }}
+{{ formfield_errors 'q2' }}
+{{ formfield_errors 'q3' }}
+{{ formfield_errors 'q4' }}
+{{ formfield_errors 'q5' }}
+{{ formfield_errors 'q6' }}
+
+{{ next_button }}
+
+<script>
+    // workaround needed until wtforms #615 is published
+    for (let option of document.querySelectorAll('input[type=radio]')) {
+        option.required = 'required';
+    }
+</script>
+
+{% endblock %}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

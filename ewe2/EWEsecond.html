@@ -1,0 +1,39 @@
+{{ extends 'global/Page.html' }}
+{{ block title }}
+<p><b>Part 2: Survey</b></p>
+{{ endblock }}
+
+{{ block content }}
+
+<p>Have there been less, about the same, or more of each of the following in your community since you live there?</p>
+
+<table class="table table-striped">
+    <tr>
+        <th>
+        </th>
+        <th><br>Less</th>
+        <th><br>About the same</th>
+        <th><br>More</th>
+        <th><br>Don't know</th>
+        <th><br>Doesn't apply</th>
+    </tr>
+    {{ for field in form }}
+    <tr>
+        <th>{{ field.label }}</th>
+        {{ for option in field }}
+        <td>{{ option }}</td>
+        {{ endfor }}
+    </tr>
+    {{ endfor }}
+</table>
+
+{{ next_button }}
+
+<script>
+    // workaround needed until wtforms #615 is published
+    for (let option of document.querySelectorAll('input[type=radio]')) {
+        option.required = 'required';
+    }
+</script>
+
+{{ endblock }}

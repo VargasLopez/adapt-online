@@ -1,0 +1,47 @@
+{{ extends 'global/Page.html' }}
+{{ block title }}
+Thank you for participating in this study!
+{{ endblock }}
+
+{{ block content }}
+
+<div class="panel panel-default" style="margin-bottom:10px">
+    <div class="panel-body">
+        </p>
+        <p><em>
+            If you have questions regarding this study, you may contact:
+            <a href="experimente@umwelt.uni-hannover.de">experimente@umwelt.uni-hannover.de</a>.
+        </em>
+        </p>
+
+        <p>
+            In the following space, you can share with us if you experienced technical difficulties while
+            answering our study. Similarly, if you'd like to give us some feedback, please do.
+        </p>
+
+        <p>
+          <textarea class="form-control" rows="3" id="id_commenttech" name="commenttech"></textarea>
+        {% formfield_errors 'commenttech' %}
+        </p>
+
+        <p>
+            <b>Click next to finish your participation and to be re-directed back to Prolific.</b>
+        </p>
+
+        {{ next_button }}
+
+        <p><br></p>
+
+        <h4>
+            If you or someone you know is in crisis
+        </h4>
+
+        <p>
+            Text SHARE or APOYO to 741741 to connect with a volunteer
+            Crisis Counselor, Free, 24/7, in English and Spanish.
+        </p>
+
+    </div>
+</div>
+
+{{ endblock }}

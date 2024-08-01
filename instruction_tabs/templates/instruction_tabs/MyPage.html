@@ -1,0 +1,372 @@
+{% extends "global/Page.html" %}
+{% load otree static %}
+
+{% block title %}
+{% endblock %}
+
+{% block styles %}
+    <link rel="stylesheet" type="text/css" href="{% static 'instruction_tabs/carousel.css' %}">
+{% endblock %}
+
+{% block content %}
+
+    <!-- Tabs on top of page -->
+    <ul class="nav nav-tabs fixed-top navbar-light bg-light justify-content-center" id="myTab" role="tablist">
+        <li class="nav-item tab_header">
+            <a class="nav-link active tab_element" id="part1-tab" href="#part1" role="tab"
+               aria-controls="part1"
+               onclick="topFunction()">Remember</a>
+        </li>
+
+        <li class="nav-item tab_header">
+            <a class="nav-link tab_element" id="part2-tab" href="#part2" role="tab"
+               aria-controls="part2"
+               onclick="topFunction()">Scenario description</a>
+        </li>
+
+        <li class="nav-item tab_header">
+            <a class="nav-link tab_element" id="part3-tab" href="#part3" role="tab"
+               aria-controls="part3"
+               onclick="topFunction()">Your decisions</a>
+        </li>
+
+        <li class="nav-item tab_header">
+            <a class="nav-link tab_element" id="part4-tab" href="#part4" role="tab"
+               aria-controls="part4"
+               onclick="topFunction()">Testing your decision</a>
+        </li>
+
+        <li class="nav-item tab_header">
+            <a class="nav-link tab_element" id="part5-tab" href="#part5" role="tab"
+               aria-controls="part5"
+               onclick="topFunction()">The outcome</a>
+        </li>
+
+    </ul>
+
+    <div class="tab-content" id="myTabContent">
+
+        <!-- Tab 1 content -->
+        <div class="customInstructions tab-pane show active" id="part1" role="tabpanel" aria-labelledby="part1-tab">
+            <div class="card-header bg-transparent mainheader">
+                <h3>Remember</h3>
+            </div>
+            <p></p>
+            <ul>
+                <li>
+                    Your payment for participating in this study consists of a 1.3 USD participation fee that
+                    you are guaranteed to get.
+                </li>
+                <p></p>
+                <li>
+                    As well as a bonus payment between 0 USD and 1.0 USD that you can get depending on your decisions.
+                </li>
+                <p></p>
+                <li>
+                    For every completed submission, we will <u>also</u> donate 0.6 USD to a charity of your choice.
+                </li>
+                <p></p>
+                <li>
+                    During the study, we use points instead of USD with the exchange rate of 1 USD = 100 points.
+                </li>
+            </ul>
+
+            <button onclick="topFunction()" type="button" class="nexttab btn-primary btn next">Next</button>
+        </div>
+
+
+        <!-- Tab 2 content -->
+        <div class="tab-pane" id="part2" role="tabpane2" aria-labelledby="part2-tab">
+            <div class="card-header bg-transparent mainheader">
+                <h3>Scenario description</h3>
+            </div>
+            <p></p>
+            <ul>
+                <li>
+                    Imagine living in a place prone to being severely affected by Extreme Weather Events (i.e.,
+                    hurricanes, floods, wildfires, etc.) on a regular basis. When these Extreme Weather Events occur,
+                    they cause major losses to people. There are some adaptation strategies that can be used to reduce
+                    the likelihood of significant losses. Nevertheless, loss is inevitable when someone is hit by an
+                    Extreme Weather Event.
+                </li>
+                <p></p>
+                <li>
+                    In this task, the probability of experiencing a loss by the Extreme Weather Event is 70%.
+                    This likelihood corresponds to a draw from an urn with 10 balls, where 7 of these balls are blue.
+                    If a blue ball is drawn, you get hit by the Extreme Weather Event.
+                </li>
+            </ul>
+                <div class="text-center">
+                    <img src="{{ static 'urn.jpg' }}"height="125"width="125"/>
+                </div>
+            <ul>
+                <p></p>
+                <li>
+                    You have an initial endowment of 100 points. If you get hit by the Extreme Weather
+                    Event, you lose your endowment entirely.
+                </li>
+            </ul>
+
+            <button onclick="topFunction()" type="button" class="prevtab btn-primary btn back">Back</button>
+            <button type="button" class="nexttab btn-primary btn next">Next</button>
+        </div>
+
+
+        <!-- Tab content 3 -->
+        <div class="tab-pane" id="part3" role="tabpane3" aria-labelledby="part3-tab">
+            <div class="card-header bg-transparent mainheader">
+                <h3>Your decisions</h3>
+            </div>
+            <p></p>
+            <ul>
+                <li>
+                    You must decide if and how much to invest in adaptation to reduce the risk of losing your
+                    endowment to the Extreme Weather Event. Each point invested in adaptation will reduce the
+                    likelihood of losing your endowment.
+                </li>
+                <p></p>
+                <li>
+                    First you can decide between two adaptation options: <b>Option A</b> and <b>Option B</b>.
+                    <ul>
+                        <li>
+                            <b>Option B</b> reduces the probability of losing your endowment at a
+                            <b>significantly lower cost to you</b> than Option A. Option B, however, has the
+                            consequence that <b>the donation to the charity will not happen</b> after you submit your
+                            answers.
+                        </li>
+                        <li>
+                            You can also decide not to invest in any Option. In this case, the probability of losing
+                            your endowment to the Extreme Weather Event remains at 70%.
+                        </li>
+                    </ul>
+                </li>
+                <p></p>
+                <li>
+                    Second, if you decide on an adaptation option, you will decide in a next step how many points
+                    from your endowment to invest in the chosen option. <b>By investing points, you can reduce the
+                    probability of experiencing losing your endowment all the way down to zero</b>.
+                    <ul>
+                        <li>
+                            With <b>Option A</b>, you need to invest <b>80 points</b> to reduce the <b>probability of
+                            experiencing losing your endowment</b> to zero.
+                        </li>
+                        <li>
+                            With <b>Option B</b>, you need to invest <b>60 points</b> to reduce the <b>probability of
+                            experiencing losing your endowment</b> to zero.
+                        </li>
+                    </ul>
+                </li>
+                <p></p>
+                <li>
+                    On the next page, you will be able to test how different investments reduce the risk of
+                    experiencing a loss through an Extreme Weather Event.
+                </li>
+            </ul>
+
+            <button onclick="topFunction()" type="button" class="prevtab btn-primary btn back">Back</button>
+            <button type="button" class="nexttab btn-primary btn next">Next</button>
+
+        </div>
+
+        <!-- Tab 4 content -->
+        <div class="tab-pane" id="part4" role="tabpane4" aria-labelledby="part4-tab">
+            <div class="card-header bg-transparent mainheader">
+                <h3>Testing your decisions</h3>
+            </div>
+            <p></p>
+                <style>
+                    .mgslider-wrapper {
+                        border-spacing: 10px;
+                    }
+                    .mgslider-limit {
+                        width: 10%;
+                        min-width: 75px;
+                        height: 40px;
+                        margin: 100px;
+                        text-align: center;
+                        background: #eee;
+                        border: 1px solid #888;
+                    }
+                    .mgslider-limit, .mgslider-value {
+                        font-variant-numeric: tabular-nums;
+                    }
+                    .mgslider-before {
+                        height: 16px;
+                        width: 100%;
+                        background: #1e5bff;
+                    }
+                    .mgslider-feedback {
+                        -webkit-user-select: none;
+                        -ms-user-select: none;
+                        user-select: none;
+                        display: none;
+                    }
+                    .collapsible {
+                        background-color: #1e5bff;
+                        color: white;
+                        cursor: pointer;
+                        padding: 20px;
+                        width: 100%;
+                        border: none;
+                        text-align: center;
+                        outline: none;
+                        font-size: 17px;
+                    }
+
+                    .collapsible:hover {
+                        background-color: steelblue;
+                        color: white;
+                    }
+
+                    .content {
+                        padding: 0 15px;
+                        display: none;
+                        overflow: hidden;
+                        background-color: #f1f1f1;
+                    }
+                </style>
+
+            <p>Click on both Adaptation Options to see how your decision will look like in each case.</p>
+            <p style="margin-bottom:0.8cm;"></p>
+
+        <div>
+            <button type="button" class="collapsible" onclick="liveSend('clicked-button-a')">Adaptation Option A</button>
+            <div class="content">
+                <p>Now click on the blue bar to reveal the slider and choose how many points to invest.</p>
+                    <div id="sliders_here1">
+                    </div>
+                    <p style="margin-bottom:0.5cm;"></p>
+                    <p id="custom_feedback1"></p>
+            </div>
+        </div>
+
+            <p style="margin-bottom:1cm;"></p>
+
+        <div>
+            <button type="button" class="collapsible" onclick="liveSend('clicked-button-b')">Adaptation Option B</button>
+            <div class="content">
+                <p>Now click on the blue bar to reveal the slider and choose how many points to invest.</p>
+                    <div id="sliders_here2">
+                    </div>
+                    <p style="margin-bottom:0.5cm;"></p>
+                    <p id="custom_feedback2"></p>
+            </div>
+        </div>
+
+            <script src="{{ static 'mgslider.js' }}"></script>
+
+            <script>
+                $(document).ready(function() {
+                    slider1 = new mgslider("TestOpA", 1, 80, 1);
+                    slider1.print(document.getElementById("sliders_here1"));
+                    slider1.hook = function(slider, value) {
+                        document.getElementById("custom_feedback1").innerHTML =
+                            `<b>Your decision: Invest ` + value + ` points</b> and <b>reduce the probability</b> of
+                            a loss from 70% <b>to ` + Math.round(100 * (0.7 - (0.00875 * value))) + `%.</b>`;
+                    }
+                    slider2 = new mgslider("TestOpB", 1, 60, 1);
+                    slider2.print(document.getElementById("sliders_here2"));
+                    slider2.hook = function(slider, value) {
+                        document.getElementById("custom_feedback2").innerHTML =
+                            `<b>Your decision: Invest ` + value + ` points</b> and <b>reduce the probability</b> of
+                            a loss from 70% <b>to ` + Math.round(100 * (0.7 - (0.011585 * value))) + `%.</b>` +
+                            `<p><br>However, with Adaptation Option B, the <b>donation to the charity will not be
+                            realized</b>.</p>`;
+                    }
+                });
+            </script>
+
+            <script>
+              var coll = document.getElementsByClassName("collapsible");
+              var clickCounts = Array.from({ length: coll.length }, () => 0); // Initialize click counts
+
+              for (var i = 0; i < coll.length; i++) {
+                coll[i].addEventListener("click", function() {
+                  // Close all other collapsibles
+                  for (var j = 0; j < coll.length; j++) {
+                    if (coll[j] !== this) {
+                      coll[j].classList.remove("active");
+                      coll[j].nextElementSibling.style.display = "none";
+                    }
+                  }
+
+                  this.classList.toggle("active");
+                  var content = this.nextElementSibling;
+                  if (content.style.display === "block") {
+                    content.style.display = "none";
+                  } else {
+                    content.style.display = "block";
+                  }
+
+                  // Increase click count for this button
+                  var index = Array.from(coll).indexOf(this);
+                  clickCounts[index]++;
+                });
+              }
+            </script>
+
+            <button onclick="topFunction()" type="button" class="prevtab btn-primary btn back">Back</button>
+            <button type="button" class="nexttab btn-primary btn next">Next</button>
+
+        </div>
+
+        <!-- Tab 5 content -->
+        <div class="tab-pane" id="part5" role="tabpane5" aria-labelledby="part5-tab">
+            <div class="card-header bg-transparent mainheader">
+                <h3>The outcome</h3>
+            </div>
+            <p></p>
+            <p>
+                After having decided which Adaptation Option you prefer and how many points to invest, you will
+                learn the results.
+            </p>
+            <ul>
+                <li>
+                    If you got hit by the random Extreme Weather Event, you lose your entire endowment.
+                </li>
+                <li>
+                    If you did not get hit by the Extreme Weather Event, you receive as a bonus payment your
+                    endowment minus the invested amount.
+                </li>
+            </ul>
+
+            <div>
+                We will ask you a few quiz questions on the following page to ensure your understanding.
+                <span class="text-decoration-underline">You have two attempts to answer each question correctly.
+                Only if you pass you are eligible to continue with the study.</span>
+            </div>
+
+            <p></p>
+
+            <div>
+                After clicking "I understand", you cannot return to the current task description pages.
+            </div>
+
+            <button onclick="topFunction()" type="button" class="prevtab btn-primary btn back">Back</button>
+            <button onclick="submit()" class="nexttab btn-primary btn next">I understand</button>
+        </div>
+
+    </div>
+
+{% endblock %}
+
+
+{% block scripts %}
+    <script src="{% static 'instruction_tabs/carousel.js' %}"></script>
+
+    <script type="text/javascript">
+        $(document).ready(function() {
+            if (location.hash) {
+                $("a[href='" + location.hash + "']").tab("show");
+            }
+            $(document.body).on("click", "a[data-toggle='tab']", function(event) {
+                location.hash = this.getAttribute("href");
+            });
+        });
+        $(window).on("popstate", function() {
+            var anchor = location.hash || $("a[data-toggle='tab']").first().attr("href");
+            $("a[href='" + anchor + "']").tab("show");
+        });
+    </script>
+
+{% endblock %}

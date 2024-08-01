@@ -1,0 +1,50 @@
+{{ extends 'global/Page.html' }}
+{{ block title }}
+<p><b>Your decision results</b></p>
+{{ endblock }}
+
+{{ block content }}
+
+<p>
+    After completing the survey, we will now determine the outcome of the first task by drawing a random lottery.
+</p>
+<p>
+    You had an endowment of <b>{{ C.ENDOWMENT }}</b> points and decided for <b>{{ participant.first_dec }}</b> with
+    an investment of <b>{{ participant.use_b }}</b> points.
+</p>
+
+    {{ if participant.hit == 1 }}
+
+    <p>
+        According to the random result of the Urn, <b>you were hit by an Extreme Weather Event and lost your
+        endowment</b>. Therefore, your <b>bonus is 0 USD</b>.
+    </p>
+    <p>
+        However, your <b>participation fee of 1.3 USD</b> will be transferred immediately.
+    </p>
+    <p>
+        Given your decision to adapt using Option B, <b>we won't donate 0.6 USD to {{ participant.charity }}</b>.
+    </p>
+
+    {{ else }}
+
+    <p>
+        According to the random result of the Urn, <b>you were not hit by an Extreme Weather Event</b> and get to
+        keep your endowment minus the amount you invested.
+    </p>
+    <p>
+        Therefore, <b>your bonus</b> converted to dollars <b>is {{ participant.bonus_b }} USD</b>. We will transfer
+        this amount using the bonus system within three weeks.
+    </p>
+    <p>
+        Your <b>participation fee of 1.3 USD</b> will be transferred immediately.
+    </p>
+    <p>
+        Given your decision to adapt using Option B, <b>we won't donate 0.6 USD to {{ participant.charity}}</b>.
+    </p>
+
+    {{ endif }}
+
+{{ next_button }}
+
+{{ endblock }}

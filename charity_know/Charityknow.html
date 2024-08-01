@@ -1,0 +1,16 @@
+{{ extends 'global/Page.html' }}
+{{ block title }}
+<p><b>Part 2: Survey</b></p>
+{{ endblock }}
+
+{{ block content }}
+
+<p>
+    The charity you chose is <b>{{ participant.charity }}</b>.
+</p>
+
+{{ formfields }}
+
+{{ next_button }}
+
+{{ endblock }}

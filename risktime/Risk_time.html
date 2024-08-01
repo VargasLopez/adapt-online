@@ -1,0 +1,38 @@
+{{ extends 'global/Page.html' }}
+{{ block title }}
+<p><b>Part 2: Survey</b></p>
+{{ endblock }}
+
+{{ block content }}
+
+<p>
+    How willing are you to take risks in general?
+</p>
+
+<p style="margin: 0.5cm">
+    0 (not at all willing) &nbsp;
+    {{ for choice in form.risk }}
+        {{ choice }}
+    {{ endfor }}
+    &nbsp; 10 (very willing)
+</p>
+
+<p style="margin: 1.5cm;"></p>
+
+<p>
+    Are you generally an impatient person, or someone who always shows great patience?
+</p>
+
+<p style="margin: 0.5cm">
+    0 (very impatient) &nbsp;
+    {{ for choice in form.time }}
+        {{ choice }}
+    {{ endfor }}
+    &nbsp; 10 (very patient)
+</p>
+
+<p style="margin: 1cm"></p>
+
+{{ next_button }}
+
+{{ endblock }}

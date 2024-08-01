@@ -1,0 +1,119 @@
+{{ extends 'global/Page.html' }}
+{{ block title }}
+<p><b>Part 1: Charity Selection</b></p>
+{{ endblock }}
+
+{{ block content }}
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+
+<style>
+    * {
+      box-sizing: border-box;
+    }
+
+    .column {
+      float: left;
+      width: 33.33%;
+      padding: 30px; /* Adjust padding to fit the text better */
+      position: relative;
+      text-align: center; /* Center the contents within the column */
+    }
+
+    .w3-dropdown-hover {
+      position: relative;
+      width: 100%;
+    }
+
+    .w3-dropdown-hover img {
+      width: 100%;
+      height: auto; /* Ensure the image maintains its aspect ratio */
+      display: block;
+    }
+
+    .w3-dropdown-content {
+      position: absolute;
+      bottom: 0;
+      background: rgba(0, 0, 0, 0.7); /* Semi-transparent background for better readability */
+      color: white;
+      width: 100%;
+      text-align: center;
+      padding: 10px; /* Adjust padding to ensure the text fits within the image */
+      box-sizing: border-box;
+    }
+
+    .radio-container {
+      margin-top: 10px;
+    }
+</style>
+
+<p>
+    Before deciding on the adaptation option, you need to choose the charity to which we will donate 0.6 USD
+    for your participation from the following alternatives.
+</p>
+
+<p>
+    You can move the mouse over each image to learn more about the charities.
+</p>
+
+<div class="row">
+    <div class="column">
+        <div class="w3-dropdown-hover">
+            <img src="{{ static 'wwf.jpg' }}" class="w3-hover-opacity">
+            <div class="w3-dropdown-content">
+                <p>
+                    WWF, the World Wide Fund for Nature, is an international NGO dedicated to conserving nature and
+                    reducing humanity's ecological footprint through research, advocacy, and practical solutions.
+                </p>
+            </div>
+        </div>
+        <div class="radio-container">
+            <label>
+                <input type="radio" name="charity" value="WWF" required> WWF
+            </label>
+        </div>
+    </div>
+
+    <div class="column">
+        <div class="w3-dropdown-hover">
+            <img src="{{ static '350.jpg' }}" class="w3-hover-opacity">
+            <div class="w3-dropdown-content">
+                <p>
+                    350.org is a global climate movement focused on reducing carbon dioxide in the atmosphere to 350
+                    parts per million, considered the safe upper limit. They advocate for climate action through
+                    grassroots organizing, campaigns, and public engagement.
+                </p>
+            </div>
+        </div>
+        <div class="radio-container">
+            <label>
+                <input type="radio" name="charity" value="350" required> 350.org
+            </label>
+        </div>
+    </div>
+
+    <div class="column">
+        <div class="w3-dropdown-hover">
+            <img src="{{ static 'climfou.jpg' }}" class="w3-hover-opacity">
+            <div class="w3-dropdown-content">
+                <p>
+                    The Climate Foundation is a non-profit organization dedicated to developing and deploying
+                    sustainable technologies to address climate change impacts, focusing on ocean-based solutions
+                    like seaweed farming and marine permaculture.
+                </p>
+            </div>
+        </div>
+        <div class="radio-container">
+            <label>
+                <input type="radio" name="charity" value="Climate Foundation" required> Climate Foundation
+            </label>
+        </div>
+    </div>
+</div>
+
+<br>
+
+{{ next_button }}
+
+{{ endblock }}

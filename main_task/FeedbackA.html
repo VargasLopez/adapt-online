@@ -1,0 +1,20 @@
+{{ extends 'global/Page.html' }}
+{{ block title }}
+<p><b>Part 1: Feedback</b></p>
+{{ endblock }}
+
+{{ block content }}
+
+<p>
+    You have now finalized part 1. You decided on <b>{{ player.first_dec }}</b> and invested <b>{{ player.use_a }}</b>
+    points.
+</p>
+
+<p>
+    Before the final outcome of the task is drawn and your earnings are determined, we ask you to answer a short
+    survey.
+</p>
+
+{{ next_button }}
+
+{{ endblock }}

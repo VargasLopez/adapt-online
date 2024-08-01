@@ -1,0 +1,66 @@
+{{ extends 'global/Page.html' }}
+{{ block title }}
+<p><b>Informed Consent Letter</b></p>
+{{ endblock }}
+
+{{ block content }}
+
+<input type="hidden" name="is_mobile" id="is_mobile">
+
+<p><b>Procedures</b></p>
+<p>
+    This study consists of two parts. In the first part, you will make decisions that will have implications for your
+    final payments. In the second part, you will answer questions about yourself.
+</p>
+<p><b>Participation</b></p>
+<p>
+    Participation in this research study is entirely voluntary. You have the right to withdraw at any time or refuse
+    to participate without jeopardy to future participation in other studies conducted by us.
+</p>
+<p><b>Confidentiality</b></p>
+<p>
+    In this study, <span class="text-decoration-underline">we collect anonymous data exclusively</span>. Your ProlificID
+    will be used as an anonymous identifier to make the payments for participation in the study. The data without the
+    ProlificIDs will be analysed and made available in open science repositories after the study's conclusion.
+</p>
+<p><b>Payment</b></p>
+<p>
+    Your payment for participating in this study consists of a 1.3 USD participation fee that you are guaranteed to
+    get, as well as a bonus payment between 0 USD and 1.0 USD that you can get depending on your decisions. We estimate that
+    your participation will be of a maximum of 10 minutes.
+</p>
+<p>
+    Your payment for participating in the study will be sent to you shortly after completing the task. Your bonus will
+    be paid using the bonus system within three weeks.
+</p>
+<p>
+    Be aware that <span class="text-decoration-underline">if you exit the experiment before its conclusion,
+            you will not be eligible for payment</span>.
+</p>
+<p><b>Questions about the research project</b></p>
+<p>
+    If you have questions regarding this study, you may contact:
+    <a href="experimente@umwelt.uni-hannover.de">experimente@umwelt.uni-hannover.de</a>.
+</p>
+<p><b>Consent</b></p>
+
+{{ formfield 'consent' }}
+
+{{ next_button }}
+
+<script>
+    function isMobile() {
+        const toMatch = [
+            /Android/i,
+            /iPhone/i,
+            /iPad/i,
+        ];
+
+        return toMatch.some((item) => navigator.userAgent.match(item));
+    }
+
+    forminputs.is_mobile.value = isMobile() ? 1 : 0;
+
+</script>
+
+{{ endblock }}
