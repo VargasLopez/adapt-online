@@ -1,0 +1,39 @@
+{{ extends 'global/Page.html' }}
+{{ block title }}
+<p><b>Part 1: Exercise</b></p>
+{{ endblock }}
+
+{{ block content }}
+
+    {% if participant.recall == 'C' %}
+        <p>
+            Before deciding on the adaptation option, we would like you to take a moment to remember what you did in
+            the week before this experiment. Think back to a usual day from last week. What comes to mind?
+            Use those memories to recount your day in a brief paragraph.
+        </p>
+    {% elif participant.recall == 'T1' %}
+        <p>
+            Before deciding on the adaptation option, can you remember a time when your day was affected by an
+            Extreme Weather Event? What do you recall? Please share your memory in a brief paragraph. If possible, focus
+            on the negative things that happened.
+        </p>
+    {% else %}
+        <p>
+            Before deciding on the adaptation option, do you remember a particular day during the COVID-19 pandemic
+            that stands out because it affected you notably? Describe this day in a brief paragraph. If possible, focus
+            on the negative things that happened.
+        </p>
+    {% endif %}
+
+<p>
+    Remember, there's no pressure to be perfect in your writing. The focus here is on your personal experiences.
+</p>
+
+<p>
+  <textarea class="form-control" rows="7" id="id_comment" name="reflection"></textarea>
+  {% formfield_errors 'reflection' %}
+</p>
+
+{{ next_button }}
+
+{{ endblock }}

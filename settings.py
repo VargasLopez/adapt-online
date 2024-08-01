@@ -2,8 +2,8 @@ SESSION_CONFIG_DEFAULTS = dict(real_world_currency_per_point=0.01, participation
 SESSION_CONFIGS = [
     dict(name='prolific_first',
          num_demo_participants=20,
-         app_sequence=['consent', 'instruction_tabs', 'comp_test', 'charity',
-                       'main_task', 'risktime', 'ewe1', 'ewe2', 'ewe3', 'ewe4', 'panas',
+         app_sequence=['consent', 'instruction_tabs', 'comp_test', 'charity_recall',
+                       'main_task', 'panas', 'risktime', 'ewe1', 'ewe2', 'ewe3',
                        'charity_know', 'demographics', 'payment_info'],
          completionlink='https://app.prolific.com/submissions/complete?cc=C43R0RNG',
          ),
@@ -12,7 +12,7 @@ LANGUAGE_CODE = 'en'
 REAL_WORLD_CURRENCY_CODE = 'USD'
 USE_POINTS = False
 DEMO_PAGE_INTRO_HTML = ''
-PARTICIPANT_FIELDS = ['consent', 'charity',
+PARTICIPANT_FIELDS = ['consent', 'charity', 'recall',
                       'first_dec', 'use_a', 'use_b', 'use', 'hit',
                       'bonus', 'bonus_a', 'bonus_b', 'bonus_c']
 SESSION_FIELDS = []
