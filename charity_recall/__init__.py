@@ -70,13 +70,28 @@ class Recall(Page):
     form_model = 'player'
     form_fields = ['reflection']
 
-    def error_message(self, values):
+    def error_message(player, values):
         reflection_text = values['reflection'].strip()
+
+        # Store the user's input in player.temp_reflection so it can be restored
+        player.participant.vars['temp_reflection'] = reflection_text
 
         if not reflection_text:
             return 'Please write a reflection before proceeding to the next page.'
 
-        if len(reflection_text) < 50:  # Set the minimum character count here
+        if len(reflection_text) < 50:
             return 'Your reflection is too short. Please write at least 2 sentences before proceeding.'
+
+    def vars_for_template(player: Player):
+        # Use the stored reflection if it exists
+        return {
+            'previous_input': player.participant.vars.get('temp_reflection', '')
+        }
+
+    @staticmethod
+    def before_next_page(player: Player, timeout_happened):
+        # Clear the temporary storage since the user is moving forward
+        if 'temp_reflection' in player.participant.vars:
+            del player.participant.vars['temp_reflection']
 
 page_sequence = [Charity_selection, Recall]
