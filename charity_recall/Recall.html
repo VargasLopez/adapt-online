@@ -7,21 +7,27 @@
 
     {% if participant.recall == 'C' %}
         <p>
-            Before deciding on the adaptation option, we would like you to take a moment to remember what you did in
-            the week before this experiment. Think back to a usual day from last week. What comes to mind?
-            Use those memories to recount your day in a brief paragraph.
+            Before deciding on the adaptation option, we would like you to carefully answer the following question.
+            Take a moment to remember what you did a week ago.
+            What comes to mind?
+            Think back to a usual day from last week.
+            Focus on any specific event you would like to share in a brief paragraph.
         </p>
     {% elif participant.recall == 'T1' %}
         <p>
-            Before deciding on the adaptation option, can you remember a time when your day was affected by an
-            Extreme Weather Event? What do you recall? Please share your memory in a brief paragraph. If possible, focus
-            on the negative things that happened.
+            Before deciding on the adaptation option, we would like you to carefully answer the following question.
+            Take a moment to remember a time when your day was affected notably by an Extreme Weather Event.
+            What comes to mind?
+            If possible, focus on the negative things that happened.
+            Please share what you remember in a brief paragraph.
         </p>
     {% else %}
         <p>
-            Before deciding on the adaptation option, do you remember a particular day during the COVID-19 pandemic
-            that stands out because it affected you notably? Describe this day in a brief paragraph. If possible, focus
-            on the negative things that happened.
+            Before deciding on the adaptation option, we would like you to carefully answer the following question.
+            Take a moment to remember a time during the COVID-19 pandemic that stands out because it affected you notably.
+            What comes to mind?
+            If possible, focus on the negative things that happened.
+            Please share what you remember in a brief paragraph.
         </p>
     {% endif %}
 

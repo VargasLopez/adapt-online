@@ -77,6 +77,6 @@ class Recall(Page):
             return 'Please write a reflection before proceeding to the next page.'
 
         if len(reflection_text) < 50:  # Set the minimum character count here
-            return 'Your reflection is too short. Please write at least 50 characters (2-3 sentences) before proceeding.'
+            return 'Your reflection is too short. Please write at least 2 sentences before proceeding.'
 
 page_sequence = [Charity_selection, Recall]
