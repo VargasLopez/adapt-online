@@ -4,11 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="Treatments, a little better">
+    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="Recall activities without deleting if no characters are met at first.">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/charity_recall/Recall.html" beforeDir="false" afterPath="$PROJECT_DIR$/charity_recall/Recall.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/charity_recall/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/charity_recall/__init__.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/db.sqlite3" beforeDir="false" afterPath="$PROJECT_DIR$/db.sqlite3" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ewe4/EWEOpen.html" beforeDir="false" afterPath="$PROJECT_DIR$/well_being/PWB.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ewe4/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/well_being/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/settings.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -20,6 +21,9 @@
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GithubDefaultAccount">
+    <option name="defaultAccountId" value="f9e4eb64-5d06-4fe7-bd5d-41c5b0c478b1" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 7
@@ -105,7 +109,15 @@
       <option name="project" value="LOCAL" />
       <updated>1723719466900</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="Recall activities without deleting if no characters are met at first.">
+      <option name="closed" value="true" />
+      <created>1723720596420</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1723720596420</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -114,6 +126,7 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Better treatments" />
     <MESSAGE value="Treatments, a little better" />
-    <option name="LAST_COMMIT_MESSAGE" value="Treatments, a little better" />
+    <MESSAGE value="Recall activities without deleting if no characters are met at first." />
+    <option name="LAST_COMMIT_MESSAGE" value="Recall activities without deleting if no characters are met at first." />
   </component>
 </project>
