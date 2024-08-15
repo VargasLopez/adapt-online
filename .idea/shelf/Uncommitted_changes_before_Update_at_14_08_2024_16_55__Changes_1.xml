@@ -1,0 +1,9 @@
+<changelist name="Uncommitted_changes_before_Update_at_14_08_2024_16_55_[Changes]1" date="1723647386113" recycled="true" deleted="true">
+  <option name="PATH" value="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_14_08_2024_16_55_[Changes]1/shelved.patch" />
+  <option name="DESCRIPTION" value="Uncommitted changes before Update at 14.08.2024 16:55 [Changes]" />
+  <binary>
+    <option name="BEFORE_PATH" value="db.sqlite3" />
+    <option name="AFTER_PATH" value="db.sqlite3" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_14_08_2024_16_55_[Changes]1/db.sqlite3" />
+  </binary>
+</changelist>
