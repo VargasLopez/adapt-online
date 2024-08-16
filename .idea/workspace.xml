@@ -4,11 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="Details.">
-      <change beforePath="$PROJECT_DIR$/.idea/adapt-online.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/adapt-online.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="python versions issue">
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/db.sqlite3" beforeDir="false" afterPath="$PROJECT_DIR$/db.sqlite3" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -93,7 +91,7 @@
       <workItem from="1723711640993" duration="2554000" />
       <workItem from="1723728073384" duration="329000" />
       <workItem from="1723792085420" duration="1132000" />
-      <workItem from="1723793702280" duration="1334000" />
+      <workItem from="1723793702280" duration="2087000" />
     </task>
     <task id="LOCAL-00001" summary="Better treatments">
       <option name="closed" value="true" />
@@ -135,7 +133,15 @@
       <option name="project" value="LOCAL" />
       <updated>1723793188976</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="python versions issue">
+      <option name="closed" value="true" />
+      <created>1723795445758</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1723795445758</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -147,6 +153,7 @@
     <MESSAGE value="Recall activities without deleting if no characters are met at first." />
     <MESSAGE value="Personal well-being UK, Despair proxy." />
     <MESSAGE value="Details." />
-    <option name="LAST_COMMIT_MESSAGE" value="Details." />
+    <MESSAGE value="python versions issue" />
+    <option name="LAST_COMMIT_MESSAGE" value="python versions issue" />
   </component>
 </project>
