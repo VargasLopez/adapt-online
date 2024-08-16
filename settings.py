@@ -1,6 +1,6 @@
 SESSION_CONFIG_DEFAULTS = dict(real_world_currency_per_point=0.01, participation_fee=1.3)
 SESSION_CONFIGS = [
-    dict(name='prolific_first',
+    dict(name='online',
          num_demo_participants=20,
          app_sequence=['consent', 'instruction_tabs', 'comp_test', 'charity_recall',
                        'main_task', 'panas', 'risktime', 'ewe1', 'ewe2', 'ewe3', 'well_being',
@@ -23,9 +23,9 @@ ROOMS = [
     )
 ]
 
-ADMIN_USERNAME = "umweltverhalten_us1"
+ADMIN_USERNAME = "umweltverhalten"
 # for security, best to set admin password in an environment variable
-ADMIN_PASSWORD = "toenterthesession92147"
+ADMIN_PASSWORD = "howdidyouknowthepassswordjajaja21514"
 
 SECRET_KEY = 'secretpassagekeytoaccessexperiment'
 
