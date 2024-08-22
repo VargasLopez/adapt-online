@@ -18,13 +18,13 @@ class Group(BaseGroup):
 class Player(BasePlayer):
     familiar = models.StringField(choices=['Extremely familiar', 'Moderately familiar', 'Somewhat familiar',
                                            'Slightly familiar', 'Not at all familiar'],
-                                  label='How familiar are you with the work of this charity_recall?')
+                                  label='How familiar are you with the work of this charity?')
     positive = models.StringField(choices=['Strongly agree', 'Agree', 'Neither agree nor disagree',
                                            'Strongly disagree', 'Disagree'],
                                   label='Do you agree with the following statement? '
-                                        '<i>The image I have of this charity_recall is positive</i>.')
+                                        '<i>The image I have of this charity is positive</i>.')
     good = models.StringField(choices=['To a great extent', 'Somewhat', 'Very little', 'Not at all', 'Don\'t know'],
-                              label='Do you believe this charity_recall does good work?')
+                              label='Do you believe this charity does good work?')
 
 class Charityknow(Page):
     form_model = 'player'

@@ -32,7 +32,7 @@ class Player(BasePlayer):
         widget=widgets.RadioSelect
     )
     quiz4 = models.StringField(
-        label='Which investment option will eliminate the donation to the charity_recall?',
+        label='Which investment option will eliminate the donation to the charity?',
         choices=['Adaptation Option A', 'Adaptation Option B'],
         widget=widgets.RadioSelect
     )

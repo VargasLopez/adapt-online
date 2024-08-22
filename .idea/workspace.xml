@@ -4,9 +4,22 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="python versions issue">
+    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/extra/Extraquest.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/extra/__init__.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/adapt-online" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/charity_know/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/charity_know/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/comp_test/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/comp_test/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/consent/Informed_Consent.html" beforeDir="false" afterPath="$PROJECT_DIR$/consent/Informed_Consent.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/db.sqlite3" beforeDir="false" afterPath="$PROJECT_DIR$/db.sqlite3" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ewe1/EWEfirst.html" beforeDir="false" afterPath="$PROJECT_DIR$/ewe1/EWEfirst.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/instruction_tabs/templates/instruction_tabs/MyPage.html" beforeDir="false" afterPath="$PROJECT_DIR$/instruction_tabs/templates/instruction_tabs/MyPage.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/payment_info/ResultA.html" beforeDir="false" afterPath="$PROJECT_DIR$/payment_info/ResultA.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/payment_info/ResultB.html" beforeDir="false" afterPath="$PROJECT_DIR$/payment_info/ResultB.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/payment_info/ResultC.html" beforeDir="false" afterPath="$PROJECT_DIR$/payment_info/ResultC.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/settings.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -16,8 +29,17 @@
   <component name="DjangoConsoleOptions" custom-start-script="import sys; print('Python %s on %s' % (sys.version, sys.platform))&#10;import django; print('Django %s' % django.get_version())&#10;sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;if 'setup' in dir(django): django.setup()&#10;import django_manage_shell; django_manage_shell.run(PROJECT_ROOT)">
     <option name="myCustomStartScript" value="import sys; print('Python %s on %s' % (sys.version, sys.platform))&#10;import django; print('Django %s' % django.get_version())&#10;sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;if 'setup' in dir(django): django.setup()&#10;import django_manage_shell; django_manage_shell.run(PROJECT_ROOT)" />
   </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+        <option value="HTML File" />
+      </list>
+    </option>
+  </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="ROOT_SYNC" value="SYNC" />
   </component>
   <component name="GithubDefaultAccount">
     <option name="defaultAccountId" value="f9e4eb64-5d06-4fe7-bd5d-41c5b0c478b1" />
@@ -32,8 +54,10 @@
   </component>
   <component name="PropertiesComponent">{
   &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
     &quot;RunOnceActivity.OpenDjangoStructureViewOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;django.template.preview.state&quot;: &quot;SHOW_EDITOR_AND_PREVIEW&quot;,
     &quot;git-widget-placeholder&quot;: &quot;master&quot;,
     &quot;last_opened_file_path&quot;: &quot;C:/Users/Vargas Lopenz/Desktop/Adrian Vargas López/Research/Charm/adapt-online&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
@@ -91,7 +115,15 @@
       <workItem from="1723711640993" duration="2554000" />
       <workItem from="1723728073384" duration="329000" />
       <workItem from="1723792085420" duration="1132000" />
-      <workItem from="1723793702280" duration="2087000" />
+      <workItem from="1723793702280" duration="4259000" />
+      <workItem from="1723802775745" duration="3235000" />
+      <workItem from="1723812612889" duration="1646000" />
+      <workItem from="1724059516466" duration="5787000" />
+      <workItem from="1724065498723" duration="617000" />
+      <workItem from="1724160231134" duration="1675000" />
+      <workItem from="1724226316267" duration="4426000" />
+      <workItem from="1724235019089" duration="830000" />
+      <workItem from="1724245558260" duration="938000" />
     </task>
     <task id="LOCAL-00001" summary="Better treatments">
       <option name="closed" value="true" />
@@ -141,7 +173,15 @@
       <option name="project" value="LOCAL" />
       <updated>1723795445758</updated>
     </task>
-    <option name="localTasksCounter" value="7" />
+    <task id="LOCAL-00007" summary="git method">
+      <option name="closed" value="true" />
+      <created>1723796489765</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1723796489765</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -154,6 +194,7 @@
     <MESSAGE value="Personal well-being UK, Despair proxy." />
     <MESSAGE value="Details." />
     <MESSAGE value="python versions issue" />
-    <option name="LAST_COMMIT_MESSAGE" value="python versions issue" />
+    <MESSAGE value="git method" />
+    <option name="LAST_COMMIT_MESSAGE" value="git method" />
   </component>
 </project>

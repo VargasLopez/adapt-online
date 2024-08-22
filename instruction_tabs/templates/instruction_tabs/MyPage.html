@@ -63,7 +63,7 @@
                 </li>
                 <p></p>
                 <li>
-                    For every completed submission, we will <u>also</u> donate 0.6 USD to a charity of your choice.
+                    For every completed submission, a donation of 0.6 USD will be transferred to a charity of your choice.
                 </li>
                 <p></p>
                 <li>
@@ -212,12 +212,12 @@
                         outline: none;
                         font-size: 17px;
                     }
-
+        
                     .collapsible:hover {
                         background-color: steelblue;
                         color: white;
                     }
-
+        
                     .content {
                         padding: 0 15px;
                         display: none;
@@ -225,10 +225,10 @@
                         background-color: #f1f1f1;
                     }
                 </style>
-
+        
             <p>Click on both Adaptation Options to see how your decision will look like in each case.</p>
             <p style="margin-bottom:0.8cm;"></p>
-
+        
         <div>
             <button type="button" class="collapsible" onclick="liveSend('clicked-button-a')">Adaptation Option A</button>
             <div class="content">
@@ -239,9 +239,9 @@
                     <p id="custom_feedback1"></p>
             </div>
         </div>
-
+        
             <p style="margin-bottom:1cm;"></p>
-
+        
         <div>
             <button type="button" class="collapsible" onclick="liveSend('clicked-button-b')">Adaptation Option B</button>
             <div class="content">
@@ -252,9 +252,9 @@
                     <p id="custom_feedback2"></p>
             </div>
         </div>
-
+        
             <script src="{{ static 'mgslider.js' }}"></script>
-
+        
             <script>
                 $(document).ready(function() {
                     slider1 = new mgslider("TestOpA", 1, 80, 1);
@@ -275,11 +275,11 @@
                     }
                 });
             </script>
-
+        
             <script>
               var coll = document.getElementsByClassName("collapsible");
               var clickCounts = Array.from({ length: coll.length }, () => 0); // Initialize click counts
-
+        
               for (var i = 0; i < coll.length; i++) {
                 coll[i].addEventListener("click", function() {
                   // Close all other collapsibles
@@ -289,7 +289,7 @@
                       coll[j].nextElementSibling.style.display = "none";
                     }
                   }
-
+        
                   this.classList.toggle("active");
                   var content = this.nextElementSibling;
                   if (content.style.display === "block") {
@@ -297,17 +297,17 @@
                   } else {
                     content.style.display = "block";
                   }
-
+        
                   // Increase click count for this button
                   var index = Array.from(coll).indexOf(this);
                   clickCounts[index]++;
                 });
               }
             </script>
-
+        
             <button onclick="topFunction()" type="button" class="prevtab btn-primary btn back">Back</button>
             <button type="button" class="nexttab btn-primary btn next">Next</button>
-
+        
         </div>
 
         <!-- Tab 5 content -->

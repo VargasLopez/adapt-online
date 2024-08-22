@@ -4,7 +4,7 @@ SESSION_CONFIGS = [
          num_demo_participants=20,
          app_sequence=['consent', 'instruction_tabs', 'comp_test', 'charity_recall',
                        'main_task', 'panas', 'risktime', 'ewe1', 'ewe2', 'ewe3', 'well_being',
-                       'charity_know', 'demographics', 'payment_info'],
+                       'charity_know', 'demographics', 'extra', 'payment_info'],
          completionlink='https://www.google.com/',
          ),
 ]
