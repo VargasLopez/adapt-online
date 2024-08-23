@@ -21,6 +21,10 @@ class Player(BasePlayer):
         label='',
         blank=True,
     )
+    commentfeed = models.LongStringField(
+        label='',
+        blank=True,
+    )
 
 class ResultA(Page):
     form_model = 'player'
@@ -45,7 +49,7 @@ class ResultC(Page):
 
 class PaymentInfo(Page):
     form_model = 'player'
-    form_fields = ['commenttech']
+    form_fields = ['commenttech', 'commentfeed']
 
     def is_displayed(player):
         participant = player.participant

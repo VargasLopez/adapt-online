@@ -94,4 +94,15 @@ class Recall(Page):
         if 'temp_reflection' in player.participant.vars:
             del player.participant.vars['temp_reflection']
 
+    @staticmethod
+    def before_next_page(player: Player, timeout_happened):
+        participant = player.participant
+
+        # Save the reflection permanently in participant.vars['reflection']
+        participant.vars['reflection'] = player.reflection
+
+        # Clear the temporary storage since the user is moving forward
+        if 'temp_reflection' in participant.vars:
+            del participant.vars['temp_reflection']
+
 page_sequence = [Charity_selection, Recall]
