@@ -4,10 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="Maybe final solution.">
+    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="Control condition 2 without reflection. For pilot.">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/charity_recall/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/charity_recall/__init__.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/extra/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/extra/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ewe1/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/ewe1/__init__.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -114,7 +113,7 @@
       <workItem from="1724245558260" duration="938000" />
       <workItem from="1724312888365" duration="874000" />
       <workItem from="1724407485898" duration="30152000" />
-      <workItem from="1724659552405" duration="5141000" />
+      <workItem from="1724659552405" duration="8742000" />
     </task>
     <task id="LOCAL-00001" summary="Better treatments">
       <option name="closed" value="true" />
@@ -204,7 +203,15 @@
       <option name="project" value="LOCAL" />
       <updated>1724443240586</updated>
     </task>
-    <option name="localTasksCounter" value="12" />
+    <task id="LOCAL-00012" summary="Control condition 2 without reflection. For pilot.">
+      <option name="closed" value="true" />
+      <created>1724674484288</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1724674484288</updated>
+    </task>
+    <option name="localTasksCounter" value="13" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -222,6 +229,7 @@
     <MESSAGE value="Latest changes 23.08.2024. With AK comments." />
     <MESSAGE value="Multiple choices. Disable rest." />
     <MESSAGE value="Maybe final solution." />
-    <option name="LAST_COMMIT_MESSAGE" value="Maybe final solution." />
+    <MESSAGE value="Control condition 2 without reflection. For pilot." />
+    <option name="LAST_COMMIT_MESSAGE" value="Control condition 2 without reflection. For pilot." />
   </component>
 </project>
