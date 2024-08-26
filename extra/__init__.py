@@ -42,6 +42,10 @@ class EmotionalResponse(Page):
     form_model = 'player'
     form_fields = ['stressful', 'emotional', 'how_felt']
 
+    @staticmethod
+    def is_displayed(player: Player):
+        return player.participant.recall not in ['C2']  # Skip if assigned to the second control condition
+
     def vars_for_template(player: Player):
         reflection = player.participant.vars.get('reflection', '')
         return {

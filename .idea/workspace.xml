@@ -4,11 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="Multiple choices. Disable rest.">
+    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="Maybe final solution.">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/db.sqlite3" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/ewe1/EWEfirst.html" beforeDir="false" afterPath="$PROJECT_DIR$/ewe1/EWEfirst.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ewe1/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/ewe1/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/charity_recall/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/charity_recall/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/extra/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/extra/__init__.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -114,7 +113,8 @@
       <workItem from="1724235019089" duration="830000" />
       <workItem from="1724245558260" duration="938000" />
       <workItem from="1724312888365" duration="874000" />
-      <workItem from="1724407485898" duration="29370000" />
+      <workItem from="1724407485898" duration="30152000" />
+      <workItem from="1724659552405" duration="5141000" />
     </task>
     <task id="LOCAL-00001" summary="Better treatments">
       <option name="closed" value="true" />
@@ -196,7 +196,15 @@
       <option name="project" value="LOCAL" />
       <updated>1724439300903</updated>
     </task>
-    <option name="localTasksCounter" value="11" />
+    <task id="LOCAL-00011" summary="Maybe final solution.">
+      <option name="closed" value="true" />
+      <created>1724443240586</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1724443240586</updated>
+    </task>
+    <option name="localTasksCounter" value="12" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -213,6 +221,7 @@
     <MESSAGE value="Latest changes 22.08.2024" />
     <MESSAGE value="Latest changes 23.08.2024. With AK comments." />
     <MESSAGE value="Multiple choices. Disable rest." />
-    <option name="LAST_COMMIT_MESSAGE" value="Multiple choices. Disable rest." />
+    <MESSAGE value="Maybe final solution." />
+    <option name="LAST_COMMIT_MESSAGE" value="Maybe final solution." />
   </component>
 </project>

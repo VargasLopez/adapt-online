@@ -8,7 +8,7 @@ class C(BaseConstants):
     NAME_IN_URL = 'charity_recall'
     PLAYERS_PER_GROUP = None
     NUM_ROUNDS = 1
-    TREATMENTS = ['C', 'T1', 'T2']
+    TREATMENTS = ['C', 'C2', 'T1', 'T2']
 
 class Subsession(BaseSubsession):
     pass
@@ -69,6 +69,10 @@ class Charity_selection(Page):
 class Recall(Page):
     form_model = 'player'
     form_fields = ['reflection']
+
+    @staticmethod
+    def is_displayed(player: Player):
+        return player.recall not in ['C2']  # Skip this page if assigned to the second control condition
 
     def error_message(player, values):
         reflection_text = values['reflection'].strip()
