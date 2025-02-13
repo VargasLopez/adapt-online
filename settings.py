@@ -1,11 +1,11 @@
 SESSION_CONFIG_DEFAULTS = dict(real_world_currency_per_point=0.01, participation_fee=2.0)
 SESSION_CONFIGS = [
     dict(name='online',
-         num_demo_participants=90,
-         app_sequence=['consent', 'instruction_tabs', 'comp_test', 'charity_recall',
-                       'main_task', 'panas', 'risktime', 'ewe1', 'ewe2', 'ewe3', 'well_being',
-                       'charity_know', 'extra', 'demographics', 'payment_info'],
-         completionlink='https://app.prolific.com/submissions/complete?cc=CNQMKWZ6',
+         num_demo_participants=30,
+         app_sequence=['consent', 'ewe1', 'ewe2', 'ewe3',
+                       'instruction_tabs', 'comp_test', 'charity_recall',
+                       'main_task', 'panas', 'extra', 'demographics', 'payment_info'],
+         completionlink='www.google.com',
          ),
 ]
 LANGUAGE_CODE = 'en'
