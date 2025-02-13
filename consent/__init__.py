@@ -2,7 +2,7 @@ from otree.api import *
 
 c = cu
 
-doc = 'Consent form'
+doc = 'Informed consent letter'
 
 class C(BaseConstants):
     NAME_IN_URL = 'consent'
