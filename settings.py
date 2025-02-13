@@ -5,7 +5,7 @@ SESSION_CONFIGS = [
          app_sequence=['consent', 'instruction_tabs', 'comp_test', 'charity_recall',
                        'main_task', 'panas', 'risktime', 'ewe1', 'ewe2', 'ewe3', 'well_being',
                        'charity_know', 'extra', 'demographics', 'payment_info'],
-         completionlink='https://www.google.com/',
+         completionlink='https://app.prolific.com/submissions/complete?cc=CNQMKWZ6',
          ),
 ]
 LANGUAGE_CODE = 'en'

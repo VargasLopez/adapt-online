@@ -4,9 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="Control condition 2 without reflection. For pilot.">
+    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="Including Arizona.">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ewe1/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/ewe1/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/db.sqlite3" beforeDir="false" afterPath="$PROJECT_DIR$/db.sqlite3" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/settings.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -39,23 +40,23 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
-    &quot;RunOnceActivity.OpenDjangoStructureViewOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;django.template.preview.state&quot;: &quot;SHOW_EDITOR_AND_PREVIEW&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/Vargas Lopenz/Desktop/Adrian Vargas López/Research/Charm/adapt-online&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "RunOnceActivity.OpenDjangoStructureViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "django.template.preview.state": "SHOW_EDITOR_AND_PREVIEW",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "C:/Users/Vargas Lopenz/Desktop/Adrian Vargas López/Research/Charm/adapt-online-feb",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="RunManager">
     <configuration name="adapt-online" type="Python.DjangoServer" factoryName="Django server">
       <module name="adapt-online" />
@@ -113,7 +114,41 @@
       <workItem from="1724245558260" duration="938000" />
       <workItem from="1724312888365" duration="874000" />
       <workItem from="1724407485898" duration="30152000" />
-      <workItem from="1724659552405" duration="8742000" />
+      <workItem from="1724659552405" duration="12061000" />
+      <workItem from="1724697675071" duration="2041000" />
+      <workItem from="1724751903791" duration="5763000" />
+      <workItem from="1724779772296" duration="1947000" />
+      <workItem from="1724843925372" duration="346000" />
+      <workItem from="1724895912402" duration="6474000" />
+      <workItem from="1724918591729" duration="1677000" />
+      <workItem from="1724922444864" duration="2055000" />
+      <workItem from="1725531637621" duration="6701000" />
+      <workItem from="1725543077897" duration="4617000" />
+      <workItem from="1725552122381" duration="93000" />
+      <workItem from="1725611838790" duration="477000" />
+      <workItem from="1725626287929" duration="102000" />
+      <workItem from="1726568465639" duration="1943000" />
+      <workItem from="1726644785825" duration="1336000" />
+      <workItem from="1726683818522" duration="1951000" />
+      <workItem from="1726716462297" duration="208000" />
+      <workItem from="1726731550109" duration="3575000" />
+      <workItem from="1726822776608" duration="2427000" />
+      <workItem from="1727019268084" duration="2014000" />
+      <workItem from="1727093681711" duration="14000" />
+      <workItem from="1728552165523" duration="609000" />
+      <workItem from="1728987907230" duration="191000" />
+      <workItem from="1728993965383" duration="18000" />
+      <workItem from="1729588179535" duration="17000" />
+      <workItem from="1729588204002" duration="7777000" />
+      <workItem from="1736417084687" duration="3605000" />
+      <workItem from="1736514539438" duration="1120000" />
+      <workItem from="1736606270869" duration="2619000" />
+      <workItem from="1736689263881" duration="398000" />
+      <workItem from="1736843811038" duration="42000" />
+      <workItem from="1736851022372" duration="1641000" />
+      <workItem from="1739351602551" duration="2072000" />
+      <workItem from="1739438002930" duration="143000" />
+      <workItem from="1739438255155" duration="25000" />
     </task>
     <task id="LOCAL-00001" summary="Better treatments">
       <option name="closed" value="true" />
@@ -211,7 +246,23 @@
       <option name="project" value="LOCAL" />
       <updated>1724674484288</updated>
     </task>
-    <option name="localTasksCounter" value="13" />
+    <task id="LOCAL-00013" summary="Final">
+      <option name="closed" value="true" />
+      <created>1724678073009</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1724678073009</updated>
+    </task>
+    <task id="LOCAL-00014" summary="Including Arizona.">
+      <option name="closed" value="true" />
+      <created>1724699923544</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1724699923544</updated>
+    </task>
+    <option name="localTasksCounter" value="15" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -230,6 +281,8 @@
     <MESSAGE value="Multiple choices. Disable rest." />
     <MESSAGE value="Maybe final solution." />
     <MESSAGE value="Control condition 2 without reflection. For pilot." />
-    <option name="LAST_COMMIT_MESSAGE" value="Control condition 2 without reflection. For pilot." />
+    <MESSAGE value="Final" />
+    <MESSAGE value="Including Arizona." />
+    <option name="LAST_COMMIT_MESSAGE" value="Including Arizona." />
   </component>
 </project>
