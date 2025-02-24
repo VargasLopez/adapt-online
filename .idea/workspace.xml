@@ -4,11 +4,19 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="Cleaning">
+    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="Project name update">
+      <change afterPath="$PROJECT_DIR$/ewe1/Intro.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/comp_test/Comprehension.html" beforeDir="false" afterPath="$PROJECT_DIR$/comp_test/Comprehension.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/consent/Informed_Consent.html" beforeDir="false" afterPath="$PROJECT_DIR$/consent/Informed_Consent.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/consent/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/consent/__init__.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/db.sqlite3" beforeDir="false" afterPath="$PROJECT_DIR$/db.sqlite3" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ewe1/EWEfirst.html" beforeDir="false" afterPath="$PROJECT_DIR$/ewe1/EWEfirst.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ewe1/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/ewe1/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ewe2/EWEsecond.html" beforeDir="false" afterPath="$PROJECT_DIR$/ewe2/EWEsecond.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ewe3/EWEthird.html" beforeDir="false" afterPath="$PROJECT_DIR$/ewe3/EWEthird.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ewe3/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/ewe3/__init__.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -21,8 +29,8 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="HTML File" />
         <option value="Python Script" />
+        <option value="HTML File" />
       </list>
     </option>
   </component>
@@ -41,26 +49,26 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "DefaultHtmlFileTemplate": "HTML File",
-    "RunOnceActivity.OpenDjangoStructureViewOnStart": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "django.template.preview.state": "SHOW_EDITOR_AND_PREVIEW",
-    "git-widget-placeholder": "master",
-    "last_opened_file_path": "C:/Users/Vargas Lopenz/Desktop/Adrian Vargas López/Research/Charm/adapt-online-feb25",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;RunOnceActivity.OpenDjangoStructureViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;django.template.preview.state&quot;: &quot;SHOW_EDITOR_AND_PREVIEW&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/Vargas Lopenz/Desktop/Adrian Vargas López/Research/Charm/adapt-online-feb25&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager">
     <configuration name="adapt-online" type="Python.DjangoServer" factoryName="Django server">
-      <module name="adapt-online" />
+      <module name="adapt-online-feb25" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
       <option name="PARENT_ENVS" value="true" />
@@ -150,7 +158,13 @@
       <workItem from="1739351602551" duration="2072000" />
       <workItem from="1739438002930" duration="143000" />
       <workItem from="1739438255155" duration="25000" />
-      <workItem from="1739438324133" duration="1441000" />
+      <workItem from="1739438324133" duration="2518000" />
+      <workItem from="1739450698037" duration="2309000" />
+      <workItem from="1739882702761" duration="495000" />
+      <workItem from="1739957373225" duration="595000" />
+      <workItem from="1739972999526" duration="6000" />
+      <workItem from="1740399413828" duration="1094000" />
+      <workItem from="1740410395838" duration="3845000" />
     </task>
     <task id="LOCAL-00001" summary="Better treatments">
       <option name="closed" value="true" />
@@ -280,7 +294,23 @@
       <option name="project" value="LOCAL" />
       <updated>1739439381127</updated>
     </task>
-    <option name="localTasksCounter" value="17" />
+    <task id="LOCAL-00017" summary="Informed consent done">
+      <option name="closed" value="true" />
+      <created>1739440029644</created>
+      <option name="number" value="00017" />
+      <option name="presentableId" value="LOCAL-00017" />
+      <option name="project" value="LOCAL" />
+      <updated>1739440029644</updated>
+    </task>
+    <task id="LOCAL-00018" summary="Project name update">
+      <option name="closed" value="true" />
+      <created>1739440116024</created>
+      <option name="number" value="00018" />
+      <option name="presentableId" value="LOCAL-00018" />
+      <option name="project" value="LOCAL" />
+      <updated>1739440116024</updated>
+    </task>
+    <option name="localTasksCounter" value="19" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -302,6 +332,8 @@
     <MESSAGE value="Final" />
     <MESSAGE value="Including Arizona." />
     <MESSAGE value="Cleaning" />
-    <option name="LAST_COMMIT_MESSAGE" value="Cleaning" />
+    <MESSAGE value="Informed consent done" />
+    <MESSAGE value="Project name update" />
+    <option name="LAST_COMMIT_MESSAGE" value="Project name update" />
   </component>
 </project>

@@ -1,6 +1,6 @@
 from otree.api import *
 
-doc = 'Extreme weather event experience 1'
+doc = 'Part 1: Extreme weather event experience 1'
 
 class C(BaseConstants):
     NAME_IN_URL = 'ewe1'
@@ -25,8 +25,11 @@ class Player(BasePlayer):
     q6 = make_q('Wildfires')
 
 # PAGES
+class Intro(Page):
+    form_model = 'player'
+
 class EWEfirst(Page):
     form_model = 'player'
     form_fields = ['q1', 'q2', 'q3', 'q4', 'q5', 'q6']
 
-page_sequence = [EWEfirst]
+page_sequence = [Intro, EWEfirst]

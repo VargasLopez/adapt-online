@@ -18,8 +18,9 @@ class Group(BaseGroup):
 class Player(BasePlayer):
     consent = models.BooleanField(choices=[[True, 'Accept'], [False, "I don't accept"]],
                                   label='By selecting "Accept", you confirm that you have read the above information, '
-                                        'understand the terms of your participation in this study, and agree to the '
-                                        'outlined payment conditions. ')
+                                        'understand the terms of your participation in this study, meet the '
+                                        'eligibility criteria (i.e., you are 18 years or older, a US resident, '
+                                        'and fluent in English), and agree to the outlined payment conditions. ')
     is_mobile = models.BooleanField()
 
 class Informed_Consent(Page):
