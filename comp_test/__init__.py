@@ -50,32 +50,37 @@ class Comprehension(Page):
 
     @staticmethod
     def error_message(player: Player, values):
-        # alternatively, you could make quiz1_error_message, quiz2_error_message, etc.
-        # but if you have many similar fields, this is more efficient.
-        solutions = dict(quiz1='80',
-                         quiz2='60',
-                         quiz3='Adaptation Option B',
-                         quiz4='Adaptation Option B',
-                         quiz5='Two, I will choose the adaptation option and how much of my endowment to invest'
-                         )
+        # Correct answers
+        solutions = {
+            'quiz1': '80',
+            'quiz2': '60',
+            'quiz3': 'Adaptation Option B',
+            'quiz4': 'Adaptation Option B',
+            'quiz5': 'Two, I will choose the adaptation option and how much of my endowment to invest'
+        }
 
-        # error_message can return a dict whose keys are field names and whose
-        # values are error messages
-        errors = {name: 'Please correct this answer.' for name in solutions if values[name] != solutions[name]}
-        # print('errors is', errors)
+        # Specific feedback messages
+        feedback = {
+            'quiz1': "Remember, the maximum points you can invest in Adaptation Option A is 80.",
+            'quiz2': "The correct answer is 60. Adaptation Option B allows you to invest up to 60 points.",
+            'quiz3': "Adaptation Option B is the most effective in reducing risk.",
+            'quiz4': "Only Adaptation Option B will eliminate the donation to charity.",
+            'quiz5': "You will make two decisions: choosing the adaptation option and how much to invest."
+        }
+
+        # Generate errors only for incorrect answers
+        errors = {name: feedback[name] for name in solutions if values[name] != solutions[name]}
+
         if errors:
             player.num_failed_attempts += 1
             if player.num_failed_attempts >= 3:
-                player.failed_too_many = True
-                # we don't return any error here; just let the user proceed to the
-                # next page, but the next page is the 'failed' page that boots them
-                # from the experiment.
+                player.failed_too_many = True  # Redirect to 'Failed' page
             else:
-                return errors
+                return errors  # Return specific feedback
 
     @staticmethod
-    def before_next_page(self, timeout_happened):
-        self.prolific_id = self.participant.label
+    def before_next_page(player, timeout_happened):
+        player.prolific_id = player.participant.label
 
 class Failed(Page):
     @staticmethod

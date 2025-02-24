@@ -1,17 +1,19 @@
 {% extends 'global/Page.html' %}
 {% block title %}
-    <b>
-        Part 1
-    </b>
+    <b>Part 1</b>
 {% endblock %}
 
 {% block content %}
 
-    <p>
-        Extreme weather events, like floods or heatwaves, can impact individuals and communities in different ways.
-        In the next few questions, we’d like to learn about your experiences with them.
-    </p>
+    <div style="border: 1px solid #ddd; padding: 15px; border-radius: 5px; background-color: #f9f9f9; margin-bottom: 20px;">
+        <p>
+            Extreme weather events, like floods or heatwaves, can impact individuals and communities in different ways.
+            In the next few questions, we’d like to learn about your experiences with them.
+        </p>
+    </div>
 
-    {{ next_button }}
+    <div style="margin-top: 20px;">
+        {{ next_button }}
+    </div>
 
 {% endblock %}

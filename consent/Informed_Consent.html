@@ -1,86 +1,94 @@
 {{ extends 'global/Page.html' }}
 {{ block title }}
-<p><b>Informed Consent Letter</b></p>
+<p style="text-align: center;"><b>Informed Consent Letter</b></p>
 {{ endblock }}
 
 {{ block content }}
 
 <input type="hidden" name="is_mobile" id="is_mobile">
 
-<p><b>Procedures</b></p>
-<p>
-    This study consists of two parts. In the first part, you will make decisions that will have implications for your
-    final payments. In the second part, you will answer questions about yourself.
-</p>
-<p><b>Participation</b></p>
-<p>
-    Participation in this research study is entirely voluntary. You have the right to withdraw at any time during the
-    study or refuse to participate without jeopardy to future participation in other studies conducted by us.
-</p>
+<!-- Styled Frame for Consent Letter -->
+<div style="border: 1px solid #ccc; padding: 15px; border-radius: 8px; background-color: #f9f9f9;">
 
-<p>
-    To be eligible for this study, you must be 18 years or older, a resident of the United States, and fluent in
-    English.
-</p>
+    <p><b>Procedures</b></p>
+    <p>
+        This study consists of two parts. In the first part, you will make decisions that will have implications for your
+        final payments. In the second part, you will answer questions about yourself.
+    </p>
 
-<p>
-    We estimate that your participation will be of a maximum of 15 minutes.
-</p>
+    <p><b>Participation</b></p>
+    <p>
+        Participation in this research study is entirely voluntary. You have the right to withdraw at any time during the
+        study or refuse to participate without jeopardy to future participation in other studies conducted by us.
+    </p>
 
-<p><b>Confidentiality</b></p>
-<p>
-    In this study, <span class="text-decoration-underline">we collect anonymous data exclusively</span>.
-</p>
+    <p>
+        To be eligible for this study, you must be 18 years or older, a resident of the United States, and fluent in
+        English.
+    </p>
 
-<p>
-    Your Prolific ID will be used as an anonymous identifier to process payments for your participation in the study.
-    Afterward, all Prolific IDs will be deleted. As a result, we will not be able to delete your individual data once
-    your response has been submitted.
-</p>
+    <p>
+        We estimate that your participation will be of a maximum of 15 minutes.
+    </p>
 
-<p>
-    The data without the ProlificIDs will be analyzed and made available in open science repositories after the study's
-    conclusion.
-</p>
+    <p><b>Confidentiality</b></p>
+    <p>
+        In this study, <span style="text-decoration: underline;">we collect anonymous data exclusively</span>.
+    </p>
 
-<p><b>Potential risks</b></p>
-<p>
-    This study involves decision-making tasks and survey responses.
-    While no significant risks are expected, some participants may find certain questions personally relevant.
-</p>
+    <p>
+        Your Prolific ID will be used as an anonymous identifier to process payments for your participation in the study.
+        Afterward, all Prolific IDs will be deleted. As a result, we will not be able to delete your individual data once
+        your response has been submitted.
+    </p>
 
-<p><b>Payment</b></p>
-<p>
-    The payment for your participation in this study includes a guaranteed 2.0 USD participation fee and a possible
-    additional bonus of up to 1.0 USD, depending on the decisions you make during the study. Your decisions may result
-    in a donation to a charity. In this case, we will facilitate the donation on your behalf.
-</p>
+    <p>
+        The data without the ProlificIDs will be analyzed and made available in open science repositories after the study's
+        conclusion.
+    </p>
 
-<p>
-    Your participation fee will be sent to you shortly after completing the task. Any bonus earned will be paid via
-    the established bonus system within three weeks. Any donations will be transferred once all participants have
-    completed the study.
-</p>
+    <p><b>Potential risks</b></p>
+    <p>
+        This study involves decision-making tasks and survey responses.
+        While no significant risks are expected, some participants may find certain questions personally relevant.
+    </p>
 
-<p>
-    Please note, <span class="text-decoration-underline">if you exit the study before its conclusion, you will
-    forfeit your eligibility for payment</span>.
-</p>
+    <p><b>Payment</b></p>
+    <p>
+        The payment for your participation in this study includes a guaranteed 2.0 USD participation fee and a possible
+        additional bonus of up to 1.0 USD, depending on the decisions you make during the study. Your decisions may result
+        in a donation to a charity. In this case, we will facilitate the donation on your behalf.
+    </p>
 
-<p><b>Questions about the research project</b></p>
-<p>
-    If you have questions regarding this study, you may contact:
-    <a href="experimente@umwelt.uni-hannover.de">experimente@umwelt.uni-hannover.de</a>.
-</p>
+    <p>
+        Your participation fee will be sent to you shortly after completing the task. Any bonus earned will be paid via
+        the established bonus system within three weeks. Any donations will be transferred once all participants have
+        completed the study.
+    </p>
 
-<p>
-    Should you require more detailed information about the study before deciding to participate, you may request the
-    Participant Information Sheet via the same email address.
-</p>
+    <p>
+        Please note, <span style="text-decoration: underline;">if you exit the study before its conclusion, you will
+        forfeit your eligibility for payment</span>.
+    </p>
 
-<p><b>Consent</b></p>
+    <p><b>Questions about the research project</b></p>
+    <p>
+        If you have questions regarding this study, you may contact:
+        <a href="mailto:experimente@umwelt.uni-hannover.de">experimente@umwelt.uni-hannover.de</a>.
+    </p>
 
-{{ formfield 'consent' }}
+    <p>
+        Should you require more detailed information about the study before deciding to participate, you may request the
+        Participant Information Sheet via the same email address.
+    </p>
+
+    <p><b>Consent</b></p>
+
+    {{ formfield 'consent' }}
+
+</div>
+
+<br>
 
 {{ next_button }}
 
@@ -91,12 +99,10 @@
             /iPhone/i,
             /iPad/i,
         ];
-
         return toMatch.some((item) => navigator.userAgent.match(item));
     }
 
-    forminputs.is_mobile.value = isMobile() ? 1 : 0;
-
+    document.getElementById("is_mobile").value = isMobile() ? 1 : 0;
 </script>
 
 {{ endblock }}

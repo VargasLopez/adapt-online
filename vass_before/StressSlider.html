@@ -1,0 +1,88 @@
+{{ extends 'global/Page.html' }}
+{{ block title }}
+<p><b>Part 1</b></p>
+{{ endblock }}
+
+{{ block content }}
+
+                <style>
+                    .mgslider-wrapper {
+                        border-spacing: 10px;
+                    }
+                    .mgslider-limit {
+                        width: 10%;
+                        min-width: 75px;
+                        height: 40px;
+                        margin: 100px;
+                        text-align: center;
+                        background: #eee;
+                        border: 1px solid #888;
+                    }
+                    .mgslider-limit, .mgslider-value {
+                        font-variant-numeric: tabular-nums;
+                    }
+                    .mgslider-before {
+                        height: 16px;
+                        width: 100%;
+                        background: #1e5bff;
+                    }
+                    .mgslider-feedback {
+                        -webkit-user-select: none;
+                        -ms-user-select: none;
+                        user-select: none;
+                        display: none;
+                    }
+                </style>
+
+    <p style="margin-bottom:0.5cm;"></p>
+
+        <p>On the line below, indicate how stressed you felt in the past few minutes, since the beginning of the study.</p>
+        <div id="sliders_here_stress">
+        </div>
+        <p style="margin-bottom:0.5cm;"></p>
+        <p id="custom_feedback_stress"></p>
+
+        <script src="{{ static 'mgslider.js' }}"></script>
+
+        <script>
+        $(document).ready(function() {
+            slider1 = new mgslider("slider_stress", 0, 100, 1);
+            slider1.print(document.getElementById("sliders_here_stress"));
+
+            // Create a hidden input field linked to oTree's form system
+            let hiddenInput = document.createElement("input");
+            hiddenInput.type = "hidden";
+            hiddenInput.name = "{{ slider_field_name }}";  // Inject Python variable
+            hiddenInput.id = "slider_hidden_input";
+            document.getElementById("sliders_here_stress").appendChild(hiddenInput);
+
+            // Append labels manually
+            let sliderContainer = document.getElementById("sliders_here_stress");
+            let labelContainer = document.createElement("div");
+            labelContainer.style.display = "flex";
+            labelContainer.style.justifyContent = "space-between";
+            labelContainer.style.width = "100%";
+            labelContainer.style.marginTop = "5px";
+
+            let leftLabel = document.createElement("span");
+            leftLabel.innerHTML = "Not at all stressed";
+            let rightLabel = document.createElement("span");
+            rightLabel.innerHTML = "Extremely stressed";
+
+            labelContainer.appendChild(leftLabel);
+            labelContainer.appendChild(rightLabel);
+            sliderContainer.appendChild(labelContainer);
+
+            // Update both feedback text and hidden input field when the slider changes
+            slider1.hook = function(slider, value) {
+                document.getElementById("custom_feedback_stress").innerHTML =
+                    `<b>My stress level is ${value}%. </b>`;
+
+                document.getElementById("slider_hidden_input").value = value;  // Update hidden input
+            }
+        });
+        </script>
+
+{{ next_button }}
+
+{{ endblock }}

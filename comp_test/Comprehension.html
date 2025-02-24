@@ -5,7 +5,16 @@
 
 {{ block content }}
 
+    <!-- Prevent oTree from displaying the default generic error -->
+    <style>
+        .otree-form-errors {
+            display: none;
+        }
+    </style>
+
+    <!-- Display form fields normally -->
     {{ formfields }}
+
     {{ next_button }}
 
 {{ endblock }}

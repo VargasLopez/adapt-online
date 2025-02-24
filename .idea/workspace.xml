@@ -4,19 +4,13 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="Project name update">
-      <change afterPath="$PROJECT_DIR$/ewe1/Intro.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="All the way up to the comprehension test">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/comp_test/Comprehension.html" beforeDir="false" afterPath="$PROJECT_DIR$/comp_test/Comprehension.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/consent/Informed_Consent.html" beforeDir="false" afterPath="$PROJECT_DIR$/consent/Informed_Consent.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/consent/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/consent/__init__.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/db.sqlite3" beforeDir="false" afterPath="$PROJECT_DIR$/db.sqlite3" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ewe1/EWEfirst.html" beforeDir="false" afterPath="$PROJECT_DIR$/ewe1/EWEfirst.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ewe1/Intro.html" beforeDir="false" afterPath="$PROJECT_DIR$/ewe1/Intro.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ewe1/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/ewe1/__init__.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ewe2/EWEsecond.html" beforeDir="false" afterPath="$PROJECT_DIR$/ewe2/EWEsecond.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ewe3/EWEthird.html" beforeDir="false" afterPath="$PROJECT_DIR$/ewe3/EWEthird.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ewe3/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/ewe3/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ewe3/Outro.html" beforeDir="false" afterPath="$PROJECT_DIR$/ewe3/Outro.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -164,7 +158,7 @@
       <workItem from="1739957373225" duration="595000" />
       <workItem from="1739972999526" duration="6000" />
       <workItem from="1740399413828" duration="1094000" />
-      <workItem from="1740410395838" duration="3845000" />
+      <workItem from="1740410395838" duration="5133000" />
     </task>
     <task id="LOCAL-00001" summary="Better treatments">
       <option name="closed" value="true" />
@@ -310,7 +304,15 @@
       <option name="project" value="LOCAL" />
       <updated>1739440116024</updated>
     </task>
-    <option name="localTasksCounter" value="19" />
+    <task id="LOCAL-00019" summary="All the way up to the comprehension test">
+      <option name="closed" value="true" />
+      <created>1740421392164</created>
+      <option name="number" value="00019" />
+      <option name="presentableId" value="LOCAL-00019" />
+      <option name="project" value="LOCAL" />
+      <updated>1740421392164</updated>
+    </task>
+    <option name="localTasksCounter" value="20" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -334,6 +336,7 @@
     <MESSAGE value="Cleaning" />
     <MESSAGE value="Informed consent done" />
     <MESSAGE value="Project name update" />
-    <option name="LAST_COMMIT_MESSAGE" value="Project name update" />
+    <MESSAGE value="All the way up to the comprehension test" />
+    <option name="LAST_COMMIT_MESSAGE" value="All the way up to the comprehension test" />
   </component>
 </project>

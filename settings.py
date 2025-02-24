@@ -3,7 +3,7 @@ SESSION_CONFIGS = [
     dict(name='online',
          num_demo_participants=30,
          app_sequence=['consent', 'ewe1', 'ewe2', 'ewe3',
-                       'instruction_tabs', 'comp_test', 'charity_recall',
+                       'instruction_tabs', 'comp_test', 'vass_before', 'charity_recall',
                        'main_task', 'panas', 'extra', 'demographics', 'payment_info'],
          completionlink='www.google.com',
          ),

@@ -1,16 +1,22 @@
 {% extends 'global/Page.html' %}
 {% block title %}
-    <b>
-        Part 1
-    </b>
+    <b>Part 1</b>
 {% endblock %}
 
 {% block content %}
 
-    <p>
-        Thanks for your answers, you'll now read the instructions of the task.
-    </p>
+    <!-- Framed box for the text -->
+    <div style="border: 1px solid #ccc; padding: 15px; border-radius: 8px; background-color: #f9f9f9;">
 
-    {{ next_button }}
+        <p>
+            Thanks for your answers. You'll now read the instructions for the task.
+        </p>
+
+    </div>
+
+    <!-- Add space before the Next button -->
+    <div style="margin-top: 20px;">
+        {{ next_button }}
+    </div>
 
 {% endblock %}

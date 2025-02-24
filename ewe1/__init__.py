@@ -1,6 +1,6 @@
 from otree.api import *
 
-doc = 'Part 1: Extreme weather event experience 1'
+doc = 'Extreme weather event experience 1'
 
 class C(BaseConstants):
     NAME_IN_URL = 'ewe1'
