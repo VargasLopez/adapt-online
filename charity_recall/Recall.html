@@ -1,6 +1,7 @@
 {{ extends 'global/Page.html' }}
+
 {{ block title }}
-<p><b>Part 1: Exercise</b></p>
+    <p><b>Part 1</b></p>
 {{ endblock }}
 
 {{ block content }}
@@ -9,40 +10,66 @@
     Before deciding on the adaptation option, we would like you to carefully answer the following question.
 </p>
 
-    {% if participant.recall == 'C' %}
-        <p>
-            Take a moment to remember what you did a week ago.
-            What comes to mind?
-            Think back to a usual day from last week.
-            Focus on any specific event you would like to share in a brief paragraph.
-        </p>
-    {% elif participant.recall == 'T1' %}
-        <p>
-            Take a moment to remember a time when your day was affected notably by an Extreme Weather Event.
-            What comes to mind?
-            If possible, focus on the negative things that happened and the details about this memory that make it
-            negative to you.
-            Please share what you remember in a brief paragraph.
-        </p>
-    {% else %}
-        <p>
-            Take a moment to remember a time during the COVID-19 pandemic that stands out because it affected you notably.
-            What comes to mind?
-            If possible, focus on the negative things that happened and the details about this memory that make it
-            negative to you.
-            Please share what you remember in a brief paragraph.
-        </p>
-    {% endif %}
+{% if participant.recall == 'week' %}
+    <p>
+        Take a moment to remember what you did last week.
+        What comes to mind?
+        Think back to a usual day from last week.
+        Focus on any specific event you would like to share in a brief paragraph.
+    </p>
+{% elif participant.recall == 'covid' %}
+    <p>
+        Take a moment to remember a time during the COVID-19 pandemic that stands out because it affected you notably.
+        What comes to mind?
+        Focus on the negative things that happened and the details about this memory that make it negative to you.
+        Please share what you remember in a brief paragraph.
+    </p>
+{% else %}
+    <p>
+        Take a moment to remember a time when your day was affected notably by an Extreme Weather Event.
+        What comes to mind?
+        Focus on the negative things that happened and the details about this memory that make it negative to you.
+        Please share what you remember in a brief paragraph.
+    </p>
+{% endif %}
 
+<p>There's no pressure to be perfect in your writing. The focus here is on your personal experience.</p>
+
+<!-- The reflection textarea -->
 <p>
-    There's no pressure to be perfect in your writing. The focus here is on your personal experience.
+    <textarea
+        class="form-control" rows="7"
+        id="id_comment" name="reflection"
+        onpaste="return false;"
+        ondrop="return false;">
+        {{ previous_input }}
+    </textarea>
+    {% formfield_errors 'reflection' %}
 </p>
 
-<p>
-  <textarea class="form-control" rows="7" id="id_comment" name="reflection">{{ previous_input }}</textarea>
-  {% formfield_errors 'reflection' %}
-</p>
-
+<!-- Your Next button as usual -->
 {{ next_button }}
+
+<!-- JavaScript to further block copying/cutting/pasting -->
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const textArea = document.getElementById('id_comment');
+
+        // Block "paste" (CTRL+V, right-click paste, etc.)
+        textArea.addEventListener('paste', function(e) {
+            e.preventDefault();
+        });
+
+        // Block "copy" from the textarea (optional)
+        textArea.addEventListener('copy', function(e) {
+            e.preventDefault();
+        });
+
+        // Block "cut" from the textarea (optional)
+        textArea.addEventListener('cut', function(e) {
+            e.preventDefault();
+        });
+    });
+</script>
 
 {{ endblock }}

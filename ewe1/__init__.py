@@ -2,7 +2,7 @@ import pandas as pd
 import json
 from otree.api import *
 
-doc = 'Location & EWE experience 1'
+doc = 'Extreme weather event experience 1'
 
 
 class C(BaseConstants):
@@ -40,7 +40,6 @@ class Group(BaseGroup):
 
 
 class Player(BasePlayer):
-    # Allow blanks so we can do a custom error_message instead of the default
     location_1 = models.StringField(
         choices=states,
         label="In what state do you live?",
@@ -68,8 +67,8 @@ class location(Page):
     form_model = "player"
     form_fields = ["location_1", "location_2"]
 
-    # ---- Custom error message instead of default ----
     def error_message(self, values):
+        # If you'd like a single combined message:
         if not values['location_1'] or not values['location_2']:
             return "Please select both a State and a County before continuing."
 

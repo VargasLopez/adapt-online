@@ -6,9 +6,14 @@
 
 {{ block content }}
 
+<!-- oTree will place the custom error next to 'location_1' if you return errors['location_1'],
+     or at the top if you return a single string. -->
 {{ formfield 'location_1' }}
 
-{{ formfield 'location_2' }}
+<!-- We render the second formfield because we need a dynamic dropdown.
+     But, we can also do:
+         {{ formfield 'location_2' }}
+     and skip the custom <select> / JS. -->
 
 {{ formfield_errors 'location_2' }}
 <label for="id_location_2">In which county of this state do you live?</label>
@@ -58,6 +63,7 @@
     });
 </script>
 
+<!-- The Next button is never disabled; user can click any time. -->
 <div style="margin-top: 20px;">
     {{ next_button }}
 </div>
