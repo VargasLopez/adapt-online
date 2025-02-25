@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="location correct">
+    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="charity ok, but need to double-check with Ak">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/charity_recall/Charity_selection.html" beforeDir="false" afterPath="$PROJECT_DIR$/charity_recall/Charity_selection.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/db.sqlite3" beforeDir="false" afterPath="$PROJECT_DIR$/db.sqlite3" afterDir="false" />
@@ -164,7 +164,7 @@
       <workItem from="1740399413828" duration="1094000" />
       <workItem from="1740410395838" duration="13420000" />
       <workItem from="1740471132354" duration="11081000" />
-      <workItem from="1740483115252" duration="2104000" />
+      <workItem from="1740483115252" duration="2463000" />
     </task>
     <task id="LOCAL-00001" summary="Better treatments">
       <option name="closed" value="true" />
@@ -334,7 +334,15 @@
       <option name="project" value="LOCAL" />
       <updated>1740481340483</updated>
     </task>
-    <option name="localTasksCounter" value="22" />
+    <task id="LOCAL-00022" summary="charity ok, but need to double-check with Ak">
+      <option name="closed" value="true" />
+      <created>1740485604330</created>
+      <option name="number" value="00022" />
+      <option name="presentableId" value="LOCAL-00022" />
+      <option name="project" value="LOCAL" />
+      <updated>1740485604330</updated>
+    </task>
+    <option name="localTasksCounter" value="23" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -361,6 +369,7 @@
     <MESSAGE value="All the way up to the comprehension test" />
     <MESSAGE value="vass_before correct (maybe)" />
     <MESSAGE value="location first" />
-    <option name="LAST_COMMIT_MESSAGE" value="location first" />
+    <MESSAGE value="charity ok, but need to double-check with Ak" />
+    <option name="LAST_COMMIT_MESSAGE" value="charity ok, but need to double-check with Ak" />
   </component>
 </project>
