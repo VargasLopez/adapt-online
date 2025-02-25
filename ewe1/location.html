@@ -1,0 +1,96 @@
+{{ extends 'global/Page.html' }}
+
+{{ block title }}
+<p><b>Part 1</b></p>
+{{ endblock }}
+
+{{ block content }}
+
+<!-- State dropdown -->
+{{ formfield 'location_1' }}
+
+<!-- County dropdown (Ensure it's included properly) -->
+{{ formfield_errors 'location_2' }}
+<label for="id_location_2">In which county of this state do you live?</label>
+<select id="id_location_2" name="location_2">
+    <option value="" selected>Select a county...</option>
+</select>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const countiesByState = JSON.parse(`{{ counties_by_state_json|safe }}`);
+        let stateSelect = document.getElementById("id_location_1");
+        let countySelect = document.getElementById("id_location_2");
+        let nextButton = document.querySelector("button[type='submit']");
+        let errorDiv = document.getElementById("custom-error");
+
+        function updateCounties() {
+            let state = stateSelect.value;
+            countySelect.innerHTML = "";
+
+            if (state in countiesByState) {
+                let defaultOption = new Option("Select a county...", "");
+                countySelect.add(defaultOption);
+
+                countiesByState[state].forEach(county => {
+                    let option = new Option(county, county);
+                    countySelect.add(option);
+                });
+
+                countySelect.disabled = false;
+            } else {
+                let defaultOption = new Option("No counties available", "");
+                countySelect.add(defaultOption);
+                countySelect.disabled = true;
+            }
+
+            // ✅ Restore previous selection if available
+            let previousSelection = "{{ player.field_maybe_none('location_2') }}";
+            if (previousSelection !== "None" && previousSelection !== "") {
+                countySelect.value = previousSelection;
+            }
+
+            // ✅ Ensure button is enabled
+            nextButton.disabled = false;
+        }
+
+        // ✅ Prevent oTree from displaying default validation errors
+        stateSelect.setAttribute("oninvalid", "return false;");
+        countySelect.setAttribute("oninvalid", "return false;");
+
+        // Run function when state is changed
+        stateSelect.addEventListener("change", updateCounties);
+
+        // ✅ Ensure the county dropdown repopulates properly
+        updateCounties();
+
+        // ✅ Custom validation: Show message without disabling Next button
+        document.querySelector("form").addEventListener("submit", function (event) {
+            let state = stateSelect.value;
+            let county = countySelect.value;
+
+            if (!state || !county) {
+                event.preventDefault();  // Stop form submission
+                errorDiv.innerHTML = "⚠️ Please select both a **State** and a **County** before continuing.";
+                errorDiv.style.color = "crimson";
+            } else {
+                errorDiv.innerHTML = "";  // ✅ Clear error message when input is valid
+            }
+        });
+
+        // ✅ When a county is selected, remove error message
+        countySelect.addEventListener("change", function () {
+            errorDiv.innerHTML = "";
+        });
+    });
+</script>
+
+<!-- ✅ Custom error message -->
+<p id="custom-error" style="font-weight: bold;"></p>
+
+    <!-- Add space before the Next button -->
+    <div style="margin-top: 20px;">
+        {{ next_button }}
+    </div>
+
+{{ endblock }}

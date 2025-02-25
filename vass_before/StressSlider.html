@@ -36,7 +36,14 @@
 
     <p style="margin-bottom:0.5cm;"></p>
 
-        <p>On the line below, indicate how stressed you felt in the past few minutes, since the beginning of the study.</p>
+        <p>
+            On the line below, indicate how stressed you felt in the past few minutes, since the beginning of the study.
+        </p>
+
+        <p>
+            <i>Click on the blue bar to reveal the slider</i>
+        </p>
+
         <div id="sliders_here_stress">
         </div>
         <p style="margin-bottom:0.5cm;"></p>
@@ -76,7 +83,7 @@
             // Update both feedback text and hidden input field when the slider changes
             slider1.hook = function(slider, value) {
                 document.getElementById("custom_feedback_stress").innerHTML =
-                    `<b>My stress level is ${value}%. </b>`;
+                    `<b>My stress level is ${value} </b>`;
 
                 document.getElementById("slider_hidden_input").value = value;  // Update hidden input
             }

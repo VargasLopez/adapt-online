@@ -29,7 +29,4 @@ class EWEthird(Page):
     form_model = 'player'
     form_fields = ['q15', 'q16', 'q17', 'q18', 'q19', 'q20']
 
-class Outro(Page):
-    form_model = 'player'
-
-page_sequence = [EWEthird, Outro]
+page_sequence = [EWEthird]
