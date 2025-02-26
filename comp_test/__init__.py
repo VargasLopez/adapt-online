@@ -16,6 +16,13 @@ class Group(BaseGroup):
 class Player(BasePlayer):
     num_failed_attempts = models.IntegerField(initial=0)
     failed_too_many = models.BooleanField(initial=False)
+
+    quiz1_errors = models.IntegerField(initial=0)
+    quiz2_errors = models.IntegerField(initial=0)
+    quiz3_errors = models.IntegerField(initial=0)
+    quiz4_errors = models.IntegerField(initial=0)
+    quiz5_errors = models.IntegerField(initial=0)
+
     quiz1 = models.StringField(
         label='What are the maximum points you can invest if you choose Adaptation Option A?',
         choices=['80', '70', '40'],
@@ -75,6 +82,13 @@ class Comprehension(Page):
 
         if errors:
             player.num_failed_attempts += 1
+
+            # Also increment each question's error counter
+            for qname in errors.keys():
+                # e.g. qname = 'quiz1'
+                error_field = f'{qname}_errors'  # => 'quiz1_errors'
+                setattr(player, error_field, getattr(player, error_field) + 1)
+
             if player.num_failed_attempts >= 3:
                 player.failed_too_many = True  # Redirect to 'Failed' page
             else:
