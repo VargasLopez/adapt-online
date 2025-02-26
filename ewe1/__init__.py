@@ -24,7 +24,7 @@ class Group(BaseGroup):
     pass
 
 class Player(BasePlayer):
-    location_1 = models.StringField(choices=states, blank=True)
+    location_1 = models.StringField(choices=states, blank=True, label="In what state do you live?")
     location_2 = models.StringField(blank=True)
 
     # 6 impacts x 4 checkboxes each => 24 BooleanFields

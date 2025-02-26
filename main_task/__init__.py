@@ -29,8 +29,8 @@ class Player(BasePlayer):
         widget=widgets.RadioSelect,
     )
 
-    use_a = models.IntegerField(max=C.MAX_A, min=C.MIN_A)
-    use_b = models.IntegerField(max=C.MAX_B, min=C.MIN_B)
+    use_a = models.IntegerField(max=C.MAX_A, min=C.MIN_A, blank=True)
+    use_b = models.IntegerField(max=C.MAX_B, min=C.MIN_B, blank=True)
     use = models.IntegerField()
     hit = models.IntegerField()
     random_weather = models.IntegerField(initial=0)
@@ -91,6 +91,11 @@ class OpA(Page):
     form_fields = ['use_a']
 
     @staticmethod
+    def error_message(player, values):
+        if values['use_a'] is None:
+            return "Please answer this question before continuing."
+
+    @staticmethod
     def is_displayed(player: Player):
         return player.first_dec == "Adaptation Option A"
 
@@ -106,6 +111,11 @@ class OpB(Page):
 
     form_model = 'player'
     form_fields = ['use_b']
+
+    @staticmethod
+    def error_message(player, values):
+        if values['use_b'] is None:
+            return "Please answer this question before continuing."
 
     @staticmethod
     def is_displayed(player: Player):

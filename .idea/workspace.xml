@@ -4,8 +4,18 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="errors message in EWE solved">
-      <change beforePath="$PROJECT_DIR$/comp_test/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/comp_test/__init__.py" afterDir="false" />
+    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="comprehension test question fails track complete">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/charity_recall/Charity_selection.html" beforeDir="false" afterPath="$PROJECT_DIR$/charity_recall/Charity_selection.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/consent/Informed_Consent.html" beforeDir="false" afterPath="$PROJECT_DIR$/consent/Informed_Consent.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/db.sqlite3" beforeDir="false" afterPath="$PROJECT_DIR$/db.sqlite3" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ewe1/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/ewe1/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_task/FeedbackA.html" beforeDir="false" afterPath="$PROJECT_DIR$/main_task/FeedbackA.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_task/FeedbackB.html" beforeDir="false" afterPath="$PROJECT_DIR$/main_task/FeedbackB.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_task/FeedbackC.html" beforeDir="false" afterPath="$PROJECT_DIR$/main_task/FeedbackC.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_task/OpA.html" beforeDir="false" afterPath="$PROJECT_DIR$/main_task/OpA.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_task/OpB.html" beforeDir="false" afterPath="$PROJECT_DIR$/main_task/OpB.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_task/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/main_task/__init__.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -163,7 +173,7 @@
       <workItem from="1740471132354" duration="11081000" />
       <workItem from="1740483115252" duration="6211000" />
       <workItem from="1740560180448" duration="340000" />
-      <workItem from="1740560533529" duration="6426000" />
+      <workItem from="1740560533529" duration="9846000" />
     </task>
     <task id="LOCAL-00001" summary="Better treatments">
       <option name="closed" value="true" />
@@ -365,7 +375,15 @@
       <option name="project" value="LOCAL" />
       <updated>1740566784234</updated>
     </task>
-    <option name="localTasksCounter" value="26" />
+    <task id="LOCAL-00026" summary="comprehension test question fails track complete">
+      <option name="closed" value="true" />
+      <created>1740567546428</created>
+      <option name="number" value="00026" />
+      <option name="presentableId" value="LOCAL-00026" />
+      <option name="project" value="LOCAL" />
+      <updated>1740567546428</updated>
+    </task>
+    <option name="localTasksCounter" value="27" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -396,6 +414,7 @@
     <MESSAGE value="locations clear" />
     <MESSAGE value="locations correct and recall with copy/paste disabled." />
     <MESSAGE value="errors message in EWE solved" />
-    <option name="LAST_COMMIT_MESSAGE" value="errors message in EWE solved" />
+    <MESSAGE value="comprehension test question fails track complete" />
+    <option name="LAST_COMMIT_MESSAGE" value="comprehension test question fails track complete" />
   </component>
 </project>
