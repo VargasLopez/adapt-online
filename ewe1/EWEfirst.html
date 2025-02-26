@@ -1,71 +1,208 @@
 {% extends 'global/Page.html' %}
+
 {% block title %}
 <p><b>Part 1</b></p>
 {% endblock %}
 
 {% block content %}
 
-<p>Below are some of the impacts of Extreme Weather Events. Have they affected you in the past? <em>Please select
-    <u>all</u> that apply for each row.</em></p>
 
-<form method="post" id="my_form">
+<p>
+    Below are some of the impacts of Extreme Weather Events. Have they affected you in the past?
+</p>
+
+<p>
+    <em>Please select <u>all</u> that apply for each row.</em>
+</p>
+
+<form method="post">
+
     <table class="table table-striped">
         <tr>
             <th></th>
-            <th><br>Affected <br>me</th>
-            <th><br>Affected <br>people that<br> I know</th>
-            <th><br>Not affected<br>in any way</th>
-            <th><br>Don't know</th>
+            <th>Affected me</th>
+            <th>Affected people I know</th>
+            <th>Not affected</th>
+            <th>Don't know</th>
         </tr>
-        {% for field in form %}
+
+        <!-- ROW 1: Floods -->
         <tr>
-            <th>{{ field.label }}</th>
+            <th>Floods (causing property damage)</th>
             <td>
-                <input type="checkbox" name="{{ field.name }}" value="1" class="affected-me affected">
+              <input type="checkbox" name="q1_1" value="True"
+                class="affected-me"
+                {% if player.q1_1 %} checked {% endif %} />
             </td>
             <td>
-                <input type="checkbox" name="{{ field.name }}" value="2" class="affected-others affected">
+              <input type="checkbox" name="q1_2" value="True"
+                class="affected-others"
+                {% if player.q1_2 %} checked {% endif %} />
             </td>
             <td>
-                <input type="checkbox" name="{{ field.name }}" value="3" class="not-affected neutral">
+              <input type="checkbox" name="q1_3" value="True"
+                class="not-affected"
+                {% if player.q1_3 %} checked {% endif %} />
             </td>
             <td>
-                <input type="checkbox" name="{{ field.name }}" value="4" class="dont-know neutral">
+              <input type="checkbox" name="q1_4" value="True"
+                class="dont-know"
+                {% if player.q1_4 %} checked {% endif %} />
             </td>
         </tr>
-        {% endfor %}
+
+        <!-- ROW 2: Heat waves -->
+        <tr>
+            <th>Health impacts from heat waves (dehydration, heat stroke, etc.)</th>
+            <td>
+              <input type="checkbox" name="q2_1" value="True"
+                class="affected-me"
+                {% if player.q2_1 %} checked {% endif %} />
+            </td>
+            <td>
+              <input type="checkbox" name="q2_2" value="True"
+                class="affected-others"
+                {% if player.q2_2 %} checked {% endif %} />
+            </td>
+            <td>
+              <input type="checkbox" name="q2_3" value="True"
+                class="not-affected"
+                {% if player.q2_3 %} checked {% endif %} />
+            </td>
+            <td>
+              <input type="checkbox" name="q2_4" value="True"
+                class="dont-know"
+                {% if player.q2_4 %} checked {% endif %} />
+            </td>
+        </tr>
+
+        <!-- ROW 3: Cold temperatures -->
+        <tr>
+            <th>Health impacts from cold temperatures (frostbite, etc.)</th>
+            <td>
+              <input type="checkbox" name="q3_1" value="True"
+                class="affected-me"
+                {% if player.q3_1 %} checked {% endif %} />
+            </td>
+            <td>
+              <input type="checkbox" name="q3_2" value="True"
+                class="affected-others"
+                {% if player.q3_2 %} checked {% endif %} />
+            </td>
+            <td>
+              <input type="checkbox" name="q3_3" value="True"
+                class="not-affected"
+                {% if player.q3_3 %} checked {% endif %} />
+            </td>
+            <td>
+              <input type="checkbox" name="q3_4" value="True"
+                class="dont-know"
+                {% if player.q3_4 %} checked {% endif %} />
+            </td>
+        </tr>
+
+        <!-- ROW 4: Severe winds -->
+        <tr>
+            <th>Severe winds (causing property damage or injuries)</th>
+            <td>
+              <input type="checkbox" name="q4_1" value="True"
+                class="affected-me"
+                {% if player.q4_1 %} checked {% endif %} />
+            </td>
+            <td>
+              <input type="checkbox" name="q4_2" value="True"
+                class="affected-others"
+                {% if player.q4_2 %} checked {% endif %} />
+            </td>
+            <td>
+              <input type="checkbox" name="q4_3" value="True"
+                class="not-affected"
+                {% if player.q4_3 %} checked {% endif %} />
+            </td>
+            <td>
+              <input type="checkbox" name="q4_4" value="True"
+                class="dont-know"
+                {% if player.q4_4 %} checked {% endif %} />
+            </td>
+        </tr>
+
+        <!-- ROW 5: Droughts -->
+        <tr>
+            <th>Droughts</th>
+            <td>
+              <input type="checkbox" name="q5_1" value="True"
+                class="affected-me"
+                {% if player.q5_1 %} checked {% endif %} />
+            </td>
+            <td>
+              <input type="checkbox" name="q5_2" value="True"
+                class="affected-others"
+                {% if player.q5_2 %} checked {% endif %} />
+            </td>
+            <td>
+              <input type="checkbox" name="q5_3" value="True"
+                class="not-affected"
+                {% if player.q5_3 %} checked {% endif %} />
+            </td>
+            <td>
+              <input type="checkbox" name="q5_4" value="True"
+                class="dont-know"
+                {% if player.q5_4 %} checked {% endif %} />
+            </td>
+        </tr>
+
+        <!-- ROW 6: Wildfires -->
+        <tr>
+            <th>Wildfires</th>
+            <td>
+              <input type="checkbox" name="q6_1" value="True"
+                class="affected-me"
+                {% if player.q6_1 %} checked {% endif %} />
+            </td>
+            <td>
+              <input type="checkbox" name="q6_2" value="True"
+                class="affected-others"
+                {% if player.q6_2 %} checked {% endif %} />
+            </td>
+            <td>
+              <input type="checkbox" name="q6_3" value="True"
+                class="not-affected"
+                {% if player.q6_3 %} checked {% endif %} />
+            </td>
+            <td>
+              <input type="checkbox" name="q6_4" value="True"
+                class="dont-know"
+                {% if player.q6_4 %} checked {% endif %} />
+            </td>
+        </tr>
     </table>
+
+    {{ next_button }}
 </form>
-
-{{ formfield_errors 'q1' }}
-{{ formfield_errors 'q2' }}
-{{ formfield_errors 'q3' }}
-{{ formfield_errors 'q4' }}
-{{ formfield_errors 'q5' }}
-{{ formfield_errors 'q6' }}
-
-{{ next_button }}
 
 <script>
     document.addEventListener('DOMContentLoaded', function () {
-        // Select all rows in the table
-        const rows = document.querySelectorAll('tr');
+        const rows = document.querySelectorAll('table tr');
 
         rows.forEach(row => {
-            // Get checkboxes in the row
+            // Identify the 4 checkboxes by their classes
             const affectedMe = row.querySelector('.affected-me');
             const affectedOthers = row.querySelector('.affected-others');
             const notAffected = row.querySelector('.not-affected');
             const dontKnow = row.querySelector('.dont-know');
 
+            // Skip header rows or any row that doesn't have all 4 classes
             if (affectedMe && affectedOthers && notAffected && dontKnow) {
+
                 function toggleNeutralOptions() {
                     if (affectedMe.checked || affectedOthers.checked) {
+                        // If "affected" is checked, uncheck & disable "neutral" boxes
                         notAffected.checked = false;
                         dontKnow.checked = false;
                         notAffected.disabled = true;
                         dontKnow.disabled = true;
                     } else {
+                        // Otherwise, re-enable "neutral"
                         notAffected.disabled = false;
                         dontKnow.disabled = false;
                     }
@@ -73,21 +210,27 @@
 
                 function toggleAffectedOptions() {
                     if (notAffected.checked || dontKnow.checked) {
+                        // If "neutral" is checked, uncheck & disable "affected" boxes
                         affectedMe.checked = false;
                         affectedOthers.checked = false;
                         affectedMe.disabled = true;
                         affectedOthers.disabled = true;
                     } else {
+                        // Otherwise, re-enable "affected"
                         affectedMe.disabled = false;
                         affectedOthers.disabled = false;
                     }
                 }
 
-                // Add event listeners
+                // Listen for changes
                 affectedMe.addEventListener('change', toggleNeutralOptions);
                 affectedOthers.addEventListener('change', toggleNeutralOptions);
                 notAffected.addEventListener('change', toggleAffectedOptions);
                 dontKnow.addEventListener('change', toggleAffectedOptions);
+
+                // Run once on load to reflect already-checked boxes
+                toggleNeutralOptions();
+                toggleAffectedOptions();
             }
         });
     });

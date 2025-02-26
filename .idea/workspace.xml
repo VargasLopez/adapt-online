@@ -4,13 +4,13 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="locations clear">
+    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="locations correct and recall with copy/paste disabled.">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/charity_recall/Recall.html" beforeDir="false" afterPath="$PROJECT_DIR$/charity_recall/Recall.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/charity_recall/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/charity_recall/__init__.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/db.sqlite3" beforeDir="false" afterPath="$PROJECT_DIR$/db.sqlite3" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ewe1/EWEfirst.html" beforeDir="false" afterPath="$PROJECT_DIR$/ewe1/EWEfirst.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ewe1/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/ewe1/__init__.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ewe1/location.html" beforeDir="false" afterPath="$PROJECT_DIR$/ewe1/location.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/vass_before/StressSlider.html" beforeDir="false" afterPath="$PROJECT_DIR$/vass_before/StressSlider.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/vass_before/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/vass_before/__init__.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -166,7 +166,9 @@
       <workItem from="1740399413828" duration="1094000" />
       <workItem from="1740410395838" duration="13420000" />
       <workItem from="1740471132354" duration="11081000" />
-      <workItem from="1740483115252" duration="5650000" />
+      <workItem from="1740483115252" duration="6211000" />
+      <workItem from="1740560180448" duration="340000" />
+      <workItem from="1740560533529" duration="6030000" />
     </task>
     <task id="LOCAL-00001" summary="Better treatments">
       <option name="closed" value="true" />
@@ -352,7 +354,15 @@
       <option name="project" value="LOCAL" />
       <updated>1740485886362</updated>
     </task>
-    <option name="localTasksCounter" value="24" />
+    <task id="LOCAL-00024" summary="locations correct and recall with copy/paste disabled.">
+      <option name="closed" value="true" />
+      <created>1740489430937</created>
+      <option name="number" value="00024" />
+      <option name="presentableId" value="LOCAL-00024" />
+      <option name="project" value="LOCAL" />
+      <updated>1740489430937</updated>
+    </task>
+    <option name="localTasksCounter" value="25" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -381,6 +391,7 @@
     <MESSAGE value="location first" />
     <MESSAGE value="charity ok, but need to double-check with Ak" />
     <MESSAGE value="locations clear" />
-    <option name="LAST_COMMIT_MESSAGE" value="locations clear" />
+    <MESSAGE value="locations correct and recall with copy/paste disabled." />
+    <option name="LAST_COMMIT_MESSAGE" value="locations correct and recall with copy/paste disabled." />
   </component>
 </project>

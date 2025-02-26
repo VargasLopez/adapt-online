@@ -5,6 +5,8 @@
 
 {{ block content }}
 
+{{ formfield_errors slider_field_name }}
+
                 <style>
                     .mgslider-wrapper {
                         border-spacing: 10px;
@@ -84,6 +86,7 @@
             slider1.hook = function(slider, value) {
                 document.getElementById("custom_feedback_stress").innerHTML =
                     `<b>My stress level is ${value} </b>`;
+                hiddenInput.value = value;
 
                 document.getElementById("slider_hidden_input").value = value;  // Update hidden input
             }

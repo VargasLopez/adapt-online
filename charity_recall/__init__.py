@@ -68,7 +68,7 @@ class Recall(Page):
 
     @staticmethod
     def is_displayed(player: Player):
-        return player.recall not in ['control']  # Skip this page if assigned to the second control condition
+        return player.recall not in ['control']  # Skip this page if assigned to the control condition
 
     def error_message(player, values):
         reflection_text = values['reflection'].strip()
