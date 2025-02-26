@@ -1,0 +1,165 @@
+{{ extends 'global/Page.html' }}
+{{ block title }}
+<p><b>Part 2</b></p>
+{{ endblock }}
+
+{{ block content }}
+
+{{ formfield_errors slider_field_name }}
+
+                <style>
+                    .mgslider-wrapper {
+                        border-spacing: 10px;
+                    }
+                    .mgslider-limit {
+                        width: 10%;
+                        min-width: 75px;
+                        height: 40px;
+                        margin: 100px;
+                        text-align: center;
+                        background: #eee;
+                        border: 1px solid #888;
+                    }
+                    .mgslider-limit, .mgslider-value {
+                        font-variant-numeric: tabular-nums;
+                    }
+                    .mgslider-before {
+                        height: 16px;
+                        width: 100%;
+                        background: #1e5bff;
+                    }
+                    .mgslider-feedback {
+                        -webkit-user-select: none;
+                        -ms-user-select: none;
+                        user-select: none;
+                        display: none;
+                    }
+                </style>
+
+<p style="margin-bottom:0.5cm;"></p>
+
+
+    {% if participant.recall == 'control' %}
+
+            <p>
+                On the line below, indicate how stressed you felt in the past few minutes.
+            </p>
+
+            <p>
+                <i>Click on the blue bar to reveal the slider</i>
+            </p>
+
+            <div id="sliders_here_stress">
+            </div>
+            <p style="margin-bottom:0.5cm;"></p>
+            <p id="custom_feedback_stress_control"></p>
+
+            <script src="{{ static 'mgslider.js' }}"></script>
+
+    {% else %}
+
+            <p>
+                Answer the following regarding the paragraph you recently wrote in Part 1.
+            </p>
+
+            <!-- Reflection Frame -->
+            <div style="border: 2px solid #ccc; padding: 15px; margin: 15px 0; background-color: #f9f9f9;">
+                <p><i><b>Your personal experience:</b></i></p>
+                <p style="margin: 0.5cm; font-style: italic;">
+                    {{ reflection }}
+                </p>
+            </div>
+
+            <div style="margin-top: 50px;"></div>
+
+            <p>
+                On the line below answer how stressful was it for you to recall and write about this experience?
+            </p>
+
+            <p>
+                <i>Click on the blue bar to reveal the slider</i>
+            </p>
+
+            <div id="sliders_here_stress">
+            </div>
+            <p style="margin-bottom:0.5cm;"></p>
+            <p id="custom_feedback_stress_recall"></p>
+
+            <script src="{{ static 'mgslider.js' }}"></script>
+
+            <div style="margin-top: 50px;"></div>
+
+            <p>How emotionally charged was it for you to recall this experience?</p>
+            <p style="margin: 0.5cm">
+                0 (not at all emotionally charged) &nbsp;
+                {{ for choice in form.emotional }}
+                    {{ choice }}
+                {{ endfor }}
+                &nbsp; 10 (extremely emotionally charged)
+            </p>
+
+            <p style="margin: 1.5cm;"></p>
+
+            <p>Please describe how you felt while writing the paragraph:</p>
+
+            <p>
+              <textarea class="form-control" rows="5" id="id_howfelt" name="how_felt">{{ previous_how_felt }}</textarea>
+              {% formfield_errors 'how_felt' %}
+            </p>
+
+            <p style="margin: 1.5cm;"></p>
+
+    {% endif %}
+
+
+        <script>
+        $(document).ready(function() {
+            slider1 = new mgslider("slider_stress", 0, 100, 1);
+            slider1.print(document.getElementById("sliders_here_stress"));
+
+            // Create a hidden input field linked to oTree's form system
+            let hiddenInput = document.createElement("input");
+            hiddenInput.type = "hidden";
+            hiddenInput.name = "{{ slider_field_name }}";  // Inject Python variable
+            hiddenInput.id = "slider_hidden_input";
+            document.getElementById("sliders_here_stress").appendChild(hiddenInput);
+
+            // Append labels manually
+            let sliderContainer = document.getElementById("sliders_here_stress");
+            let labelContainer = document.createElement("div");
+            labelContainer.style.display = "flex";
+            labelContainer.style.justifyContent = "space-between";
+            labelContainer.style.width = "100%";
+            labelContainer.style.marginTop = "5px";
+
+            let leftLabel = document.createElement("span");
+            leftLabel.innerHTML = "Not at all stressed";
+            let rightLabel = document.createElement("span");
+            rightLabel.innerHTML = "Extremely stressed";
+
+            labelContainer.appendChild(leftLabel);
+            labelContainer.appendChild(rightLabel);
+            sliderContainer.appendChild(labelContainer);
+
+        // Figure out which feedback <p> is in the DOM
+        let controlFeedback = document.getElementById("custom_feedback_stress_control");
+        let recallFeedback = document.getElementById("custom_feedback_stress_recall");
+
+        // Update feedback on each slider move
+        slider1.hook = function(slider, value) {
+            // Only update #custom_feedback_stress_control if it exists
+            if (controlFeedback) {
+                controlFeedback.innerHTML = `<b>Around ${value} stressed.</b>`;
+            }
+            // Only update #custom_feedback_stress_recall if it exists
+            if (recallFeedback) {
+                recallFeedback.innerHTML = `<b>It was ${value} stressful.</b>`;
+            }
+            hiddenInput.value = value;
+        }
+        });
+        </script>
+
+{{ next_button }}
+
+{{ endblock }}
