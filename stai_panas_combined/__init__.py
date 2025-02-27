@@ -1,6 +1,6 @@
 from otree.api import *
 
-doc = 'Combined STAI + PANAS in one app, with 4 pages and 2 templates.'
+doc = 'Combined STAI + PANAS in one app'
 
 
 class C(BaseConstants):

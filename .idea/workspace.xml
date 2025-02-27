@@ -4,19 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="STAI and PANAS with reflection">
-      <change afterPath="$PROJECT_DIR$/stai_panas_combined/PanasFirst.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/stai_panas_combined/PanasSecond.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/stai_panas_combined/StaiFirst.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/stai_panas_combined/StaiSecond.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/stai_panas_combined/__init__.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/db.sqlite3" beforeDir="false" afterPath="$PROJECT_DIR$/db.sqlite3" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/panas/Panas.html" beforeDir="false" afterPath="$PROJECT_DIR$/panas/Panas.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/settings.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/stai/Stai.html" beforeDir="false" afterPath="$PROJECT_DIR$/stai/Stai.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/stai/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/stai/__init__.py" afterDir="false" />
-    </list>
+    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="stai and panas in one and randomly appear" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -176,7 +164,7 @@
       <workItem from="1740560180448" duration="340000" />
       <workItem from="1740560533529" duration="16218000" />
       <workItem from="1740582592395" duration="3120000" />
-      <workItem from="1740646199460" duration="15331000" />
+      <workItem from="1740646199460" duration="15623000" />
     </task>
     <task id="LOCAL-00001" summary="Better treatments">
       <option name="closed" value="true" />
@@ -410,7 +398,15 @@
       <option name="project" value="LOCAL" />
       <updated>1740656699955</updated>
     </task>
-    <option name="localTasksCounter" value="30" />
+    <task id="LOCAL-00030" summary="stai and panas in one and randomly appear">
+      <option name="closed" value="true" />
+      <created>1740665533090</created>
+      <option name="number" value="00030" />
+      <option name="presentableId" value="LOCAL-00030" />
+      <option name="project" value="LOCAL" />
+      <updated>1740665533090</updated>
+    </task>
+    <option name="localTasksCounter" value="31" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -428,7 +424,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Personal well-being UK, Despair proxy." />
     <MESSAGE value="Details." />
     <MESSAGE value="python versions issue" />
     <MESSAGE value="git method" />
@@ -453,6 +448,7 @@
     <MESSAGE value="OpA and OpB with error feedback corrected." />
     <MESSAGE value="VASS before and after correct." />
     <MESSAGE value="STAI and PANAS with reflection" />
-    <option name="LAST_COMMIT_MESSAGE" value="STAI and PANAS with reflection" />
+    <MESSAGE value="stai and panas in one and randomly appear" />
+    <option name="LAST_COMMIT_MESSAGE" value="stai and panas in one and randomly appear" />
   </component>
 </project>
