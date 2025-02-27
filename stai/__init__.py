@@ -60,6 +60,6 @@ class Stai(Page):
         player.stai_score = (sum(getattr(player, f) for f in C.ANXIETY_INDUCING_FIELDS)
                              - sum(getattr(player, f) for f in C.ANXIETY_REDUCING_FIELDS))
         player.anxiety_inducing = sum(getattr(player, f) for f in C.ANXIETY_INDUCING_FIELDS)
-        player.anxiety_reducing = sum(getattr(player, f) for f in C.ANXIETY_INDUCING_FIELDS)
+        player.anxiety_reducing = sum(getattr(player, f) for f in C.ANXIETY_REDUCING_FIELDS)
 
 page_sequence = [Stai]
