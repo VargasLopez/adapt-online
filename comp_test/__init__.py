@@ -73,8 +73,8 @@ class Comprehension(Page):
                      "60 points.",
             'quiz3': "Correct your answer: Adaptation Option B is the most effective in reducing risk.",
             'quiz4': "Correct your answer: Only Adaptation Option B will eliminate the donation to charity.",
-            'quiz5': "Correct your answer: You will make two decisions: choosing the adaptation option and how much "
-                     "to invest."
+            'quiz5': "Correct your answer: You will make two decisions, 1) choosing the adaptation option and "
+                     "2) how much to invest."
         }
 
         # Generate errors only for incorrect answers

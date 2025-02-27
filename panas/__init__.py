@@ -61,7 +61,7 @@ class Player(BasePlayer):
     negative_affect_score = models.IntegerField()
 
 # PAGES
-class Survey(Page):
+class Panas(Page):
     form_model = 'player'
     form_fields = C.FIELDS
 
@@ -70,4 +70,4 @@ class Survey(Page):
         player.positive_affect_score = sum(getattr(player, f) for f in C.POSITIVE_FIELDS)
         player.negative_affect_score = sum(getattr(player, f) for f in C.NEGATIVE_FIELDS)
 
-page_sequence = [Survey]
+page_sequence = [Panas]

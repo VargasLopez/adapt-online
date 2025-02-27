@@ -4,16 +4,22 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="OpA and OpB with error feedback corrected.">
-      <change afterPath="$PROJECT_DIR$/vass_after/StressSliderAfter.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/vass_before/StressSliderBefore.html" afterDir="false" />
+    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="VASS before and after correct.">
+      <change afterPath="$PROJECT_DIR$/panas/Panas.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/stai/Stai.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/stai/__init__.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/comp_test/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/comp_test/__init__.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/db.sqlite3" beforeDir="false" afterPath="$PROJECT_DIR$/db.sqlite3" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/instruction_tabs/templates/instruction_tabs/MyPage.html" beforeDir="false" afterPath="$PROJECT_DIR$/instruction_tabs/templates/instruction_tabs/MyPage.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/demographics/Demographics.html" beforeDir="false" afterPath="$PROJECT_DIR$/demographics/Demographics.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/extra/EmotionalResponse.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/extra/Extraquest.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/extra/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/panas/Survey.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/panas/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/panas/__init__.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/settings.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/vass_after/StressSliderAfter.html" beforeDir="false" afterPath="$PROJECT_DIR$/vass_after/StressSliderAfter.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/vass_after/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/vass_after/__init__.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/vass_before/StressSlider.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/vass_before/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/vass_before/__init__.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -172,7 +178,9 @@
       <workItem from="1740471132354" duration="11081000" />
       <workItem from="1740483115252" duration="6211000" />
       <workItem from="1740560180448" duration="340000" />
-      <workItem from="1740560533529" duration="16145000" />
+      <workItem from="1740560533529" duration="16218000" />
+      <workItem from="1740582592395" duration="3120000" />
+      <workItem from="1740646199460" duration="7026000" />
     </task>
     <task id="LOCAL-00001" summary="Better treatments">
       <option name="closed" value="true" />
@@ -390,14 +398,21 @@
       <option name="project" value="LOCAL" />
       <updated>1740572549735</updated>
     </task>
-    <option name="localTasksCounter" value="28" />
+    <task id="LOCAL-00028" summary="VASS before and after correct.">
+      <option name="closed" value="true" />
+      <created>1740580166613</created>
+      <option name="number" value="00028" />
+      <option name="presentableId" value="LOCAL-00028" />
+      <option name="project" value="LOCAL" />
+      <updated>1740580166613</updated>
+    </task>
+    <option name="localTasksCounter" value="29" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Treatments, a little better" />
     <MESSAGE value="Recall activities without deleting if no characters are met at first." />
     <MESSAGE value="Personal well-being UK, Despair proxy." />
     <MESSAGE value="Details." />
@@ -422,6 +437,7 @@
     <MESSAGE value="errors message in EWE solved" />
     <MESSAGE value="comprehension test question fails track complete" />
     <MESSAGE value="OpA and OpB with error feedback corrected." />
-    <option name="LAST_COMMIT_MESSAGE" value="OpA and OpB with error feedback corrected." />
+    <MESSAGE value="VASS before and after correct." />
+    <option name="LAST_COMMIT_MESSAGE" value="VASS before and after correct." />
   </component>
 </project>
