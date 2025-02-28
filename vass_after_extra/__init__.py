@@ -10,12 +10,16 @@ class C(BaseConstants):
 
 class Subsession(BaseSubsession):
     def creating_session(subsession):
+        print("DEBUG: creating_session has started.")
         for p in subsession.get_players():
+            # For non-control participants, assign a random order:
             if p.participant.recall != 'control':
-                # Create a random order of the three questions
-                order = random.sample(['vass', 'emotional', 'how_felt'], 3)
+                order = random.SystemRandom().sample(['vass', 'emotional', 'how_felt'], 3)
                 p.participant.vars['question_order'] = order
                 p.participant.vars['current_index'] = 0
+                print(f"DEBUG: Participant {p.id_in_session} → question_order = {order}")
+            else:
+                print(f"DEBUG: Participant {p.id_in_session} is 'control', no random order.")
 
 class Group(BaseGroup):
     pass
@@ -30,9 +34,7 @@ class Player(BasePlayer):
         widget=widgets.RadioSelectHorizontal,
         choices=range(11),
     )
-    how_felt = models.LongStringField(
-        blank=True,
-    )
+    how_felt = models.LongStringField(blank=True)
 
 # ----- Control Page (only the slider) -----
 class ControlPage(Page):
@@ -63,9 +65,15 @@ class RandomQuestionPage(Page):
     def get_form_fields(player: Player):
         order = player.participant.vars.get('question_order')
         if order is None:
-            order = ['vass', 'emotional', 'how_felt']
+            # For non-control participants, randomize the order;
+            # for control participants, use a fixed order.
+            if player.participant.recall != 'control':
+                order = random.SystemRandom().sample(['vass', 'emotional', 'how_felt'], 3)
+            else:
+                order = ['vass', 'emotional', 'how_felt']
             player.participant.vars['question_order'] = order
             player.participant.vars['current_index'] = 0
+
         index = player.participant.vars.get('current_index', 0)
         if index < len(order):
             qtype = order[index]
@@ -95,11 +103,18 @@ class RandomQuestionPage(Page):
     def is_displayed(player: Player):
         if player.participant.recall == 'control':
             return False
+
         order = player.participant.vars.get('question_order')
         if order is None:
-            order = ['vass', 'emotional', 'how_felt']
+            # For non-control participants, randomize the order;
+            # for control participants, use a fixed order.
+            if player.participant.recall != 'control':
+                order = random.SystemRandom().sample(['vass', 'emotional', 'how_felt'], 3)
+            else:
+                order = ['vass', 'emotional', 'how_felt']
             player.participant.vars['question_order'] = order
             player.participant.vars['current_index'] = 0
+
         index = player.participant.vars.get('current_index', 0)
         return index < len(order)
 
@@ -107,16 +122,24 @@ class RandomQuestionPage(Page):
     def vars_for_template(player: Player):
         order = player.participant.vars.get('question_order')
         if order is None:
-            order = ['vass', 'emotional', 'how_felt']
+            # For non-control participants, randomize the order;
+            # for control participants, use a fixed order.
+            if player.participant.recall != 'control':
+                order = random.SystemRandom().sample(['vass', 'emotional', 'how_felt'], 3)
+            else:
+                order = ['vass', 'emotional', 'how_felt']
             player.participant.vars['question_order'] = order
             player.participant.vars['current_index'] = 0
+
         index = player.participant.vars.get('current_index', 0)
         qtype = order[index] if index < len(order) else ''
+
         return {
             'question_type': qtype,
             'reflection': getattr(player.participant, 'reflection', ''),
             'slider_field_name': 'slider_stress_after',
-            'previous_how_felt': player.participant.vars.get('temp_how_felt', '')
+            'previous_how_felt': player.participant.vars.get('temp_how_felt', ''),
+            'debug_order': order  # added for debugging purposes
         }
 
     @staticmethod

@@ -1,18 +1,47 @@
 {{ extends "global/Page.html" }}
 {{ block title }}
-<p><b>Part 2 - Random Question</b></p>
+<p><b>Part 2</b></p>
 {{ endblock }}
 
 {{ block content }}
 
-<!-- Load mgslider.js unconditionally -->
-<script src="{{ static 'mgslider.js' }}"></script>
+<p style="color:gray; font-size:small;">
+    DEBUG: question_type is "{{ question_type }}"
+    <br>DEBUG: entire order is "{{ debug_order }}"
+</p>
+
+<style>
+    .mgslider-wrapper {
+        border-spacing: 10px;
+    }
+    .mgslider-limit {
+        width: 10%;
+        min-width: 75px;
+        height: 40px;
+        margin: 100px;
+        text-align: center;
+        background: #eee;
+        border: 1px solid #888;
+    }
+    .mgslider-limit, .mgslider-value {
+        font-variant-numeric: tabular-nums;
+    }
+    .mgslider-before {
+        height: 16px;
+        width: 100%;
+        background: #1e5bff;
+    }
+    .mgslider-feedback {
+        -webkit-user-select: none;
+        -ms-user-select: none;
+        user-select: none;
+        display: none;
+    }
+</style>
 
 {% if question_type == "vass" %}
     {{ formfield_errors slider_field_name }}
-    <p>
-        How stressful was it for you to recall and write about this experience?
-    </p>
+
     <!-- Reflection Frame -->
     <div style="border: 2px solid #ccc; padding: 15px; margin: 15px 0; background-color: #f9f9f9;">
         <p><i><b>Your personal experience:</b></i></p>
@@ -20,27 +49,41 @@
             {{ reflection }}
         </p>
     </div>
+
     <div style="margin-top: 50px;"></div>
+
+    <p>
+        How stressful was it for you to recall and write about this experience?
+    </p>
+
     <p>
         <i>Click on the blue bar to reveal the slider</i>
     </p>
+
     <div id="sliders_here_stress"></div>
     <p style="margin-bottom:0.5cm;"></p>
     <p id="custom_feedback_stress_recall"></p>
+
+        <!-- Load mgslider.js and initialize the slider -->
+    <script src="{{ static 'mgslider.js' }}"></script>
     <script>
         $(document).ready(function() {
+            let sliderContainer = document.getElementById("sliders_here_stress");
+            if (!sliderContainer) {
+                console.error("Slider container not found!");
+                return;
+            }
             let slider1 = new mgslider("slider_stress", 0, 100, 1);
-            slider1.print(document.getElementById("sliders_here_stress"));
+            slider1.print(sliderContainer);
 
-            // Create a hidden input field linked to oTree's form system
+            // Create a hidden input field for oTree
             let hiddenInput = document.createElement("input");
             hiddenInput.type = "hidden";
             hiddenInput.name = "{{ slider_field_name }}";
             hiddenInput.id = "slider_hidden_input";
-            document.getElementById("sliders_here_stress").appendChild(hiddenInput);
+            sliderContainer.appendChild(hiddenInput);
 
             // Append labels manually
-            let sliderContainer = document.getElementById("sliders_here_stress");
             let labelContainer = document.createElement("div");
             labelContainer.style.display = "flex";
             labelContainer.style.justifyContent = "space-between";
@@ -66,7 +109,19 @@
             }
         });
     </script>
+
 {% elif question_type == "emotional" %}
+
+    <!-- Reflection Frame -->
+    <div style="border: 2px solid #ccc; padding: 15px; margin: 15px 0; background-color: #f9f9f9;">
+        <p><i><b>Your personal experience:</b></i></p>
+        <p style="margin: 0.5cm; font-style: italic;">
+            {{ reflection }}
+        </p>
+    </div>
+
+    <div style="margin-top: 50px;"></div>
+
     <p>
         How emotionally charged was it for you to recall this experience?
     </p>
@@ -77,7 +132,19 @@
         {% endfor %}
         &nbsp; 10 (extremely emotionally charged)
     </p>
+
 {% elif question_type == "how_felt" %}
+
+    <!-- Reflection Frame -->
+    <div style="border: 2px solid #ccc; padding: 15px; margin: 15px 0; background-color: #f9f9f9;">
+        <p><i><b>Your personal experience:</b></i></p>
+        <p style="margin: 0.5cm; font-style: italic;">
+            {{ reflection }}
+        </p>
+    </div>
+
+    <div style="margin-top: 50px;"></div>
+
     <p>How did you feel while writing the paragraph?</p>
     <p>
       <textarea class="form-control" rows="5" id="id_howfelt" name="how_felt">{{ previous_how_felt }}</textarea>
