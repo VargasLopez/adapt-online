@@ -4,15 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="attempts vass_after_extra">
+    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="vass_after_extra working.">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/db.sqlite3" beforeDir="false" afterPath="$PROJECT_DIR$/db.sqlite3" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/stai_panas_combined/PanasFirst.html" beforeDir="false" afterPath="$PROJECT_DIR$/stai_panas_combined/PanasFirst.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/stai_panas_combined/PanasSecond.html" beforeDir="false" afterPath="$PROJECT_DIR$/stai_panas_combined/PanasSecond.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/stai_panas_combined/StaiFirst.html" beforeDir="false" afterPath="$PROJECT_DIR$/stai_panas_combined/StaiFirst.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/stai_panas_combined/StaiSecond.html" beforeDir="false" afterPath="$PROJECT_DIR$/stai_panas_combined/StaiSecond.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/vass_after/StressSliderAfter.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/vass_after/__init__.py" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/vass_after_extra/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/vass_after_extra/__init__.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/vass_after_extra/templates/ControlPage.html" beforeDir="false" afterPath="$PROJECT_DIR$/vass_after_extra/templates/ControlPage.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/vass_after_extra/templates/RandomQuestionPage.html" beforeDir="false" afterPath="$PROJECT_DIR$/vass_after_extra/templates/RandomQuestionPage.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -178,7 +175,7 @@
       <workItem from="1740646199460" duration="15623000" />
       <workItem from="1740665585255" duration="97000" />
       <workItem from="1740703303853" duration="11591000" />
-      <workItem from="1740740669797" duration="9283000" />
+      <workItem from="1740740669797" duration="11744000" />
     </task>
     <task id="LOCAL-00001" summary="Better treatments">
       <option name="closed" value="true" />
@@ -436,7 +433,15 @@
       <option name="project" value="LOCAL" />
       <updated>1740714735733</updated>
     </task>
-    <option name="localTasksCounter" value="33" />
+    <task id="LOCAL-00033" summary="vass_after_extra working.">
+      <option name="closed" value="true" />
+      <created>1740755264233</created>
+      <option name="number" value="00033" />
+      <option name="presentableId" value="LOCAL-00033" />
+      <option name="project" value="LOCAL" />
+      <updated>1740755264233</updated>
+    </task>
+    <option name="localTasksCounter" value="34" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -454,7 +459,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="git method" />
     <MESSAGE value="Latest changes 22.08.2024" />
     <MESSAGE value="Latest changes 23.08.2024. With AK comments." />
     <MESSAGE value="Multiple choices. Disable rest." />
@@ -479,6 +483,7 @@
     <MESSAGE value="stai and panas in one and randomly appear" />
     <MESSAGE value="minor" />
     <MESSAGE value="attempts vass_after_extra" />
-    <option name="LAST_COMMIT_MESSAGE" value="attempts vass_after_extra" />
+    <MESSAGE value="vass_after_extra working." />
+    <option name="LAST_COMMIT_MESSAGE" value="vass_after_extra working." />
   </component>
 </project>
