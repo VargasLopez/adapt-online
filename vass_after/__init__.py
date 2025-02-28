@@ -2,16 +2,20 @@ from otree.api import *
 
 doc = 'Stress slider after'
 
+
 class C(BaseConstants):
     NAME_IN_URL = 'after_slider'
     PLAYERS_PER_GROUP = None
     NUM_ROUNDS = 1
 
+
 class Subsession(BaseSubsession):
     pass
 
+
 class Group(BaseGroup):
     pass
+
 
 class Player(BasePlayer):
     slider_stress_after = models.IntegerField(
@@ -28,6 +32,7 @@ class Player(BasePlayer):
         blank=True,
     )
 
+
 class StressSliderAfter(Page):
     form_model = 'player'
 
@@ -39,25 +44,25 @@ class StressSliderAfter(Page):
         else:
             return ['slider_stress_after', 'emotional', 'how_felt']
 
-    # ONE function‐style error_message
+    # Modified error_message: return a dict of field errors so that partial answers aren’t lost.
     def error_message(player: Player, values):
-        # Everyone must provide the slider
-        if values['slider_stress_after'] is None:
-            return "Answer before continuing."
+        errors = {}
+        # Everyone must provide the slider answer.
+        if values.get('slider_stress_after') is None:
+            errors['slider_stress_after'] = "Answer before continuing."
 
-        # If not in 'control', we also have how_felt
+        # For non-control participants, check the how_felt field.
         if 'how_felt' in values:
             how_felt_text = values['how_felt'].strip()
+            # Save the temporary how_felt so it can be re-displayed if needed.
             player.participant.vars['temp_how_felt'] = how_felt_text
-
-            # If user typed something but it's too short
+            # If something was written but it's too short:
             if how_felt_text and len(how_felt_text) < 10:
-                return 'Please provide a more detailed description if you choose to fill this field.'
+                errors['how_felt'] = 'Please provide a more detailed description if you choose to fill this field.'
 
-        # No error
-        return None
+        return errors if errors else None
 
-    # ONE function‐style vars_for_template
+    # Pass the temporary how_felt (if any) to the templates.
     @staticmethod
     def vars_for_template(player: Player):
         return {
@@ -67,8 +72,9 @@ class StressSliderAfter(Page):
 
     @staticmethod
     def before_next_page(player: Player, timeout_happened):
-        # Clear partial how_felt if it existed
+        # Clear temporary how_felt on successful submission.
         if 'temp_how_felt' in player.participant.vars:
             del player.participant.vars['temp_how_felt']
+
 
 page_sequence = [StressSliderAfter]

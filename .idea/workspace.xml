@@ -4,7 +4,20 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="stai and panas in one and randomly appear" />
+    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="minor">
+      <change afterPath="$PROJECT_DIR$/vass_after_extra/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/vass_after_extra/templates/ControlPage.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/vass_after_extra/templates/RandomQuestionPage.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/db.sqlite3" beforeDir="false" afterPath="$PROJECT_DIR$/db.sqlite3" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/panas/Panas.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/panas/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/settings.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/stai/Stai.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/stai/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/vass_after/StressSliderAfter.html" beforeDir="false" afterPath="$PROJECT_DIR$/vass_after/StressSliderAfter.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/vass_after/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/vass_after/__init__.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -55,6 +68,7 @@
 }</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Vargas Lopenz\Desktop\Adrian Vargas López\Research\Charm\adapt-online-feb25\vass_after_extra\template" />
       <recent name="C:\Users\Vargas Lopenz\Desktop\Adrian Vargas López\Research\Charm\adapt-online-feb25\vass_before" />
       <recent name="C:\Users\Vargas Lopenz\Desktop\Adrian Vargas López\Research\Charm\adapt-online-feb25" />
       <recent name="C:\Users\Vargas Lopenz\Desktop\Adrian Vargas López\Research\Charm\adapt-online-feb25\ewe1" />
@@ -165,6 +179,8 @@
       <workItem from="1740560533529" duration="16218000" />
       <workItem from="1740582592395" duration="3120000" />
       <workItem from="1740646199460" duration="15623000" />
+      <workItem from="1740665585255" duration="97000" />
+      <workItem from="1740703303853" duration="10754000" />
     </task>
     <task id="LOCAL-00001" summary="Better treatments">
       <option name="closed" value="true" />
@@ -406,7 +422,15 @@
       <option name="project" value="LOCAL" />
       <updated>1740665533090</updated>
     </task>
-    <option name="localTasksCounter" value="31" />
+    <task id="LOCAL-00031" summary="minor">
+      <option name="closed" value="true" />
+      <created>1740665663753</created>
+      <option name="number" value="00031" />
+      <option name="presentableId" value="LOCAL-00031" />
+      <option name="project" value="LOCAL" />
+      <updated>1740665663753</updated>
+    </task>
+    <option name="localTasksCounter" value="32" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -424,7 +448,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Details." />
     <MESSAGE value="python versions issue" />
     <MESSAGE value="git method" />
     <MESSAGE value="Latest changes 22.08.2024" />
@@ -449,6 +472,7 @@
     <MESSAGE value="VASS before and after correct." />
     <MESSAGE value="STAI and PANAS with reflection" />
     <MESSAGE value="stai and panas in one and randomly appear" />
-    <option name="LAST_COMMIT_MESSAGE" value="stai and panas in one and randomly appear" />
+    <MESSAGE value="minor" />
+    <option name="LAST_COMMIT_MESSAGE" value="minor" />
   </component>
 </project>

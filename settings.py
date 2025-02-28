@@ -2,9 +2,9 @@ SESSION_CONFIG_DEFAULTS = dict(real_world_currency_per_point=0.01, participation
 SESSION_CONFIGS = [
     dict(name='online',
          num_demo_participants=50,
-         app_sequence=['consent', 'ewe1', 'ewe2', 'ewe3', 'instruction_tabs', 'comp_test', 'vass_before',
-                       'charity_recall', 'main_task', 'vass_after', 'stai_panas_combined', 'demographics',
-                       'payment_info'],
+         app_sequence=['consent', 'ewe1', 'ewe2', 'ewe3', 'instruction_tabs', 'comp_test',
+                       'vass_before', 'charity_recall', 'main_task', 'vass_after_extra', 'stai_panas_combined',
+                       'demographics', 'payment_info'],
          completionlink='www.google.com',
          ),
 ]
