@@ -4,10 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="maybe working with keeping variables order">
+    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="panas stai order variable working">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/db.sqlite3" beforeDir="false" afterPath="$PROJECT_DIR$/db.sqlite3" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/stai_panas_combined/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/stai_panas_combined/__init__.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -173,7 +172,8 @@
       <workItem from="1740665585255" duration="97000" />
       <workItem from="1740703303853" duration="11591000" />
       <workItem from="1740740669797" duration="11793000" />
-      <workItem from="1740992606513" duration="5116000" />
+      <workItem from="1740992606513" duration="6043000" />
+      <workItem from="1741005413547" duration="1029000" />
     </task>
     <task id="LOCAL-00001" summary="Better treatments">
       <option name="closed" value="true" />
@@ -447,7 +447,15 @@
       <option name="project" value="LOCAL" />
       <updated>1740757675069</updated>
     </task>
-    <option name="localTasksCounter" value="35" />
+    <task id="LOCAL-00035" summary="panas stai order variable working">
+      <option name="closed" value="true" />
+      <created>1740998392917</created>
+      <option name="number" value="00035" />
+      <option name="presentableId" value="LOCAL-00035" />
+      <option name="project" value="LOCAL" />
+      <updated>1740998392917</updated>
+    </task>
+    <option name="localTasksCounter" value="36" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -465,7 +473,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Latest changes 23.08.2024. With AK comments." />
     <MESSAGE value="Multiple choices. Disable rest." />
     <MESSAGE value="Maybe final solution." />
     <MESSAGE value="Control condition 2 without reflection. For pilot." />
@@ -490,6 +497,7 @@
     <MESSAGE value="attempts vass_after_extra" />
     <MESSAGE value="vass_after_extra working." />
     <MESSAGE value="maybe working with keeping variables order" />
-    <option name="LAST_COMMIT_MESSAGE" value="maybe working with keeping variables order" />
+    <MESSAGE value="panas stai order variable working" />
+    <option name="LAST_COMMIT_MESSAGE" value="panas stai order variable working" />
   </component>
 </project>
