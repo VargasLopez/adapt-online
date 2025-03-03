@@ -1,4 +1,5 @@
 from otree.api import *
+import random
 
 doc = 'Combined STAI + PANAS in one app'
 
@@ -38,17 +39,15 @@ class C(BaseConstants):
 
 
 class Subsession(BaseSubsession):
-    @staticmethod
-    def creating_session(subsession):
-        import random
+    def creating_session(self):
         print("DEBUG: creating_session IS RUNNING!")
-
-        players = subsession.get_players()
+        players = self.get_players()
         if not players:
             print("DEBUG: No players found in subsession!")
         else:
             print(f"DEBUG: Found {len(players)} players.")
             for p in players:
+                # Set the random order flag in participant.vars.
                 p.participant.vars['stai_first'] = random.choice([True, False])
                 print(f"DEBUG: Participant {p.id_in_group} - stai_first = {p.participant.vars['stai_first']}")
 
@@ -101,6 +100,8 @@ class Player(BasePlayer):
     panas_positive_score = models.IntegerField()
     panas_negative_score = models.IntegerField()
 
+    seen_order = models.StringField(blank=True, default='')
+
 
 # --- PAGE CLASSES ---
 
@@ -112,17 +113,20 @@ class StaiFirst(Page):
     @staticmethod
     def is_displayed(player: Player):
         if 'stai_first' not in player.participant.vars:
-            import random
+            # In case it's not set, assign it here
             player.participant.vars['stai_first'] = random.choice([True, False])
             print(
                 f"DEBUG: Assigned stai_first = {player.participant.vars['stai_first']} for Player {player.id_in_group}")
-
         print(f"DEBUG: Player {player.id_in_group} - stai_first = {player.participant.vars['stai_first']}")
         return player.participant.vars['stai_first']
 
     @staticmethod
     def before_next_page(player: Player, timeout_happened):
-        # compute STAI
+        # Set seen_order when this is the first page being submitted
+        if not player.seen_order:
+            player.seen_order = "stai_first, panas_second"
+            print(f"DEBUG: Setting seen_order for Player {player.id_in_group} to {player.seen_order}")
+        # Compute STAI score
         player.stai_anxiety_inducing = sum(getattr(player, f) for f in C.STAI_ANXIETY_INDUCING)
         player.stai_anxiety_reducing = sum(getattr(player, f) for f in C.STAI_ANXIETY_REDUCING)
         player.stai_score = player.stai_anxiety_inducing - player.stai_anxiety_reducing
@@ -139,7 +143,7 @@ class PanasSecond(Page):
 
     @staticmethod
     def before_next_page(player: Player, timeout_happened):
-        # compute PANAS
+        # Compute PANAS score
         player.panas_positive_score = sum(getattr(player, f) for f in C.PANAS_POSITIVE)
         player.panas_negative_score = sum(getattr(player, f) for f in C.PANAS_NEGATIVE)
 
@@ -155,7 +159,11 @@ class PanasFirst(Page):
 
     @staticmethod
     def before_next_page(player: Player, timeout_happened):
-        # compute PANAS
+        # Set seen_order when this is the first page being submitted
+        if not player.seen_order:
+            player.seen_order = "panas_first, stai_second"
+            print(f"DEBUG: Setting seen_order for Player {player.id_in_group} to {player.seen_order}")
+        # Compute PANAS score
         player.panas_positive_score = sum(getattr(player, f) for f in C.PANAS_POSITIVE)
         player.panas_negative_score = sum(getattr(player, f) for f in C.PANAS_NEGATIVE)
 
@@ -171,7 +179,7 @@ class StaiSecond(Page):
 
     @staticmethod
     def before_next_page(player: Player, timeout_happened):
-        # compute STAI
+        # Compute STAI score
         player.stai_anxiety_inducing = sum(getattr(player, f) for f in C.STAI_ANXIETY_INDUCING)
         player.stai_anxiety_reducing = sum(getattr(player, f) for f in C.STAI_ANXIETY_REDUCING)
         player.stai_score = player.stai_anxiety_inducing - player.stai_anxiety_reducing
