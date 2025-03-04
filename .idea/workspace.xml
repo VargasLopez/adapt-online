@@ -4,19 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="update requirements for database">
+    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="changes review AK">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/charity_recall/Recall.html" beforeDir="false" afterPath="$PROJECT_DIR$/charity_recall/Recall.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/db.sqlite3" beforeDir="false" afterPath="$PROJECT_DIR$/db.sqlite3" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ewe1/EWEfirst.html" beforeDir="false" afterPath="$PROJECT_DIR$/ewe1/EWEfirst.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ewe1/location.html" beforeDir="false" afterPath="$PROJECT_DIR$/ewe1/location.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/stai_panas_combined/PanasFirst.html" beforeDir="false" afterPath="$PROJECT_DIR$/stai_panas_combined/PanasFirst.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/stai_panas_combined/PanasSecond.html" beforeDir="false" afterPath="$PROJECT_DIR$/stai_panas_combined/PanasSecond.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/stai_panas_combined/StaiFirst.html" beforeDir="false" afterPath="$PROJECT_DIR$/stai_panas_combined/StaiFirst.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/stai_panas_combined/StaiSecond.html" beforeDir="false" afterPath="$PROJECT_DIR$/stai_panas_combined/StaiSecond.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/vass_after_extra/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/vass_after_extra/__init__.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/vass_after_extra/templates/ControlPage.html" beforeDir="false" afterPath="$PROJECT_DIR$/vass_after_extra/templates/ControlPage.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/vass_after_extra/templates/RandomQuestionPage.html" beforeDir="false" afterPath="$PROJECT_DIR$/vass_after_extra/templates/RandomQuestionPage.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/payment_info/ResultC.html" beforeDir="false" afterPath="$PROJECT_DIR$/payment_info/ResultC.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -186,7 +177,7 @@
       <workItem from="1741005413547" duration="1127000" />
       <workItem from="1741006589561" duration="909000" />
       <workItem from="1741007529616" duration="2143000" />
-      <workItem from="1741080759023" duration="2645000" />
+      <workItem from="1741080759023" duration="4802000" />
     </task>
     <task id="LOCAL-00001" summary="Better treatments">
       <option name="closed" value="true" />
@@ -500,7 +491,15 @@
       <option name="project" value="LOCAL" />
       <updated>1741080805590</updated>
     </task>
-    <option name="localTasksCounter" value="40" />
+    <task id="LOCAL-00040" summary="changes review AK">
+      <option name="closed" value="true" />
+      <created>1741083719885</created>
+      <option name="number" value="00040" />
+      <option name="presentableId" value="LOCAL-00040" />
+      <option name="project" value="LOCAL" />
+      <updated>1741083719885</updated>
+    </task>
+    <option name="localTasksCounter" value="41" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -518,7 +517,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Including Arizona." />
     <MESSAGE value="Cleaning" />
     <MESSAGE value="Informed consent done" />
     <MESSAGE value="Project name update" />
@@ -543,6 +541,7 @@
     <MESSAGE value="end link google" />
     <MESSAGE value="name final" />
     <MESSAGE value="update requirements for database" />
-    <option name="LAST_COMMIT_MESSAGE" value="update requirements for database" />
+    <MESSAGE value="changes review AK" />
+    <option name="LAST_COMMIT_MESSAGE" value="changes review AK" />
   </component>
 </project>
