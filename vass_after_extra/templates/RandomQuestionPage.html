@@ -98,7 +98,7 @@
             let recallFeedback = document.getElementById("custom_feedback_stress_recall");
             slider1.hook = function(slider, value) {
                 if (recallFeedback) {
-                    recallFeedback.innerHTML = `<b>It was ${value} stressful.</b>`;
+                    recallFeedback.innerHTML = `<b>My stress level was ${value}</b>`;
                 }
                 hiddenInput.value = value;
             }

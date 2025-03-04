@@ -1,10 +1,16 @@
 {{ extends 'global/Page.html' }}
 
 {{ block title }}
-<p><b>Part 1</b></p>
+<p><b>Welcome to this study</b></p>
 {{ endblock }}
 
 {{ block content }}
+
+<div style="margin-top: 20px;"></div>
+
+<h4>We are interested in learning more about your living environment.</h4>
+
+<div style="margin-top: 20px;"></div>
 
 <!-- oTree will place the custom error next to 'location_1' if you return errors['location_1'],
      or at the top if you return a single string. -->
@@ -16,6 +22,7 @@
      and skip the custom <select> / JS. -->
 
 {{ formfield_errors 'location_2' }}
+
 <label for="id_location_2">In which county of this state do you live?</label>
 <select id="id_location_2" name="location_2">
     <option value="" selected>Select a county...</option>

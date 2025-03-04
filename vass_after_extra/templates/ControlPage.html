@@ -84,7 +84,7 @@
         let controlFeedback = document.getElementById("custom_feedback_stress_control");
         slider1.hook = function(slider, value) {
             if (controlFeedback) {
-                controlFeedback.innerHTML = `<b>Around ${value} stressed.</b>`;
+                controlFeedback.innerHTML = `<b>My stress level has been ${value}</b>`;
             }
             hiddenInput.value = value;
         }

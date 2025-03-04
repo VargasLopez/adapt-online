@@ -98,7 +98,7 @@ class RandomQuestionPage(Page):
                     return "Answer before continuing."
             elif qtype == 'how_felt':
                 text = values.get('how_felt', '').strip()
-                if text and len(text) < 10:
+                if text and len(text) < 5:
                     return 'Please provide a more detailed description if you choose to fill this field.'
         return None
 
