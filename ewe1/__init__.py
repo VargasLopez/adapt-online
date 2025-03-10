@@ -26,6 +26,14 @@ class Group(BaseGroup):
 class Player(BasePlayer):
     location_1 = models.StringField(choices=states, blank=True, label="In what state do you live?")
     location_2 = models.StringField(blank=True)
+    location_3 = models.IntegerField(label="How many years have you lived there?",
+                                     choices=[[0, 'Less than 1 year'],
+                                              [1, '1-2 years'],
+                                              [2, '3-5 years'],
+                                              [3, '6-10 years'],
+                                              [4, '11-20 years'],
+                                              [5, 'More than 20 years']],
+                                     blank=True)
 
     # 6 impacts x 4 checkboxes each => 24 BooleanFields
     q1_1 = models.BooleanField(blank=True, initial=False)
@@ -72,6 +80,14 @@ class location(Page):
             "counties_by_state_json": json.dumps(counties_by_state, ensure_ascii=False)
         }
 
+class howlong(Page):
+    form_model = "player"
+    form_fields = ["location_3"]
+
+    def error_message(self, values):
+        if not values['location_3']:
+            return "Please choose an option before continuing."
+
 class EWEfirst(Page):
     form_model = "player"
     form_fields = [
@@ -94,4 +110,4 @@ class EWEfirst(Page):
     def vars_for_template(player: Player):
         return dict(player=player)
 
-page_sequence = [location, EWEfirst]
+page_sequence = [location, howlong, EWEfirst]

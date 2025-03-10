@@ -1,0 +1,19 @@
+{% extends 'global/Page.html' %}
+
+{{ block title }}
+<p><b>Welcome to this study</b></p>
+{{ endblock }}
+
+{{ block content }}
+
+<div style="margin-top: 20px;"></div>
+
+<h4>We are interested in learning more about your living environment.</h4>
+
+<div style="margin-top: 20px;"></div>
+
+{{ formfield 'location_3' }}
+
+{{ next_button }}
+
+{{ endblock }}
