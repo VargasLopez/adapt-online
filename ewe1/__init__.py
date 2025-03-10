@@ -27,12 +27,12 @@ class Player(BasePlayer):
     location_1 = models.StringField(choices=states, blank=True, label="In what state do you live?")
     location_2 = models.StringField(blank=True)
     location_3 = models.IntegerField(label="How many years have you lived there?",
-                                     choices=[[0, 'Less than 1 year'],
-                                              [1, '1-2 years'],
-                                              [2, '3-5 years'],
-                                              [3, '6-10 years'],
-                                              [4, '11-20 years'],
-                                              [5, 'More than 20 years']],
+                                     choices=[[1, 'Less than 1 year'],
+                                              [2, '1-2 years'],
+                                              [3, '3-5 years'],
+                                              [4, '6-10 years'],
+                                              [5, '11-20 years'],
+                                              [6, 'More than 20 years']],
                                      blank=True)
 
     # 6 impacts x 4 checkboxes each => 24 BooleanFields
