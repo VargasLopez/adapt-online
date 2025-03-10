@@ -4,10 +4,14 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="how long the person has lived in that county">
+    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="how long, working">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/charity_recall/Recall.html" beforeDir="false" afterPath="$PROJECT_DIR$/charity_recall/Recall.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/charity_recall/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/charity_recall/__init__.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/db.sqlite3" beforeDir="false" afterPath="$PROJECT_DIR$/db.sqlite3" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ewe1/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/ewe1/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ewe1/EWEfirst.html" beforeDir="false" afterPath="$PROJECT_DIR$/ewe1/EWEfirst.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/vass_after_extra/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/vass_after_extra/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/vass_after_extra/templates/RandomQuestionPage.html" beforeDir="false" afterPath="$PROJECT_DIR$/vass_after_extra/templates/RandomQuestionPage.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -179,7 +183,7 @@
       <workItem from="1741007529616" duration="2143000" />
       <workItem from="1741080759023" duration="6983000" />
       <workItem from="1741089999372" duration="61000" />
-      <workItem from="1741604479060" duration="10460000" />
+      <workItem from="1741604479060" duration="15680000" />
     </task>
     <task id="LOCAL-00001" summary="Better treatments">
       <option name="closed" value="true" />
@@ -525,7 +529,15 @@
       <option name="project" value="LOCAL" />
       <updated>1741615625852</updated>
     </task>
-    <option name="localTasksCounter" value="44" />
+    <task id="LOCAL-00044" summary="how long, working">
+      <option name="closed" value="true" />
+      <created>1741616442754</created>
+      <option name="number" value="00044" />
+      <option name="presentableId" value="LOCAL-00044" />
+      <option name="project" value="LOCAL" />
+      <updated>1741616442754</updated>
+    </task>
+    <option name="localTasksCounter" value="45" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -543,7 +555,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="All the way up to the comprehension test" />
     <MESSAGE value="vass_before correct (maybe)" />
     <MESSAGE value="location first" />
     <MESSAGE value="charity ok, but need to double-check with Ak" />
@@ -568,6 +579,7 @@
     <MESSAGE value="mistakes do nothing final page feedback corrected" />
     <MESSAGE value="last points" />
     <MESSAGE value="how long the person has lived in that county" />
-    <option name="LAST_COMMIT_MESSAGE" value="how long the person has lived in that county" />
+    <MESSAGE value="how long, working" />
+    <option name="LAST_COMMIT_MESSAGE" value="how long, working" />
   </component>
 </project>

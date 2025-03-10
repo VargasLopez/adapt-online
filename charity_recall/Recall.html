@@ -43,19 +43,34 @@
         class="form-control" rows="7"
         id="id_comment" name="reflection"
         onpaste="return false;"
-        ondrop="return false;">
-        {{ previous_input }}
-    </textarea>
+        ondrop="return false;"
+        oninput="updateCharacterCount();"
+        required>{{ previous_input }}</textarea>
     {% formfield_errors 'reflection' %}
+</p>
+
+<!-- Display character count -->
+<p style="color: slategrey">
+    Characters written: <span id="char_count">0</span>
 </p>
 
 <!-- Your Next button as usual -->
 {{ next_button }}
 
-<!-- JavaScript to further block copying/cutting/pasting -->
+<!-- JavaScript to handle character counting -->
 <script>
     document.addEventListener('DOMContentLoaded', function() {
         const textArea = document.getElementById('id_comment');
+        const charCount = document.getElementById('char_count');
+
+        // Function to update the character count
+        function updateCharacterCount() {
+            const count = textArea.value.length;
+            charCount.textContent = count;
+        }
+
+        // Initialize count with pre-filled text (if any)
+        updateCharacterCount();
 
         // Block "paste" (CTRL+V, right-click paste, etc.)
         textArea.addEventListener('paste', function(e) {
@@ -71,6 +86,9 @@
         textArea.addEventListener('cut', function(e) {
             e.preventDefault();
         });
+
+        // Attach real-time counting
+        textArea.addEventListener('input', updateCharacterCount);
     });
 </script>
 

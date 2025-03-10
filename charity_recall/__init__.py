@@ -79,8 +79,8 @@ class Recall(Page):
         if not reflection_text:
             return 'Please write a reflection before proceeding to the next page.'
 
-        if len(reflection_text) < 50:
-            return 'Your reflection is too short. Please write at least 2 sentences before proceeding.'
+        if len(reflection_text) < 140:
+            return 'Write at least 140 characters before proceeding.'
 
     def vars_for_template(player: Player):
         # Use the stored reflection if it exists

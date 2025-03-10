@@ -98,8 +98,9 @@ class RandomQuestionPage(Page):
                     return "Answer before continuing."
             elif qtype == 'how_felt':
                 text = values.get('how_felt', '').strip()
-                if text and len(text) < 5:
-                    return 'Please provide a more detailed description if you choose to fill this field.'
+                player.participant.vars['temp_how_felt'] = text
+                if len(text) < 140:
+                    return 'Write at least 140 characters before proceeding.'
         return None
 
     @staticmethod

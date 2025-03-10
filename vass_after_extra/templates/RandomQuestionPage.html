@@ -142,9 +142,51 @@
 
     <p>How did you feel while writing the paragraph?</p>
     <p>
-      <textarea class="form-control" rows="5" id="id_howfelt" name="how_felt">{{ previous_how_felt }}</textarea>
-      {% formfield_errors "how_felt" %}
+        <textarea
+            class="form-control" rows="5"
+            id="id_howfelt" name="how_felt"
+            oninput="updateCharacterCount();"
+            required>{{ previous_how_felt }}</textarea>
     </p>
+
+    <p style="color: slategrey">
+        Characters written: <span id="char_count">0</span>
+    </p>
+    {% formfield_errors "how_felt" %}
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const textArea = document.getElementById('id_howfelt');
+            const charCount = document.getElementById('char_count');
+
+            function updateCharacterCount() {
+                const count = textArea.value.length;
+                charCount.textContent = count;
+            }
+
+            // Initialize character count with existing text (if any)
+            updateCharacterCount();
+
+            // Block "paste" (CTRL+V, right-click paste, etc.)
+            textArea.addEventListener('paste', function(e) {
+                e.preventDefault();
+            });
+
+            // Block "copy" from the textarea (optional)
+            textArea.addEventListener('copy', function(e) {
+                e.preventDefault();
+            });
+
+            // Block "cut" from the textarea (optional)
+            textArea.addEventListener('cut', function(e) {
+                e.preventDefault();
+            });
+
+            // Ensure text remains after clicking "Next"
+            textArea.addEventListener('input', updateCharacterCount);
+        });
+    </script>
+
 {% endif %}
 
 {{ next_button }}
