@@ -4,14 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="how long, working">
+    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="Open questions with 140 characters and not eliminating information. Working.">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/charity_recall/Recall.html" beforeDir="false" afterPath="$PROJECT_DIR$/charity_recall/Recall.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/charity_recall/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/charity_recall/__init__.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/db.sqlite3" beforeDir="false" afterPath="$PROJECT_DIR$/db.sqlite3" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ewe1/EWEfirst.html" beforeDir="false" afterPath="$PROJECT_DIR$/ewe1/EWEfirst.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/vass_after_extra/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/vass_after_extra/__init__.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/vass_after_extra/templates/RandomQuestionPage.html" beforeDir="false" afterPath="$PROJECT_DIR$/vass_after_extra/templates/RandomQuestionPage.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/instruction_tabs/templates/instruction_tabs/MyPage.html" beforeDir="false" afterPath="$PROJECT_DIR$/instruction_tabs/templates/instruction_tabs/MyPage.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -44,23 +40,23 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
-    &quot;RunOnceActivity.OpenDjangoStructureViewOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;django.template.preview.state&quot;: &quot;SHOW_EDITOR_AND_PREVIEW&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/Vargas Lopenz/Desktop/Adrian Vargas López/Research/Charm/adapt-online-25&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "RunOnceActivity.OpenDjangoStructureViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "django.template.preview.state": "SHOW_EDITOR",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "C:/Users/Vargas Lopenz/Desktop/Adrian Vargas López/Research/Charm/adapt-online-25",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\Vargas Lopenz\Desktop\Adrian Vargas López\Research\Charm\adapt-online-feb25\vass_after_extra\template" />
@@ -183,7 +179,8 @@
       <workItem from="1741007529616" duration="2143000" />
       <workItem from="1741080759023" duration="6983000" />
       <workItem from="1741089999372" duration="61000" />
-      <workItem from="1741604479060" duration="15680000" />
+      <workItem from="1741604479060" duration="19844000" />
+      <workItem from="1741687207356" duration="10561000" />
     </task>
     <task id="LOCAL-00001" summary="Better treatments">
       <option name="closed" value="true" />
@@ -537,7 +534,15 @@
       <option name="project" value="LOCAL" />
       <updated>1741616442754</updated>
     </task>
-    <option name="localTasksCounter" value="45" />
+    <task id="LOCAL-00045" summary="Open questions with 140 characters and not eliminating information. Working.">
+      <option name="closed" value="true" />
+      <created>1741629526160</created>
+      <option name="number" value="00045" />
+      <option name="presentableId" value="LOCAL-00045" />
+      <option name="project" value="LOCAL" />
+      <updated>1741629526160</updated>
+    </task>
+    <option name="localTasksCounter" value="46" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -555,7 +560,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="vass_before correct (maybe)" />
     <MESSAGE value="location first" />
     <MESSAGE value="charity ok, but need to double-check with Ak" />
     <MESSAGE value="locations clear" />
@@ -580,6 +584,7 @@
     <MESSAGE value="last points" />
     <MESSAGE value="how long the person has lived in that county" />
     <MESSAGE value="how long, working" />
-    <option name="LAST_COMMIT_MESSAGE" value="how long, working" />
+    <MESSAGE value="Open questions with 140 characters and not eliminating information. Working." />
+    <option name="LAST_COMMIT_MESSAGE" value="Open questions with 140 characters and not eliminating information. Working." />
   </component>
 </project>
