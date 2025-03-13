@@ -4,10 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="Open questions with 140 characters and not eliminating information. Working.">
+    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="Instructions tab with new setup apparently working.">
+      <change afterPath="$PROJECT_DIR$/demographics/Additional.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/db.sqlite3" beforeDir="false" afterPath="$PROJECT_DIR$/db.sqlite3" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/instruction_tabs/templates/instruction_tabs/MyPage.html" beforeDir="false" afterPath="$PROJECT_DIR$/instruction_tabs/templates/instruction_tabs/MyPage.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/demographics/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/demographics/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/payment_info/PaymentInfo.html" beforeDir="false" afterPath="$PROJECT_DIR$/payment_info/PaymentInfo.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/payment_info/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/payment_info/__init__.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -20,8 +22,8 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Python Script" />
         <option value="HTML File" />
+        <option value="Python Script" />
       </list>
     </option>
   </component>
@@ -40,23 +42,24 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "DefaultHtmlFileTemplate": "HTML File",
-    "RunOnceActivity.OpenDjangoStructureViewOnStart": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "django.template.preview.state": "SHOW_EDITOR",
-    "git-widget-placeholder": "master",
-    "last_opened_file_path": "C:/Users/Vargas Lopenz/Desktop/Adrian Vargas López/Research/Charm/adapt-online-25",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;Django Server.adapt-online.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.OpenDjangoStructureViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;django.template.preview.state&quot;: &quot;SHOW_EDITOR&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/Vargas Lopenz/Desktop/Adrian Vargas López/Research/Charm/adapt-online-25&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\Vargas Lopenz\Desktop\Adrian Vargas López\Research\Charm\adapt-online-feb25\vass_after_extra\template" />
@@ -73,6 +76,7 @@
       <option name="PARENT_ENVS" value="true" />
       <envs>
         <env name="PYTHONUNBUFFERED" value="1" />
+        <env name="DJANGO_SETTINGS_MODULE" value="settings" />
       </envs>
       <option name="SDK_HOME" value="" />
       <option name="WORKING_DIRECTORY" value="" />
@@ -180,7 +184,9 @@
       <workItem from="1741080759023" duration="6983000" />
       <workItem from="1741089999372" duration="61000" />
       <workItem from="1741604479060" duration="19844000" />
-      <workItem from="1741687207356" duration="10561000" />
+      <workItem from="1741687207356" duration="12031000" />
+      <workItem from="1741788003664" duration="138000" />
+      <workItem from="1741878502727" duration="1123000" />
     </task>
     <task id="LOCAL-00001" summary="Better treatments">
       <option name="closed" value="true" />
@@ -542,7 +548,15 @@
       <option name="project" value="LOCAL" />
       <updated>1741629526160</updated>
     </task>
-    <option name="localTasksCounter" value="46" />
+    <task id="LOCAL-00046" summary="Instructions tab with new setup apparently working.">
+      <option name="closed" value="true" />
+      <created>1741699460725</created>
+      <option name="number" value="00046" />
+      <option name="presentableId" value="LOCAL-00046" />
+      <option name="project" value="LOCAL" />
+      <updated>1741699460725</updated>
+    </task>
+    <option name="localTasksCounter" value="47" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -560,7 +574,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="location first" />
     <MESSAGE value="charity ok, but need to double-check with Ak" />
     <MESSAGE value="locations clear" />
     <MESSAGE value="locations correct and recall with copy/paste disabled." />
@@ -585,6 +598,7 @@
     <MESSAGE value="how long the person has lived in that county" />
     <MESSAGE value="how long, working" />
     <MESSAGE value="Open questions with 140 characters and not eliminating information. Working." />
-    <option name="LAST_COMMIT_MESSAGE" value="Open questions with 140 characters and not eliminating information. Working." />
+    <MESSAGE value="Instructions tab with new setup apparently working." />
+    <option name="LAST_COMMIT_MESSAGE" value="Instructions tab with new setup apparently working." />
   </component>
 </project>

@@ -17,11 +17,7 @@ class Group(BaseGroup):
     pass
 
 class Player(BasePlayer):
-    commenttech = models.LongStringField(
-        label='',
-        blank=True,
-    )
-    commentfeed = models.LongStringField(
+    comment = models.LongStringField(
         label='',
         blank=True,
     )
@@ -49,7 +45,7 @@ class ResultC(Page):
 
 class PaymentInfo(Page):
     form_model = 'player'
-    form_fields = ['commenttech', 'commentfeed']
+    form_fields = ['comment']
 
     def is_displayed(player):
         participant = player.participant

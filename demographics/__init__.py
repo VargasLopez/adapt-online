@@ -68,10 +68,22 @@ class Player(BasePlayer):
     political = models.StringField(choices=['Republican', 'Democrat', 'Independent', 'Something else'],
                                    label='Generally speaking, do you usually think of yourself as a Republican, a '
                                          'Democrat, an Independent, or something else?')
+    reasons = models.IntegerField(choices=[[1, 'To reduce the chance of losing my endowment'],
+                                          [2, 'To preserve the donation to the charity'],
+                                          [3, 'To maximize my own payoff and donate to the charity independently'],
+                                          [4, 'A combination of reducing risk and preserving the donation'],
+                                          [5, 'I made my decision randomly or without a clear reason']],
+                                 label='Which of the following best describes why you made the investment decision '
+                                       'you chose?',
+                                 widget=widgets.RadioSelect)
 
 class Demographics(Page):
     form_model = 'player'
     form_fields = ['age', 'gender', 'marital_status', 'education',
                    'employment', 'income', 'living', 'family', 'political']
 
-page_sequence = [Demographics]
+class Additional(Page):
+    form_model = 'player'
+    form_fields = ['reasons']
+
+page_sequence = [Demographics, Additional]
