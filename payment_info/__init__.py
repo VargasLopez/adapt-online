@@ -22,26 +22,13 @@ class Player(BasePlayer):
         blank=True,
     )
 
-class ResultA(Page):
+class Result(Page):
     form_model = 'player'
 
     def is_displayed(player):
+        # ✅ This handles all cases in one page
         participant = player.participant
-        return participant.first_dec == "Adaptation Option A"
-
-class ResultB(Page):
-    form_model = 'player'
-
-    def is_displayed(player):
-        participant = player.participant
-        return participant.first_dec == "Adaptation Option B"
-
-class ResultC(Page):
-    form_model = 'player'
-
-    def is_displayed(player):
-        participant = player.participant
-        return participant.first_dec == "Do nothing"
+        return participant.first_dec in ["Adaptation Option A", "Adaptation Option B", "Do nothing"]
 
 class PaymentInfo(Page):
     form_model = 'player'
@@ -61,9 +48,7 @@ class Prolific(Page):
     @staticmethod
     def js_vars(player):
         return dict(
-            completionlink=
-            player.subsession.session.config['completionlink']
+            completionlink=player.subsession.session.config['completionlink']
         )
-    pass
 
-page_sequence = [ResultA, ResultB, ResultC, PaymentInfo, Prolific]
+page_sequence = [Result, PaymentInfo, Prolific]

@@ -114,8 +114,8 @@
                 <p></p>
                 <li>
                     You have an initial endowment of <b>100 points</b>. If you are hit by an extreme weather event, you 
-                    will lose your endowment unless you have invested in adaptation. Adaptation reduces the probability 
-                    of losing your endowment if an event occurs. 
+                    will lose your endowment unless you have invested in adaptation. <b>Adaptation reduces the 
+                    probability of losing your endowment if an event occurs</b>. 
                 </li>
             </ul>
         
@@ -150,7 +150,7 @@
                     </li>
                 </ul>
                 You can also choose <strong>not to invest</strong> in any option. In that case, the probability of 
-                losing your endowment remains at <strong>70%</strong>.
+                losing your endowment remains unchanged.
             </li>
             <p></p>
             <li>
@@ -184,7 +184,7 @@
                 <h3>Example</h3>
             </div>
             <p>
-                Notice how different investment levels in adaptation affect your chance of losing the endowment if you
+                Notice how different investment levels in adaptation affect the chance of losing the endowment if you
                 are hit by an extreme weather event.
             </p>
         
@@ -202,24 +202,40 @@
                         <tbody>
                             <tr>
                                 <td>0 points</td>
-                                <td>70.00%</td>
+                                <td>100.00%</td>
+                            </tr>
+                            <tr>
+                                <td>10 points</td>
+                                <td>71.64%</td>
                             </tr>
                             <tr>
                                 <td>20 points</td>
-                                <td>28.81%</td>
+                                <td>50.27%</td>
+                            </tr>
+                            <tr>
+                                <td>30 points</td>
+                                <td>34.30%</td>
                             </tr>
                             <tr>
                                 <td>40 points</td>
-                                <td>10.54%</td>
+                                <td>22.47%</td>
+                            </tr>
+                            <tr>
+                                <td>50 points</td>
+                                <td>13.80%</td>
                             </tr>
                             <tr>
                                 <td>60 points</td>
-                                <td>2.89%</td>
+                                <td>7.53%</td>
+                            </tr>    
+                            <tr>
+                                <td>70 points</td>
+                                <td>3.08%</td>
                             </tr>
                             <tr>
                                 <td>80 points</td>
                                 <td>0.00% (fully protected)</td>
-                            </tr>
+                            </tr>                        
                         </tbody>
                     </table>
                     <ul style="list-style: none; padding-left: 0;">
@@ -242,20 +258,32 @@
                         <tbody>
                             <tr>
                                 <td>0 points</td>
-                                <td>70.00%</td>
+                                <td>100.00%</td>
+                            </tr>
+                            <tr>
+                                <td>10 points</td>
+                                <td>37.44%</td>
                             </tr>
                             <tr>
                                 <td>20 points</td>
-                                <td>17.17%</td>
+                                <td>13.46%</td>
+                            </tr>
+                            <tr>
+                                <td>30 points</td>
+                                <td>4.54%</td>
                             </tr>
                             <tr>
                                 <td>40 points</td>
-                                <td>3.16%</td>
+                                <td>1.36%</td>
+                            </tr>
+                            <tr>
+                                <td>50 points</td>
+                                <td>0.31%</td>
                             </tr>
                             <tr>
                                 <td>60 points</td>
                                 <td>0.00% (fully protected)</td>
-                            </tr>
+                            </tr>    
                         </tbody>
                     </table>
                     <ul style="list-style: none; padding-left: 0;">
@@ -360,41 +388,36 @@
         
             <script>
                 $(document).ready(function() {
-                    let kA = 0.03; // Decay rate for Option A
-                    let kB = 0.05; // Decay rate for Option B
+                    let kA = 0.02; // Decay rate for Option A
+                    let kB = 0.08; // Decay rate for Option B
                     let maxInvestmentA = 80;
                     let maxInvestmentB = 60;
-                
+                    let P0 = 100; // ✅ Baseline loss probability if hit (100%)
+            
                     // Option A
                     slider1 = new mgslider("TestOpA", 0, maxInvestmentA, 1);
                     slider1.print(document.getElementById("sliders_here1"));
                     slider1.hook = function(slider, value) {
-                        let newProbability = 70 * (1 - (value / maxInvestmentA)) * Math.exp(-kA * value);
-                        if (value >= maxInvestmentA) {
-                            newProbability = 0;
-                        }
+                        let newProbability = P0 * (1 - (value / maxInvestmentA)) * Math.exp(-kA * value);
                         document.getElementById("custom_feedback1").innerHTML =
                             `<b>Your decision: Invest ` + value + ` points</b> and <b>reduce the chance</b> of 
-                            a loss from 70% <b>to ` + newProbability.toFixed(2) + `%</b>`;
+                            a loss from 100% <b>to ` + newProbability.toFixed(2) + `%</b>.`;
                     }
-                
+            
                     // Option B
                     slider2 = new mgslider("TestOpB", 0, maxInvestmentB, 1);
                     slider2.print(document.getElementById("sliders_here2"));
                     slider2.hook = function(slider, value) {
-                        let newProbability = 70 * (1 - (value / maxInvestmentB)) * Math.exp(-kB * value);
-                        if (value >= maxInvestmentB) {
-                            newProbability = 0;
-                        }
+                        let newProbability = P0 * (1 - (value / maxInvestmentB)) * Math.exp(-kB * value);
                         document.getElementById("custom_feedback2").innerHTML =
                             `<b>Your decision: Invest ` + value + ` points</b> and <b>reduce the chance</b> of 
-                            a loss from 70% <b>to ` + newProbability.toFixed(2) + `%.</b>` +
+                            a loss from 100% <b>to ` + newProbability.toFixed(2) + `%.</b>` +
                             `<p><br>However, with Adaptation Option B, the <b>donation to the charity will not be 
                             realized</b>.</p>`;
                     }
                 });
             </script>
-        
+            
             <script>
               var coll = document.getElementsByClassName("collapsible");
               var clickCounts = Array.from({ length: coll.length }, () => 0); // Initialize click counts

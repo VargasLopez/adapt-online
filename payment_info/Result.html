@@ -1,0 +1,87 @@
+{{ extends 'global/Page.html' }}
+{{ block title }}
+<p><b>Your decision results</b></p>
+{{ endblock }}
+
+{{ block content }}
+
+<p>
+    After completing the survey, we determined the outcome of the first task by drawing a random lottery.
+</p>
+<p>
+    You had an endowment of <b>{{ C.ENDOWMENT }}</b> points and decided for <b>{{ participant.first_dec }}</b> with
+    an investment of
+    {% if participant.first_dec == "Adaptation Option A" %}
+        <b>{{ participant.use_a }}</b> points.
+    {% elif participant.first_dec == "Adaptation Option B" %}
+        <b>{{ participant.use_b }}</b> points.
+    {% else %}
+        <b>0</b> points.
+    {% endif %}
+</p>
+
+{% if participant.event_occurs %}
+    <p>
+        According to the random result of the Urn, <b>you were hit by an Extreme Weather Event</b>.
+    </p>
+
+    {% if participant.loss_occurred %}
+        <p>
+            Since the protective measure was not sufficient to prevent the loss, <b>you lost your endowment</b>.
+            Therefore, your <b>bonus is 0 USD</b>.
+        </p>
+    {% else %}
+        <p>
+            Your adaptation successfully reduced the risk. You get to keep your endowment minus the amount you invested.
+        </p>
+        <p>
+            Therefore, <b>your bonus</b> converted to dollars is
+            {% if participant.first_dec == "Adaptation Option A" %}
+                <b>{{ participant.bonus_a }}</b>
+            {% elif participant.first_dec == "Adaptation Option B" %}
+                <b>{{ participant.bonus_b }}</b>
+            {% else %}
+                <b>{{ participant.bonus_c }}</b>
+            {% endif %}
+            USD. We will transfer this amount using the bonus system within three weeks.
+        </p>
+    {% endif %}
+{% else %}
+    <p>
+        According to the random result of the Urn, <b>you were not hit by an Extreme Weather Event</b>.
+        You get to keep your endowment minus the amount you invested.
+    </p>
+    <p>
+        Therefore, <b>your bonus</b> converted to dollars is
+        {% if participant.first_dec == "Adaptation Option A" %}
+            <b>{{ participant.bonus_a }}</b>
+        {% elif participant.first_dec == "Adaptation Option B" %}
+            <b>{{ participant.bonus_b }}</b>
+        {% else %}
+            <b>{{ participant.bonus_c }}</b>
+        {% endif %}
+        USD. We will transfer this amount using the bonus system within three weeks.
+    </p>
+{% endif %}
+
+{% if participant.first_dec == "Adaptation Option A" %}
+    <p>
+        Given your decision to adapt using Option A, <b>a donation of 0.6 USD will be made to {{ participant.charity }}</b>.
+    </p>
+{% elif participant.first_dec == "Adaptation Option B" %}
+    <p>
+        Given your decision to adapt using Option B, <b>the donation to {{ participant.charity }} will not be made</b>.
+    </p>
+{% else %}
+    <p>
+        Since you decided not to invest in adaptation, <b>a donation of 0.6 USD will still be made to {{ participant.charity }}</b>.
+    </p>
+{% endif %}
+
+<p>
+    Your <b>participation fee of 2.0 USD</b> will be transferred immediately.
+</p>
+
+{{ next_button }}
+
+{{ endblock }}

@@ -14,7 +14,8 @@ USE_POINTS = False
 DEMO_PAGE_INTRO_HTML = ''
 PARTICIPANT_FIELDS = ['consent', 'charity', 'recall', 'reflection',
                       'first_dec', 'use_a', 'use_b', 'use', 'hit',
-                      'bonus', 'bonus_a', 'bonus_b', 'bonus_c']
+                      'bonus', 'bonus_a', 'bonus_b', 'bonus_c',
+                      'event_occurs', 'loss_occurred']
 SESSION_FIELDS = []
 ROOMS = [
     dict(
