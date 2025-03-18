@@ -99,8 +99,8 @@ class RandomQuestionPage(Page):
             elif qtype == 'how_felt':
                 text = values.get('how_felt', '').strip()
                 player.participant.vars['temp_how_felt'] = text
-                if len(text) < 140:
-                    return 'Write at least 140 characters before proceeding.'
+                if len(text) < 70:
+                    return 'Write at least 70 characters before proceeding.'
         return None
 
     @staticmethod
