@@ -1,5 +1,6 @@
 from otree.api import *
 import random
+import json
 
 c = cu
 
@@ -70,7 +71,6 @@ class Player(BasePlayer):
                                    label='Generally speaking, do you usually think of yourself as a Republican, a '
                                          'Democrat, an Independent, or something else?')
 
-    # ✅ Define static choices for reasons
     reasons = models.IntegerField(
         choices=[
             [1, 'To reduce the chance of losing my endowment'],
@@ -89,49 +89,51 @@ class Player(BasePlayer):
         blank=True
     )
 
-    # ✅ Free-text box for "Other"
     other_reason = models.StringField(blank=True, label='')
 
-    @staticmethod
-    def get_shuffled_reasons():
-        reasons_main = [
-            [1, 'To reduce the chance of losing my endowment'],
-            [2, 'To preserve the donation to the charity'],
-            [3, 'To maximize my own payoff and donate to the charity independently'],
-            [4, 'To maximize my own payoff, independent of the donation'],
-            [5, 'A combination of reducing risk and preserving the donation'],
-            [6, 'To avoid the donation from happening'],
-            [7, 'I believed the risk was too low to justify investing'],
-            [8, 'I wanted to minimize my overall investment in the task'],
-            [9, 'I made my decision randomly or without a clear reason']
-        ]
-        random.shuffle(reasons_main)
-        reasons_main.append([10, 'Other (please specify):'])  # ✅ Keep "Other" last
-        return reasons_main
+    # ✅ Define shuffled reasons as a string field with a non-null default
+    shuffled_reasons = models.StringField(blank=True, default='')
 
+    def set_shuffled_reasons(self):
+        if not self.shuffled_reasons:
+            reasons = [
+                [1, 'To reduce the chance of losing my endowment'],
+                [2, 'To preserve the donation to the charity'],
+                [3, 'To maximize my own payoff and donate to the charity independently'],
+                [4, 'To maximize my own payoff, independent of the donation'],
+                [5, 'A combination of reducing risk and preserving the donation'],
+                [6, 'To avoid the donation from happening'],
+                [7, 'I believed the risk was too low to justify investing'],
+                [8, 'I wanted to minimize my overall investment in the task'],
+                [9, 'I made my decision randomly or without a clear reason']
+            ]
+            random.shuffle(reasons)
+            reasons.append([10, 'Other (please specify):'])
+            self.shuffled_reasons = json.dumps(reasons)
 
 class Demographics(Page):
     form_model = 'player'
     form_fields = ['age', 'gender', 'marital_status', 'education',
                    'employment', 'income', 'living', 'family', 'political']
 
+    @staticmethod
+    def before_next_page(player, timeout_happened):
+        player.set_shuffled_reasons()
 
 class Additional(Page):
     form_model = 'player'
     form_fields = ['reasons', 'other_reason']
 
     @staticmethod
-    def error_message(player, values):
-
-        if values['reasons'] is None:
-            return 'Please select a reason before proceeding.'
-
-        if values['reasons'] == 10 and not values['other_reason']:
-            return 'Please specify your reason in the open field.'
+    def vars_for_template(player):
+        return {'shuffled_reasons': json.loads(player.shuffled_reasons),
+                'reasons_val': player.field_maybe_none('reasons')}
 
     @staticmethod
-    def vars_for_template(player):
-        return {'shuffled_reasons': Player.get_shuffled_reasons()}
-
+    def error_message(player, values):
+        if values['reasons'] is None:
+            return 'Please select a reason before proceeding.'
+        if values['reasons'] == 10 and not values['other_reason']:
+            return 'Please specify your reason in the open field.'
 
 page_sequence = [Demographics, Additional]

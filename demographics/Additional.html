@@ -10,13 +10,17 @@
 {% for choice in shuffled_reasons %}
     <div>
         <input type="radio" name="reasons" value="{{ choice.0 }}"
-               {% if player.field_maybe_none('reasons') == choice.0 %}checked{% endif %}>
+               {% if reasons_val == choice.0 %}checked{% endif %}>
         {{ choice.1 }}
     </div>
 {% endfor %}
 
-<!-- ✅ Free-text box for "Other" -->
-<div id="other_reason_container" style="display: none">
+<div id="other_reason_container"
+     {% if reasons_val == 10 %}
+         style="display:block"
+     {% else %}
+         style="display:none"
+     {% endif %}>
     {{ formfield 'other_reason' }}
 </div>
 
