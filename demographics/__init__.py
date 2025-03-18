@@ -131,6 +131,10 @@ class Additional(Page):
 
     @staticmethod
     def error_message(player, values):
+
+        player.reasons = values['reasons']
+        player.other_reason = values['other_reason']
+
         if values['reasons'] is None:
             return 'Please select a reason before proceeding.'
         if values['reasons'] == 10 and not values['other_reason']:
