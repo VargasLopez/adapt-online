@@ -5,8 +5,38 @@
 
 {{ block content }}
 
-{{ formfield 'reasons' }}
+<p>Which of the following best describes why you made the investment decision you chose?</p>
+
+{% for choice in shuffled_reasons %}
+    <div>
+        <input type="radio" name="reasons" value="{{ choice.0 }}"
+               {% if player.field_maybe_none('reasons') == choice.0 %}checked{% endif %}>
+        {{ choice.1 }}
+    </div>
+{% endfor %}
+
+<!-- ✅ Free-text box for "Other" -->
+<div id="other_reason_container" style="display: none">
+    {{ formfield 'other_reason' }}
+</div>
+
+<div style="margin-top: 20px;"></div>
 
 {{ next_button }}
+
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const otherReasonContainer = document.getElementById('other_reason_container');
+        const reasonFields = document.querySelectorAll('input[name="reasons"]');
+
+        function toggleOtherReason() {
+            const selectedValue = [...reasonFields].find(radio => radio.checked)?.value;
+            otherReasonContainer.style.display = selectedValue === '10' ? 'block' : 'none';
+        }
+
+        reasonFields.forEach(field => field.addEventListener('change', toggleOtherReason));
+        toggleOtherReason();
+    });
+</script>
 
 {{ endblock }}

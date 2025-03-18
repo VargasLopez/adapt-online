@@ -32,10 +32,11 @@
         </p>
     {% else %}
         <p>
-            Your adaptation successfully reduced the risk. You get to keep your endowment minus the amount you invested.
+            <b>Your adaptation successfully reduced the risk of losing your endowment</b>.
+            Therefore, you get to keep your endowment minus the amount you invested.
         </p>
         <p>
-            Therefore, <b>your bonus</b> converted to dollars is
+            <b>Your bonus</b> converted to dollars is
             {% if participant.first_dec == "Adaptation Option A" %}
                 <b>{{ participant.bonus_a }}</b>
             {% elif participant.first_dec == "Adaptation Option B" %}
@@ -74,7 +75,7 @@
     </p>
 {% else %}
     <p>
-        Since you decided not to invest in adaptation, <b>a donation of 0.6 USD will still be made to {{ participant.charity }}</b>.
+        Since you decided to do nothing, <b>a donation of 0.6 USD will be made to {{ participant.charity }}</b>.
     </p>
 {% endif %}
 

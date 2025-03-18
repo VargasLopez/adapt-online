@@ -1,8 +1,9 @@
 from otree.api import *
+import random
 
 c = cu
 
-doc = ' Demographic questions '
+doc = 'Demographic questions'
 
 class C(BaseConstants):
     NAME_IN_URL = 'demographics'
@@ -68,22 +69,69 @@ class Player(BasePlayer):
     political = models.StringField(choices=['Republican', 'Democrat', 'Independent', 'Something else'],
                                    label='Generally speaking, do you usually think of yourself as a Republican, a '
                                          'Democrat, an Independent, or something else?')
-    reasons = models.IntegerField(choices=[[1, 'To reduce the chance of losing my endowment'],
-                                          [2, 'To preserve the donation to the charity'],
-                                          [3, 'To maximize my own payoff and donate to the charity independently'],
-                                          [4, 'A combination of reducing risk and preserving the donation'],
-                                          [5, 'I made my decision randomly or without a clear reason']],
-                                 label='Which of the following best describes why you made the investment decision '
-                                       'you chose?',
-                                 widget=widgets.RadioSelect)
+
+    # ✅ Define static choices for reasons
+    reasons = models.IntegerField(
+        choices=[
+            [1, 'To reduce the chance of losing my endowment'],
+            [2, 'To preserve the donation to the charity'],
+            [3, 'To maximize my own payoff and donate to the charity independently'],
+            [4, 'To maximize my own payoff, independent of the donation'],
+            [5, 'A combination of reducing risk and preserving the donation'],
+            [6, 'To avoid the donation from happening'],
+            [7, 'I believed the risk was too low to justify investing'],
+            [8, 'I wanted to minimize my overall investment in the task'],
+            [9, 'I made my decision randomly or without a clear reason'],
+            [10, 'Other (please specify):']
+        ],
+        label='Which of the following best describes why you made the investment decision you chose?',
+        widget=widgets.RadioSelect,
+        blank=True
+    )
+
+    # ✅ Free-text box for "Other"
+    other_reason = models.StringField(blank=True, label='')
+
+    @staticmethod
+    def get_shuffled_reasons():
+        reasons_main = [
+            [1, 'To reduce the chance of losing my endowment'],
+            [2, 'To preserve the donation to the charity'],
+            [3, 'To maximize my own payoff and donate to the charity independently'],
+            [4, 'To maximize my own payoff, independent of the donation'],
+            [5, 'A combination of reducing risk and preserving the donation'],
+            [6, 'To avoid the donation from happening'],
+            [7, 'I believed the risk was too low to justify investing'],
+            [8, 'I wanted to minimize my overall investment in the task'],
+            [9, 'I made my decision randomly or without a clear reason']
+        ]
+        random.shuffle(reasons_main)
+        reasons_main.append([10, 'Other (please specify):'])  # ✅ Keep "Other" last
+        return reasons_main
+
 
 class Demographics(Page):
     form_model = 'player'
     form_fields = ['age', 'gender', 'marital_status', 'education',
                    'employment', 'income', 'living', 'family', 'political']
 
+
 class Additional(Page):
     form_model = 'player'
-    form_fields = ['reasons']
+    form_fields = ['reasons', 'other_reason']
+
+    @staticmethod
+    def error_message(player, values):
+
+        if values['reasons'] is None:
+            return 'Please select a reason before proceeding.'
+
+        if values['reasons'] == 10 and not values['other_reason']:
+            return 'Please specify your reason in the open field.'
+
+    @staticmethod
+    def vars_for_template(player):
+        return {'shuffled_reasons': Player.get_shuffled_reasons()}
+
 
 page_sequence = [Demographics, Additional]
