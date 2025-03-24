@@ -47,20 +47,19 @@
 
 <script>
     $(document).ready(function() {
-        // ✅ PARAMETERS
-        let P0 = 1; // Baseline probability (100% expressed as 1)
+        // PARAMETER
         let L_A = 80; // Max investment for Option A
-        let k_A = 0.02; // Decay rate for Option A
 
-        // ✅ Set up slider
+        // Set up slider
         slider1 = new mgslider("use_a", 1, L_A, 1);
         slider1.print(document.getElementById("sliders_here_A"));
 
         slider1.hook = function(slider, value) {
-            // ✅ Exponential decay function
-            let newProbability = P0 * (1 - (value / L_A)) * Math.exp(-k_A * value);
+            // Linear probability
+            let newProbability = 1.0 - (value / L_A);
+            if (newProbability < 0) { newProbability = 0; }
 
-            // ✅ Convert to percentage and round to two decimals
+            // Convert to percentage and round to two decimals
             newProbability = (newProbability * 100).toFixed(2);
 
             document.getElementById("custom_feedback_A").innerHTML =

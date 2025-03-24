@@ -2,7 +2,6 @@ from otree.api import *
 import math
 
 c = cu
-
 doc = 'Main task'
 
 # PARAMETERS
@@ -34,63 +33,87 @@ class Player(BasePlayer):
     use_a = models.IntegerField(max=C.MAX_A, min=C.MIN_A, blank=True)
     use_b = models.IntegerField(max=C.MAX_B, min=C.MIN_B, blank=True)
     use = models.IntegerField(blank=True)
-    event_occurs = models.BooleanField()  # If the EWE happens (70% chance)
-    loss_occurred = models.BooleanField()  # If the endowment is lost after the event
-    random_weather = models.IntegerField(initial=0)
-    prob = models.FloatField(blank=True)   # Store actual probability faced
-    bonus = models.IntegerField(blank=True)
-    drawn_probability = models.FloatField(blank=True)   # Store drawn random value
-    loss_probability = models.FloatField(blank=True)  # Store calculated loss probability
 
-# ✅ FUNCTIONS
+    event_occurs = models.BooleanField()     # If the EWE happens (70% chance)
+    loss_occurred = models.BooleanField()    # If the endowment is lost after the event
+    random_weather = models.IntegerField(initial=0)
+
+    prob = models.FloatField(blank=True)      # Store actual *percent* or fraction
+    bonus = models.IntegerField(blank=True)
+    drawn_probability = models.FloatField(blank=True)
+    loss_probability = models.FloatField(blank=True)
+
+# FUNCTIONS
 
 def calculate_probability_A(x):
-    P0 = 1  # ✅ Baseline loss probability when hit (100%)
+    """
+    Now a purely linear reduction:
+    loss_probability goes from 1.0 (if x=0) down to 0.0 (if x=80).
+    We'll clamp it at [0,1] just in case.
+    """
     L_A = 80
-    k_A = 0.02
-    return P0 * (1 - x / L_A) * math.exp(-k_A * x)
+    frac = 1.0 - (x / L_A)
+    if frac < 0:
+        frac = 0
+    return frac
 
 def calculate_probability_B(x):
-    P0 = 1  # ✅ Baseline loss probability when hit (100%)
+    """
+    Similarly for Option B,
+    from 1.0 at x=0 down to 0.0 at x=60.
+    """
     L_B = 60
-    k_B = 0.08
-    return P0 * (1 - x / L_B) * math.exp(-k_B * x)
+    frac = 1.0 - (x / L_B)
+    if frac < 0:
+        frac = 0
+    return frac
 
 def set_payoffs(player: Player):
     import random
 
-    # ✅ Step 1: Determine if EWE occurs — fixed 70% chance
+    # 1) 70% chance an extreme weather event occurs
     player.random_weather = random.randint(1, 100000)
-    player.event_occurs = player.random_weather <= 70000  # ✅ 70% probability of event occurring
+    # EWE occurs if random_weather <= 70000
+    player.event_occurs = (player.random_weather <= 70000)
 
-    # ✅ Step 2: Generate use based on decision
+    # 2) Determine investment from choice
     if player.first_dec == "Adaptation Option A":
         player.use = player.use_a
         loss_probability = calculate_probability_A(player.use)
     elif player.first_dec == "Adaptation Option B":
         player.use = player.use_b
         loss_probability = calculate_probability_B(player.use)
-    elif player.first_dec == "Do nothing":
+    else:  # "Do nothing"
         player.use = 0
-        loss_probability = 1  # ✅ If no adaptation, loss probability = 100%
+        loss_probability = 1.0   # 100% chance of total loss if EWE hits
 
-    # ✅ Step 3: Store actual probability faced
-    player.prob = loss_probability * 100
+    # 3) Store the numeric value (0..1) in player.loss_probability
     player.loss_probability = loss_probability
+    player.prob = loss_probability * 100.0  # e.g. store as a % for display
 
-    # ✅ Step 4: Determine outcome based on loss probability
-    player.drawn_probability = random.random()  # ✅ Store drawn value for debugging
-    player.loss_occurred = player.event_occurs and player.drawn_probability < loss_probability
+    # 4) Determine final outcome
+    #   - If the EWE does not occur => no loss => payoff = (100 - use)
+    #   - If the EWE occurs => we draw random() in [0..1].
+    #     If random < loss_probability => total loss => payoff=0
+    #     else => payoff=(100 - use)
+    if player.event_occurs:
+        # second random draw for the actual loss
+        player.drawn_probability = random.random()
+        # If drawn_probability < loss_probability => lose everything
+        player.loss_occurred = (player.drawn_probability < loss_probability)
+    else:
+        player.drawn_probability = 999.0  # no event => no chance of losing
+        player.loss_occurred = False
 
     if player.loss_occurred:
-            player.bonus = 0
+        player.bonus = 0
     else:
-            player.bonus = C.ENDOWMENT - player.use
+        player.bonus = C.ENDOWMENT - player.use
 
-    # ✅ Step 5: Set final payoff
+    # 5) Set final payoff
     player.payoff = player.bonus
 
-    # ✅ Step 6: Save outcome to participant data (without overwriting)
+    # 6) For convenience, store in participant fields
     participant = player.participant
     participant.use = player.use
     participant.event_occurs = player.event_occurs
@@ -99,7 +122,7 @@ def set_payoffs(player: Player):
     participant.payoff = player.payoff
 
 
-# ✅ PAGES
+# PAGES
 
 class First_decision(Page):
     form_model = 'player'
@@ -112,6 +135,7 @@ class First_decision(Page):
 
         if player.first_dec == "Do nothing":
             set_payoffs(player)
+
 
 class OpA(Page):
     form_model = 'player'
@@ -126,7 +150,8 @@ class OpA(Page):
         participant = player.participant
         participant.use_a = player.use_a
         participant.bonus = player.bonus
-        participant.bonus_a = participant.bonus / 100
+        participant.bonus_a = participant.bonus / 100.0
+
 
 class OpB(Page):
     form_model = 'player'
@@ -141,12 +166,10 @@ class OpB(Page):
         participant = player.participant
         participant.use_b = player.use_b
         participant.bonus = player.bonus
-        participant.bonus_b = participant.bonus / 100
+        participant.bonus_b = participant.bonus / 100.0
 
-# ✅ FEEDBACK PAGES
+
 class FeedbackA(Page):
-    form_model = 'player'
-
     @staticmethod
     def is_displayed(player: Player):
         return player.first_dec == "Adaptation Option A"
@@ -157,13 +180,12 @@ class FeedbackA(Page):
             'investment': player.use_a,
             'event_occurs': player.event_occurs,
             'loss_occurred': player.loss_occurred,
-            'probability': round(player.prob, 2),
+            'probability': round(player.prob, 2),  # 0..100
             'bonus': player.bonus
         }
 
-class FeedbackB(Page):
-    form_model = 'player'
 
+class FeedbackB(Page):
     @staticmethod
     def is_displayed(player: Player):
         return player.first_dec == "Adaptation Option B"
@@ -178,15 +200,15 @@ class FeedbackB(Page):
             'bonus': player.bonus
         }
 
+
 class FeedbackC(Page):
-    form_model = 'player'
 
     def before_next_page(player: Player, timeout_happened):
         set_payoffs(player)
         participant = player.participant
         participant.use = player.use
         participant.bonus = player.bonus
-        participant.bonus_c = participant.bonus / 100
+        participant.bonus_c = participant.bonus / 100.0
 
     @staticmethod
     def is_displayed(player: Player):
@@ -197,9 +219,9 @@ class FeedbackC(Page):
         return {
             'event_occurs': player.event_occurs,
             'loss_occurred': player.loss_occurred,
-            'probability': 70,  # ✅ Fixed 70% chance of event occurring
+            'probability': 70,  # 70% chance the event occurs
             'bonus': player.bonus
         }
 
-# ✅ PAGE SEQUENCE
+
 page_sequence = [First_decision, OpA, OpB, FeedbackA, FeedbackB, FeedbackC]

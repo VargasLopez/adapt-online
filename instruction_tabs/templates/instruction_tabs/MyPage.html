@@ -178,7 +178,7 @@
 
         </div>
         
-        <!-- New Example Tab -->
+        <!-- Tab -->
         <div class="tab-pane" id="example" role="tabpane4" aria-labelledby="example-tab">
             <div class="card-header bg-transparent mainheader">
                 <h3>Example</h3>
@@ -200,42 +200,15 @@
                             </tr>
                         </thead>
                         <tbody>
-                            <tr>
-                                <td>0 points</td>
-                                <td>100.00%</td>
-                            </tr>
-                            <tr>
-                                <td>10 points</td>
-                                <td>71.64%</td>
-                            </tr>
-                            <tr>
-                                <td>20 points</td>
-                                <td>50.27%</td>
-                            </tr>
-                            <tr>
-                                <td>30 points</td>
-                                <td>34.30%</td>
-                            </tr>
-                            <tr>
-                                <td>40 points</td>
-                                <td>22.47%</td>
-                            </tr>
-                            <tr>
-                                <td>50 points</td>
-                                <td>13.80%</td>
-                            </tr>
-                            <tr>
-                                <td>60 points</td>
-                                <td>7.53%</td>
-                            </tr>    
-                            <tr>
-                                <td>70 points</td>
-                                <td>3.08%</td>
-                            </tr>
-                            <tr>
-                                <td>80 points</td>
-                                <td>0.00% (fully protected)</td>
-                            </tr>                        
+                            <tr><td>0 points</td><td>100.00%</td></tr>
+                            <tr><td>10 points</td><td>87.50%</td></tr>
+                            <tr><td>20 points</td><td>75.00%</td></tr>
+                            <tr><td>30 points</td><td>62.50%</td></tr>
+                            <tr><td>40 points</td><td>50.00%</td></tr>
+                            <tr><td>50 points</td><td>37.50%</td></tr>
+                            <tr><td>60 points</td><td>25.00%</td></tr>
+                            <tr><td>70 points</td><td>12.50%</td></tr>
+                            <tr><td>80 points</td><td>0.00% (fully protected)</td></tr>
                         </tbody>
                     </table>
                     <ul style="list-style: none; padding-left: 0;">
@@ -244,7 +217,7 @@
                         <li>- Charity donation</li>
                     </ul>
                 </div>
-        
+            
                 <!-- Option B -->
                 <div class="col-md-6">
                     <h5><b>Option B</b></h5>
@@ -256,34 +229,13 @@
                             </tr>
                         </thead>
                         <tbody>
-                            <tr>
-                                <td>0 points</td>
-                                <td>100.00%</td>
-                            </tr>
-                            <tr>
-                                <td>10 points</td>
-                                <td>37.44%</td>
-                            </tr>
-                            <tr>
-                                <td>20 points</td>
-                                <td>13.46%</td>
-                            </tr>
-                            <tr>
-                                <td>30 points</td>
-                                <td>4.54%</td>
-                            </tr>
-                            <tr>
-                                <td>40 points</td>
-                                <td>1.36%</td>
-                            </tr>
-                            <tr>
-                                <td>50 points</td>
-                                <td>0.31%</td>
-                            </tr>
-                            <tr>
-                                <td>60 points</td>
-                                <td>0.00% (fully protected)</td>
-                            </tr>    
+                            <tr><td>0 points</td><td>100.00%</td></tr>
+                            <tr><td>10 points</td><td>83.33%</td></tr>
+                            <tr><td>20 points</td><td>66.67%</td></tr>
+                            <tr><td>30 points</td><td>50.00%</td></tr>
+                            <tr><td>40 points</td><td>33.33%</td></tr>
+                            <tr><td>50 points</td><td>16.67%</td></tr>
+                            <tr><td>60 points</td><td>0.00% (fully protected)</td></tr>
                         </tbody>
                     </table>
                     <ul style="list-style: none; padding-left: 0;">
@@ -293,6 +245,7 @@
                     </ul>
                 </div>
             </div>
+
         
             <button onclick="topFunction()" type="button" class="prevtab btn-primary btn back">Back</button>
             <button type="button" class="nexttab btn-primary btn next">Next</button>
@@ -388,30 +341,39 @@
         
             <script>
                 $(document).ready(function() {
-                    let kA = 0.02; // Decay rate for Option A
-                    let kB = 0.08; // Decay rate for Option B
                     let maxInvestmentA = 80;
                     let maxInvestmentB = 60;
-                    let P0 = 100; // ✅ Baseline loss probability if hit (100%)
-            
+                    
                     // Option A
                     slider1 = new mgslider("TestOpA", 0, maxInvestmentA, 1);
                     slider1.print(document.getElementById("sliders_here1"));
                     slider1.hook = function(slider, value) {
-                        let newProbability = P0 * (1 - (value / maxInvestmentA)) * Math.exp(-kA * value);
+                        // Purely linear approach: from 1.0 at x=0 to 0.0 at x=maxInvestmentA
+                        let newProbability = 1.0 - (value / maxInvestmentA);
+                        if (newProbability < 0) {
+                            newProbability = 0;
+                        }
+                        // Convert fraction to percent
+                        let newProbabilityInPercent = (newProbability * 100).toFixed(2);
                         document.getElementById("custom_feedback1").innerHTML =
                             `<b>Your decision: Invest ` + value + ` points</b> and <b>reduce the chance</b> of 
-                            a loss from 100% <b>to ` + newProbability.toFixed(2) + `%</b>.`;
+                            a loss from 100% <b>to ` + newProbabilityInPercent + `%</b>.`;
                     }
             
                     // Option B
                     slider2 = new mgslider("TestOpB", 0, maxInvestmentB, 1);
                     slider2.print(document.getElementById("sliders_here2"));
                     slider2.hook = function(slider, value) {
-                        let newProbability = P0 * (1 - (value / maxInvestmentB)) * Math.exp(-kB * value);
+                        // Purely linear approach: from 1.0 at x=0 to 0.0 at x=maxInvestmentB
+                        let newProbability = 1.0 - (value / maxInvestmentB);
+                        if (newProbability < 0) {
+                            newProbability = 0;
+                        }
+                        // Convert fraction to percent
+                        let newProbabilityInPercent = (newProbability * 100).toFixed(2);
                         document.getElementById("custom_feedback2").innerHTML =
                             `<b>Your decision: Invest ` + value + ` points</b> and <b>reduce the chance</b> of 
-                            a loss from 100% <b>to ` + newProbability.toFixed(2) + `%.</b>` +
+                            a loss from 100% <b>to ` + newProbabilityInPercent + `%.</b>` +
                             `<p><br>However, with Adaptation Option B, the <b>donation to the charity will not be 
                             realized</b>.</p>`;
                     }

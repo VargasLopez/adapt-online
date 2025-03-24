@@ -4,9 +4,13 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="probabilities correct in main task and in payments">
+    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="how felt set to 70 characters. working.">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/payment_info/Result.html" beforeDir="false" afterPath="$PROJECT_DIR$/payment_info/Result.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/db.sqlite3" beforeDir="false" afterPath="$PROJECT_DIR$/db.sqlite3" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/instruction_tabs/templates/instruction_tabs/MyPage.html" beforeDir="false" afterPath="$PROJECT_DIR$/instruction_tabs/templates/instruction_tabs/MyPage.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_task/OpA.html" beforeDir="false" afterPath="$PROJECT_DIR$/main_task/OpA.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_task/OpB.html" beforeDir="false" afterPath="$PROJECT_DIR$/main_task/OpB.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_task/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/main_task/__init__.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -187,31 +191,11 @@
       <workItem from="1741946519666" duration="5485000" />
       <workItem from="1741952846514" duration="3771000" />
       <workItem from="1742200905933" duration="13310000" />
-      <workItem from="1742284626075" duration="1659000" />
-    </task>
-    <task id="LOCAL-00001" summary="Better treatments">
-      <option name="closed" value="true" />
-      <created>1723715725596</created>
-      <option name="number" value="00001" />
-      <option name="presentableId" value="LOCAL-00001" />
-      <option name="project" value="LOCAL" />
-      <updated>1723715725596</updated>
-    </task>
-    <task id="LOCAL-00002" summary="Treatments, a little better">
-      <option name="closed" value="true" />
-      <created>1723719466900</created>
-      <option name="number" value="00002" />
-      <option name="presentableId" value="LOCAL-00002" />
-      <option name="project" value="LOCAL" />
-      <updated>1723719466900</updated>
-    </task>
-    <task id="LOCAL-00003" summary="Recall activities without deleting if no characters are met at first.">
-      <option name="closed" value="true" />
-      <created>1723720596420</created>
-      <option name="number" value="00003" />
-      <option name="presentableId" value="LOCAL-00003" />
-      <option name="project" value="LOCAL" />
-      <updated>1723720596420</updated>
+      <workItem from="1742284626075" duration="15272000" />
+      <workItem from="1742374093308" duration="600000" />
+      <workItem from="1742393954336" duration="617000" />
+      <workItem from="1742395121048" duration="14000" />
+      <workItem from="1742809039902" duration="3817000" />
     </task>
     <task id="LOCAL-00004" summary="Personal well-being UK, Despair proxy.">
       <option name="closed" value="true" />
@@ -573,7 +557,39 @@
       <option name="project" value="LOCAL" />
       <updated>1742233246589</updated>
     </task>
-    <option name="localTasksCounter" value="49" />
+    <task id="LOCAL-00049" summary="Reasons up, random and working.">
+      <option name="closed" value="true" />
+      <created>1742290772214</created>
+      <option name="number" value="00049" />
+      <option name="presentableId" value="LOCAL-00049" />
+      <option name="project" value="LOCAL" />
+      <updated>1742290772214</updated>
+    </task>
+    <task id="LOCAL-00050" summary="reasons validation working">
+      <option name="closed" value="true" />
+      <created>1742293315693</created>
+      <option name="number" value="00050" />
+      <option name="presentableId" value="LOCAL-00050" />
+      <option name="project" value="LOCAL" />
+      <updated>1742293315694</updated>
+    </task>
+    <task id="LOCAL-00051" summary="reasons validation without erasing working">
+      <option name="closed" value="true" />
+      <created>1742294876457</created>
+      <option name="number" value="00051" />
+      <option name="presentableId" value="LOCAL-00051" />
+      <option name="project" value="LOCAL" />
+      <updated>1742294876457</updated>
+    </task>
+    <task id="LOCAL-00052" summary="how felt set to 70 characters. working.">
+      <option name="closed" value="true" />
+      <created>1742295625207</created>
+      <option name="number" value="00052" />
+      <option name="presentableId" value="LOCAL-00052" />
+      <option name="project" value="LOCAL" />
+      <updated>1742295625207</updated>
+    </task>
+    <option name="localTasksCounter" value="53" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -591,10 +607,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="locations correct and recall with copy/paste disabled." />
-    <MESSAGE value="errors message in EWE solved" />
-    <MESSAGE value="comprehension test question fails track complete" />
-    <MESSAGE value="OpA and OpB with error feedback corrected." />
     <MESSAGE value="VASS before and after correct." />
     <MESSAGE value="STAI and PANAS with reflection" />
     <MESSAGE value="stai and panas in one and randomly appear" />
@@ -616,6 +628,10 @@
     <MESSAGE value="Instructions tab with new setup apparently working." />
     <MESSAGE value="Reasons question after demographics" />
     <MESSAGE value="probabilities correct in main task and in payments" />
-    <option name="LAST_COMMIT_MESSAGE" value="probabilities correct in main task and in payments" />
+    <MESSAGE value="Reasons up, random and working." />
+    <MESSAGE value="reasons validation working" />
+    <MESSAGE value="reasons validation without erasing working" />
+    <MESSAGE value="how felt set to 70 characters. working." />
+    <option name="LAST_COMMIT_MESSAGE" value="how felt set to 70 characters. working." />
   </component>
 </project>
