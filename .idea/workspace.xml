@@ -4,14 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="how felt set to 70 characters. working.">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/db.sqlite3" beforeDir="false" afterPath="$PROJECT_DIR$/db.sqlite3" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/instruction_tabs/templates/instruction_tabs/MyPage.html" beforeDir="false" afterPath="$PROJECT_DIR$/instruction_tabs/templates/instruction_tabs/MyPage.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main_task/OpA.html" beforeDir="false" afterPath="$PROJECT_DIR$/main_task/OpA.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main_task/OpB.html" beforeDir="false" afterPath="$PROJECT_DIR$/main_task/OpB.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main_task/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/main_task/__init__.py" afterDir="false" />
-    </list>
+    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="probabilities simple and working." />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -195,15 +188,7 @@
       <workItem from="1742374093308" duration="600000" />
       <workItem from="1742393954336" duration="617000" />
       <workItem from="1742395121048" duration="14000" />
-      <workItem from="1742809039902" duration="3817000" />
-    </task>
-    <task id="LOCAL-00004" summary="Personal well-being UK, Despair proxy.">
-      <option name="closed" value="true" />
-      <created>1723726741825</created>
-      <option name="number" value="00004" />
-      <option name="presentableId" value="LOCAL-00004" />
-      <option name="project" value="LOCAL" />
-      <updated>1723726741825</updated>
+      <workItem from="1742809039902" duration="4197000" />
     </task>
     <task id="LOCAL-00005" summary="Details.">
       <option name="closed" value="true" />
@@ -589,7 +574,15 @@
       <option name="project" value="LOCAL" />
       <updated>1742295625207</updated>
     </task>
-    <option name="localTasksCounter" value="53" />
+    <task id="LOCAL-00053" summary="probabilities simple and working.">
+      <option name="closed" value="true" />
+      <created>1742813368742</created>
+      <option name="number" value="00053" />
+      <option name="presentableId" value="LOCAL-00053" />
+      <option name="project" value="LOCAL" />
+      <updated>1742813368742</updated>
+    </task>
+    <option name="localTasksCounter" value="54" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -607,7 +600,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="VASS before and after correct." />
     <MESSAGE value="STAI and PANAS with reflection" />
     <MESSAGE value="stai and panas in one and randomly appear" />
     <MESSAGE value="minor" />
@@ -632,6 +624,7 @@
     <MESSAGE value="reasons validation working" />
     <MESSAGE value="reasons validation without erasing working" />
     <MESSAGE value="how felt set to 70 characters. working." />
-    <option name="LAST_COMMIT_MESSAGE" value="how felt set to 70 characters. working." />
+    <MESSAGE value="probabilities simple and working." />
+    <option name="LAST_COMMIT_MESSAGE" value="probabilities simple and working." />
   </component>
 </project>

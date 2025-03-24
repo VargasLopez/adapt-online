@@ -46,11 +46,6 @@ class Player(BasePlayer):
 # FUNCTIONS
 
 def calculate_probability_A(x):
-    """
-    Now a purely linear reduction:
-    loss_probability goes from 1.0 (if x=0) down to 0.0 (if x=80).
-    We'll clamp it at [0,1] just in case.
-    """
     L_A = 80
     frac = 1.0 - (x / L_A)
     if frac < 0:
@@ -58,10 +53,6 @@ def calculate_probability_A(x):
     return frac
 
 def calculate_probability_B(x):
-    """
-    Similarly for Option B,
-    from 1.0 at x=0 down to 0.0 at x=60.
-    """
     L_B = 60
     frac = 1.0 - (x / L_B)
     if frac < 0:
@@ -113,7 +104,7 @@ def set_payoffs(player: Player):
     # 5) Set final payoff
     player.payoff = player.bonus
 
-    # 6) For convenience, store in participant fields
+    # 6) Store in participant fields
     participant = player.participant
     participant.use = player.use
     participant.event_occurs = player.event_occurs
