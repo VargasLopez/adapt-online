@@ -34,7 +34,7 @@ class Player(BasePlayer):
         widget=widgets.RadioSelect
     )
     quiz3 = models.StringField(
-        label='Which investment option is more effective in reducing the risk of losing your endowment?',
+        label='Which investment option is more cost-effective in reducing the risk of losing your endowment?',
         choices=['Adaptation Option A', 'Adaptation Option B'],
         widget=widgets.RadioSelect
     )
