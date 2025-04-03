@@ -4,13 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="comprehension test minor comment">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/comp_test/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/comp_test/__init__.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/db.sqlite3" beforeDir="false" afterPath="$PROJECT_DIR$/db.sqlite3" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/demographics/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/demographics/__init__.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/instruction_tabs/templates/instruction_tabs/MyPage.html" beforeDir="false" afterPath="$PROJECT_DIR$/instruction_tabs/templates/instruction_tabs/MyPage.html" afterDir="false" />
-    </list>
+    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="final changes, working" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -198,15 +192,7 @@
       <workItem from="1742985664018" duration="7000" />
       <workItem from="1743062555745" duration="5252000" />
       <workItem from="1743412603286" duration="82000" />
-      <workItem from="1743663925454" duration="602000" />
-    </task>
-    <task id="LOCAL-00007" summary="git method">
-      <option name="closed" value="true" />
-      <created>1723796489765</created>
-      <option name="number" value="00007" />
-      <option name="presentableId" value="LOCAL-00007" />
-      <option name="project" value="LOCAL" />
-      <updated>1723796489765</updated>
+      <workItem from="1743663925454" duration="1219000" />
     </task>
     <task id="LOCAL-00008" summary="Latest changes 22.08.2024">
       <option name="closed" value="true" />
@@ -592,7 +578,15 @@
       <option name="project" value="LOCAL" />
       <updated>1742817581704</updated>
     </task>
-    <option name="localTasksCounter" value="56" />
+    <task id="LOCAL-00056" summary="final changes, working">
+      <option name="closed" value="true" />
+      <created>1743665341229</created>
+      <option name="number" value="00056" />
+      <option name="presentableId" value="LOCAL-00056" />
+      <option name="project" value="LOCAL" />
+      <updated>1743665341230</updated>
+    </task>
+    <option name="localTasksCounter" value="57" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -610,7 +604,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="minor" />
     <MESSAGE value="attempts vass_after_extra" />
     <MESSAGE value="vass_after_extra working." />
     <MESSAGE value="maybe working with keeping variables order" />
@@ -635,6 +628,7 @@
     <MESSAGE value="probabilities simple and working." />
     <MESSAGE value="examples and instructions working." />
     <MESSAGE value="comprehension test minor comment" />
-    <option name="LAST_COMMIT_MESSAGE" value="comprehension test minor comment" />
+    <MESSAGE value="final changes, working" />
+    <option name="LAST_COMMIT_MESSAGE" value="final changes, working" />
   </component>
 </project>
