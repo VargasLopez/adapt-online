@@ -71,7 +71,7 @@ class Comprehension(Page):
             'quiz1': "Correct your answer: Remember, the maximum points you can invest in Adaptation Option A is 80.",
             'quiz2': "Correct your answer: The correct answer is 60. Adaptation Option B allows you to invest up to "
                      "60 points.",
-            'quiz3': "Correct your answer: Adaptation Option B is the most effective in reducing risk.",
+            'quiz3': "Correct your answer: Adaptation Option B is the most cost-effective in reducing risk.",
             'quiz4': "Correct your answer: Only Adaptation Option B will eliminate the donation to charity.",
             'quiz5': "Correct your answer: You will make two decisions, 1) choosing the adaptation option and "
                      "2) how much to invest."

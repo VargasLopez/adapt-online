@@ -73,14 +73,14 @@ class Player(BasePlayer):
 
     reasons = models.IntegerField(
         choices=[
-            [1, 'To reduce the chance of losing my endowment'],
-            [2, 'To preserve the donation to the charity'],
-            [3, 'To maximize my own payoff and donate to the charity independently'],
-            [4, 'To maximize my own payoff, independent of the donation'],
-            [5, 'A combination of reducing risk and preserving the donation'],
-            [6, 'To avoid the donation from happening'],
-            [7, 'I believed the risk was too low to justify investing'],
-            [8, 'I wanted to minimize my overall investment in the task'],
+            [1, 'I wanted to lower the risk of losing all my points'],
+            [2, 'I wanted the charity to get the donation'],
+            [3, 'I aimed to earn the most points for myself and then donate separately'],
+            [4, 'I wanted to earn as many points as possible for myself, without worrying about the donation'],
+            [5, 'I tried to reduce my risk of loss while still keeping the charity donation'],
+            [6, 'I preferred not to have the donation made'],
+            [7, 'I thought there was little chance of losing, so I did not invest much'],
+            [8, 'I wanted to spend as few points as possible'],
             [9, 'I made my decision randomly or without a clear reason'],
             [10, 'Other (please specify):']
         ],
@@ -97,14 +97,14 @@ class Player(BasePlayer):
     def set_shuffled_reasons(self):
         if not self.shuffled_reasons:
             reasons = [
-                [1, 'To reduce the chance of losing my endowment'],
-                [2, 'To preserve the donation to the charity'],
-                [3, 'To maximize my own payoff and donate to the charity independently'],
-                [4, 'To maximize my own payoff, independent of the donation'],
-                [5, 'A combination of reducing risk and preserving the donation'],
-                [6, 'To avoid the donation from happening'],
-                [7, 'I believed the risk was too low to justify investing'],
-                [8, 'I wanted to minimize my overall investment in the task'],
+                [1, 'I wanted to lower the risk of losing all my points'],
+                [2, 'I wanted the charity to get the donation'],
+                [3, 'I aimed to earn the most points for myself and then donate separately'],
+                [4, 'I wanted to earn as many points as possible for myself, without worrying about the donation'],
+                [5, 'I tried to reduce my risk of loss while still keeping the charity donation'],
+                [6, 'I preferred not to have the donation made'],
+                [7, 'I thought there was little chance of losing, so I did not invest much'],
+                [8, 'I wanted to spend as few points as possible'],
                 [9, 'I made my decision randomly or without a clear reason']
             ]
             random.shuffle(reasons)
