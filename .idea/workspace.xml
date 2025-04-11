@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="final changes, working" />
+    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="final changes, working">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -192,15 +194,8 @@
       <workItem from="1742985664018" duration="7000" />
       <workItem from="1743062555745" duration="5252000" />
       <workItem from="1743412603286" duration="82000" />
-      <workItem from="1743663925454" duration="1219000" />
-    </task>
-    <task id="LOCAL-00008" summary="Latest changes 22.08.2024">
-      <option name="closed" value="true" />
-      <created>1724314599860</created>
-      <option name="number" value="00008" />
-      <option name="presentableId" value="LOCAL-00008" />
-      <option name="project" value="LOCAL" />
-      <updated>1724314599860</updated>
+      <workItem from="1743663925454" duration="2522000" />
+      <workItem from="1744019285593" duration="49000" />
     </task>
     <task id="LOCAL-00009" summary="Latest changes 23.08.2024. With AK comments.">
       <option name="closed" value="true" />
@@ -586,7 +581,15 @@
       <option name="project" value="LOCAL" />
       <updated>1743665341230</updated>
     </task>
-    <option name="localTasksCounter" value="57" />
+    <task id="LOCAL-00057" summary="final changes, working">
+      <option name="closed" value="true" />
+      <created>1743665374531</created>
+      <option name="number" value="00057" />
+      <option name="presentableId" value="LOCAL-00057" />
+      <option name="project" value="LOCAL" />
+      <updated>1743665374531</updated>
+    </task>
+    <option name="localTasksCounter" value="58" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
