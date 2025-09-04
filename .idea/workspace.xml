@@ -4,11 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="completion link">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ewe1/EWEfirst.html" beforeDir="false" afterPath="$PROJECT_DIR$/ewe1/EWEfirst.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/settings.py" afterDir="false" />
-    </list>
+    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="Completion link to google" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -40,24 +36,24 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
-    &quot;Django Server.adapt-online.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.OpenDjangoStructureViewOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;django.template.preview.state&quot;: &quot;SHOW_EDITOR&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/Vargas Lopenz/Desktop/Adrian Vargas López/Research/Charm/adapt-online-final&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "Django Server.adapt-online.executor": "Run",
+    "RunOnceActivity.OpenDjangoStructureViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "django.template.preview.state": "SHOW_EDITOR",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "C:/Users/Vargas Lopenz/Desktop/Adrian Vargas López/Research/Charm/adapt-online-sept25",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\Vargas Lopenz\Desktop\Adrian Vargas López\Research\Charm\adapt-online-feb25\vass_after_extra\template" />
@@ -219,38 +215,7 @@
       <workItem from="1756726790349" duration="524000" />
       <workItem from="1756825091257" duration="683000" />
       <workItem from="1756898647069" duration="1012000" />
-    </task>
-    <task id="LOCAL-00010" summary="Multiple choices. Disable rest.">
-      <option name="closed" value="true" />
-      <created>1724439300903</created>
-      <option name="number" value="00010" />
-      <option name="presentableId" value="LOCAL-00010" />
-      <option name="project" value="LOCAL" />
-      <updated>1724439300903</updated>
-    </task>
-    <task id="LOCAL-00011" summary="Maybe final solution.">
-      <option name="closed" value="true" />
-      <created>1724443240586</created>
-      <option name="number" value="00011" />
-      <option name="presentableId" value="LOCAL-00011" />
-      <option name="project" value="LOCAL" />
-      <updated>1724443240586</updated>
-    </task>
-    <task id="LOCAL-00012" summary="Control condition 2 without reflection. For pilot.">
-      <option name="closed" value="true" />
-      <created>1724674484288</created>
-      <option name="number" value="00012" />
-      <option name="presentableId" value="LOCAL-00012" />
-      <option name="project" value="LOCAL" />
-      <updated>1724674484288</updated>
-    </task>
-    <task id="LOCAL-00013" summary="Final">
-      <option name="closed" value="true" />
-      <created>1724678073009</created>
-      <option name="number" value="00013" />
-      <option name="presentableId" value="LOCAL-00013" />
-      <option name="project" value="LOCAL" />
-      <updated>1724678073009</updated>
+      <workItem from="1756976815381" duration="4428000" />
     </task>
     <task id="LOCAL-00014" summary="Including Arizona.">
       <option name="closed" value="true" />
@@ -612,7 +577,39 @@
       <option name="project" value="LOCAL" />
       <updated>1744366675999</updated>
     </task>
-    <option name="localTasksCounter" value="59" />
+    <task id="LOCAL-00059" summary="1. Replaced the combined STAI/PANAS module with a dedicated STAI app, keeping only anxiety-related questions and a single STAI page in the sequence.&#10;2. Added a COVID-19 experience page after the third ewe, including checkbox logic that disables incompatible options when &quot;affected me&quot; or &quot;not affected&quot; is selected.&#10;3. Removed the control treatment, leaving only week, covid, and ewe conditions and simplifying downstream modules that previously handled control-specific paths.">
+      <option name="closed" value="true" />
+      <created>1756980418168</created>
+      <option name="number" value="00059" />
+      <option name="presentableId" value="LOCAL-00059" />
+      <option name="project" value="LOCAL" />
+      <updated>1756980418168</updated>
+    </task>
+    <task id="LOCAL-00060" summary="Stai init file">
+      <option name="closed" value="true" />
+      <created>1756980609206</created>
+      <option name="number" value="00060" />
+      <option name="presentableId" value="LOCAL-00060" />
+      <option name="project" value="LOCAL" />
+      <updated>1756980609206</updated>
+    </task>
+    <task id="LOCAL-00061" summary="Completion link to google">
+      <option name="closed" value="true" />
+      <created>1756981362366</created>
+      <option name="number" value="00061" />
+      <option name="presentableId" value="LOCAL-00061" />
+      <option name="project" value="LOCAL" />
+      <updated>1756981362367</updated>
+    </task>
+    <task id="LOCAL-00062" summary="Completion link to google">
+      <option name="closed" value="true" />
+      <created>1756981430547</created>
+      <option name="number" value="00062" />
+      <option name="presentableId" value="LOCAL-00062" />
+      <option name="project" value="LOCAL" />
+      <updated>1756981430547</updated>
+    </task>
+    <option name="localTasksCounter" value="63" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -630,9 +627,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="vass_after_extra working." />
-    <MESSAGE value="maybe working with keeping variables order" />
-    <MESSAGE value="panas stai order variable working" />
     <MESSAGE value="final" />
     <MESSAGE value="end link google" />
     <MESSAGE value="name final" />
@@ -655,6 +649,9 @@
     <MESSAGE value="comprehension test minor comment" />
     <MESSAGE value="final changes, working" />
     <MESSAGE value="completion link" />
-    <option name="LAST_COMMIT_MESSAGE" value="completion link" />
+    <MESSAGE value="1. Replaced the combined STAI/PANAS module with a dedicated STAI app, keeping only anxiety-related questions and a single STAI page in the sequence.&#10;2. Added a COVID-19 experience page after the third ewe, including checkbox logic that disables incompatible options when &quot;affected me&quot; or &quot;not affected&quot; is selected.&#10;3. Removed the control treatment, leaving only week, covid, and ewe conditions and simplifying downstream modules that previously handled control-specific paths." />
+    <MESSAGE value="Stai init file" />
+    <MESSAGE value="Completion link to google" />
+    <option name="LAST_COMMIT_MESSAGE" value="Completion link to google" />
   </component>
 </project>
