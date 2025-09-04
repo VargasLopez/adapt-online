@@ -24,9 +24,27 @@ class Player(BasePlayer):
     q19 = make_q('Droughts')
     q20 = make_q('Severe winds or tornadoes')
 
+    covid_me = models.BooleanField(blank=True, initial=False)
+    covid_others = models.BooleanField(blank=True, initial=False)
+    covid_not_affected = models.BooleanField(blank=True, initial=False)
+    covid_dont_know = models.BooleanField(blank=True, initial=False)
+
 # PAGES
 class EWEthird(Page):
     form_model = 'player'
     form_fields = ['q15', 'q16', 'q17', 'q18', 'q19', 'q20']
 
-page_sequence = [EWEthird]
+class CovidExperience(Page):
+    form_model = 'player'
+    form_fields = ['covid_me', 'covid_others', 'covid_not_affected', 'covid_dont_know']
+
+    @staticmethod
+    def error_message(player: Player, values):
+        if not (values['covid_me'] or values['covid_others'] or values['covid_not_affected'] or values['covid_dont_know']):
+            return 'Please choose at least one option before continuing.'
+
+    @staticmethod
+    def vars_for_template(player: Player):
+        return dict(player=player)
+
+page_sequence = [EWEthird, CovidExperience]

@@ -4,8 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="final changes, working">
+    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="completion link">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ewe1/EWEfirst.html" beforeDir="false" afterPath="$PROJECT_DIR$/ewe1/EWEfirst.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/settings.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -46,7 +48,7 @@
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;django.template.preview.state&quot;: &quot;SHOW_EDITOR&quot;,
     &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/Vargas Lopenz/Desktop/Adrian Vargas López/Research/Charm/adapt-online-25&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/Vargas Lopenz/Desktop/Adrian Vargas López/Research/Charm/adapt-online-final&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
@@ -196,14 +198,27 @@
       <workItem from="1743412603286" duration="82000" />
       <workItem from="1743663925454" duration="2522000" />
       <workItem from="1744019285593" duration="49000" />
-    </task>
-    <task id="LOCAL-00009" summary="Latest changes 23.08.2024. With AK comments.">
-      <option name="closed" value="true" />
-      <created>1724437739070</created>
-      <option name="number" value="00009" />
-      <option name="presentableId" value="LOCAL-00009" />
-      <option name="project" value="LOCAL" />
-      <updated>1724437739070</updated>
+      <workItem from="1744365477718" duration="753000" />
+      <workItem from="1744366941419" duration="1211000" />
+      <workItem from="1744393334316" duration="56000" />
+      <workItem from="1744620337970" duration="291000" />
+      <workItem from="1744621763003" duration="65000" />
+      <workItem from="1744622328575" duration="612000" />
+      <workItem from="1744624148335" duration="281000" />
+      <workItem from="1744626476097" duration="606000" />
+      <workItem from="1744629754413" duration="2311000" />
+      <workItem from="1744637837442" duration="191000" />
+      <workItem from="1744646992271" duration="195000" />
+      <workItem from="1745998975533" duration="161000" />
+      <workItem from="1746007692508" duration="232000" />
+      <workItem from="1747910758856" duration="197000" />
+      <workItem from="1749097740786" duration="1374000" />
+      <workItem from="1749111454651" duration="1601000" />
+      <workItem from="1756129301813" duration="779000" />
+      <workItem from="1756718003808" duration="1426000" />
+      <workItem from="1756726790349" duration="524000" />
+      <workItem from="1756825091257" duration="683000" />
+      <workItem from="1756898647069" duration="1012000" />
     </task>
     <task id="LOCAL-00010" summary="Multiple choices. Disable rest.">
       <option name="closed" value="true" />
@@ -589,7 +604,15 @@
       <option name="project" value="LOCAL" />
       <updated>1743665374531</updated>
     </task>
-    <option name="localTasksCounter" value="58" />
+    <task id="LOCAL-00058" summary="completion link">
+      <option name="closed" value="true" />
+      <created>1744366675999</created>
+      <option name="number" value="00058" />
+      <option name="presentableId" value="LOCAL-00058" />
+      <option name="project" value="LOCAL" />
+      <updated>1744366675999</updated>
+    </task>
+    <option name="localTasksCounter" value="59" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -607,7 +630,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="attempts vass_after_extra" />
     <MESSAGE value="vass_after_extra working." />
     <MESSAGE value="maybe working with keeping variables order" />
     <MESSAGE value="panas stai order variable working" />
@@ -632,6 +654,7 @@
     <MESSAGE value="examples and instructions working." />
     <MESSAGE value="comprehension test minor comment" />
     <MESSAGE value="final changes, working" />
-    <option name="LAST_COMMIT_MESSAGE" value="final changes, working" />
+    <MESSAGE value="completion link" />
+    <option name="LAST_COMMIT_MESSAGE" value="completion link" />
   </component>
 </project>
