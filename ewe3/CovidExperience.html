@@ -1,0 +1,88 @@
+{% extends 'global/Page.html' %}
+
+{% block title %}
+<p><b>Part 1</b></p>
+{% endblock %}
+
+{% block content %}
+
+<p><b>Experiences with the COVID-19 pandemic.</b></p>
+
+<p>
+    Please indicate how the pandemic has affected you and/or those around you and <em>select <u>all</u> that apply.</em>
+</p>
+
+<form method="post">
+    <table class="table table-striped">
+        <tr>
+            <th></th>
+            <th>Affected me</th>
+            <th>Affected people I know</th>
+            <th>Not affected</th>
+            <th>Don't know</th>
+        </tr>
+        <tr>
+            <th>COVID-19 pandemic</th>
+            <td>
+                <input type="checkbox" name="covid_me" value="True" class="affected-me" {% if player.covid_me %}checked{% endif %} />
+            </td>
+            <td>
+                <input type="checkbox" name="covid_others" value="True" class="affected-others" {% if player.covid_others %}checked{% endif %} />
+            </td>
+            <td>
+                <input type="checkbox" name="covid_not_affected" value="True" class="not-affected" {% if player.covid_not_affected %}checked{% endif %} />
+            </td>
+            <td>
+                <input type="checkbox" name="covid_dont_know" value="True" class="dont-know" {% if player.covid_dont_know %}checked{% endif %} />
+            </td>
+        </tr>
+    </table>
+
+    {{ next_button }}
+</form>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const row = document.querySelector('table tr + tr');
+        if (row) {
+            const affectedMe = row.querySelector('.affected-me');
+            const affectedOthers = row.querySelector('.affected-others');
+            const notAffected = row.querySelector('.not-affected');
+            const dontKnow = row.querySelector('.dont-know');
+
+            function toggleNeutralOptions() {
+                if (affectedMe.checked || affectedOthers.checked) {
+                    notAffected.checked = false;
+                    dontKnow.checked = false;
+                    notAffected.disabled = true;
+                    dontKnow.disabled = true;
+                } else {
+                    notAffected.disabled = false;
+                    dontKnow.disabled = false;
+                }
+            }
+
+            function toggleAffectedOptions() {
+                if (notAffected.checked || dontKnow.checked) {
+                    affectedMe.checked = false;
+                    affectedOthers.checked = false;
+                    affectedMe.disabled = true;
+                    affectedOthers.disabled = true;
+                } else {
+                    affectedMe.disabled = false;
+                    affectedOthers.disabled = false;
+                }
+            }
+
+            affectedMe.addEventListener('change', toggleNeutralOptions);
+            affectedOthers.addEventListener('change', toggleNeutralOptions);
+            notAffected.addEventListener('change', toggleAffectedOptions);
+            dontKnow.addEventListener('change', toggleAffectedOptions);
+
+            toggleNeutralOptions();
+            toggleAffectedOptions();
+        }
+    });
+</script>
+
+{% endblock %}
