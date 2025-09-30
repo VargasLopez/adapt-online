@@ -5,10 +5,25 @@
 {% endblock %}
 
 {% block content %}
-<p>Please confirm that you are human by typing the word <b>HUMAN</b> in the box below.</p>
-
-{{ formfield 'captcha_response' }}
+<p>Please confirm that you are human by completing the reCAPTCHA challenge below.</p>
+<script src="https://www.google.com/recaptcha/api.js" async defer></script>
+{% if recaptcha_site_key %}
+<div class="g-recaptcha" data-sitekey="{{ recaptcha_site_key }}" data-callback="onCaptchaSuccess" data-expired-callback="onCaptchaExpired"></div>
+{% else %}
+<p><strong>reCAPTCHA is not configured.</strong> Please contact the study administrator.</p>
+{% endif %}
+<input type="hidden" name="captcha_response" id="captcha_response">
 {{ formfield_errors 'captcha_response' }}
 
 {{ next_button }}
+
+<script>
+    function onCaptchaSuccess(token) {
+        document.getElementById('captcha_response').value = token || '';
+    }
+
+    function onCaptchaExpired() {
+        document.getElementById('captcha_response').value = '';
+    }
+</script>
 {% endblock %}

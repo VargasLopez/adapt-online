@@ -1,3 +1,6 @@
+import os
+
+
 SESSION_CONFIG_DEFAULTS = dict(real_world_currency_per_point=0.01, participation_fee=2.0)
 SESSION_CONFIGS = [
     dict(name='online',
@@ -32,3 +35,14 @@ SECRET_KEY = 'secretpassagekeytoaccessexperiment'
 
 # if an app is included in SESSION_CONFIGS, you don't need to list it here
 INSTALLED_APPS = ['otree']
+
+# Google provides public testing credentials for reCAPTCHA v2 so that the widget
+# renders during development without requiring project-specific keys.
+_DEFAULT_RECAPTCHA_SITE_KEY = '6LdU99krAAAAACN4h2y7qbRcv_VjRZStDKnYdkf7'
+_DEFAULT_RECAPTCHA_SECRET_KEY = '6LdU99krAAAAAFEC5E2IQMDjz3dDnqsf2ZBqydSZ'
+
+_env_site_key = os.environ.get('RECAPTCHA_SITE_KEY', '').strip()
+_env_secret_key = os.environ.get('RECAPTCHA_SECRET_KEY', '').strip()
+
+RECAPTCHA_SITE_KEY = _env_site_key or _DEFAULT_RECAPTCHA_SITE_KEY
+RECAPTCHA_SECRET_KEY = _env_secret_key or _DEFAULT_RECAPTCHA_SECRET_KEY
