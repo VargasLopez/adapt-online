@@ -4,7 +4,15 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="Captcha framework included" />
+    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="Captcha framework included">
+      <change afterPath="$PROJECT_DIR$/ewe1_intro/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/db.sqlite3" beforeDir="false" afterPath="$PROJECT_DIR$/db.sqlite3" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ewe1/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/ewe1/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ewe1/howlong.html" beforeDir="false" afterPath="$PROJECT_DIR$/ewe1_intro/howlong.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ewe1/location.html" beforeDir="false" afterPath="$PROJECT_DIR$/ewe1_intro/location.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/settings.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -16,8 +24,8 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Python Script" />
         <option value="HTML File" />
+        <option value="Python Script" />
       </list>
     </option>
   </component>
@@ -222,15 +230,7 @@
       <workItem from="1758628158109" duration="711000" />
       <workItem from="1758883538962" duration="205000" />
       <workItem from="1758885188507" duration="1269000" />
-      <workItem from="1759221139221" duration="2506000" />
-    </task>
-    <task id="LOCAL-00017" summary="Informed consent done">
-      <option name="closed" value="true" />
-      <created>1739440029644</created>
-      <option name="number" value="00017" />
-      <option name="presentableId" value="LOCAL-00017" />
-      <option name="project" value="LOCAL" />
-      <updated>1739440029644</updated>
+      <workItem from="1759221139221" duration="3180000" />
     </task>
     <task id="LOCAL-00018" summary="Project name update">
       <option name="closed" value="true" />
@@ -616,7 +616,15 @@
       <option name="project" value="LOCAL" />
       <updated>1759225075016</updated>
     </task>
-    <option name="localTasksCounter" value="66" />
+    <task id="LOCAL-00066" summary="Captcha framework included">
+      <option name="closed" value="true" />
+      <created>1759225097515</created>
+      <option name="number" value="00066" />
+      <option name="presentableId" value="LOCAL-00066" />
+      <option name="project" value="LOCAL" />
+      <updated>1759225097515</updated>
+    </task>
+    <option name="localTasksCounter" value="67" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
