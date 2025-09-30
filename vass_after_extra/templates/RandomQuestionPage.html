@@ -105,29 +105,6 @@
         });
     </script>
 
-{% elif question_type == "emotional" %}
-
-    <!-- Reflection Frame -->
-    <div style="border: 2px solid #ccc; padding: 15px; margin: 15px 0; background-color: #f9f9f9;">
-        <p><i><b>Your personal experience:</b></i></p>
-        <p style="margin: 0.5cm; font-style: italic;">
-            {{ reflection }}
-        </p>
-    </div>
-
-    <div style="margin-top: 50px;"></div>
-
-    <p>
-        How emotionally charged was it for you to recall this experience?
-    </p>
-    <p style="margin: 0.5cm">
-        0 (not at all emotionally charged) &nbsp;
-        {% for choice in form.emotional %}
-            {{ choice }}
-        {% endfor %}
-        &nbsp; 10 (extremely emotionally charged)
-    </p>
-
 {% elif question_type == "how_felt" %}
 
     <!-- Reflection Frame -->

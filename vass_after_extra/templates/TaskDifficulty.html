@@ -1,0 +1,29 @@
+{% block title %}
+<p><b>Part 2</b></p>
+{% endblock %}
+
+{% block content %}
+<div class="card">
+    <div class="card-body">
+        <p>Please rate how difficult you found the task.</p>
+        <div class="form-group">
+            {{ form.task_difficulty }}
+        </div>
+    </div>
+</div>
+
+<script>
+    (function () {
+        const existingValueRaw = "{{ existingValue|default_if_none:''|escapejs }}";
+        if (existingValueRaw !== '') {
+            const parsedValue = Number(existingValueRaw);
+            const input = document.querySelector('[name="task_difficulty"]');
+            if (input && !Number.isNaN(parsedValue)) {
+                input.value = parsedValue;
+            }
+        }
+    })();
+</script>
+
+{{ next_button }}
+{% endblock %}
