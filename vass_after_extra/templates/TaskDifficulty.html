@@ -1,30 +1,87 @@
-{% load otree static %}
+{{ extends 'global/Page.html' }}
+{{ block title }}
+<p><b>Part 2</b></p>
+{{ endblock }}
 
-{% block title %}
-Task difficulty
-{% endblock %}
+{{ block content }}
 
-{% block content %}
-<div class="card">
+<style>
+    .mgslider-wrapper {
+        border-spacing: 10px;
+    }
+    .mgslider-limit {
+        width: 10%;
+        min-width: 75px;
+        height: 40px;
+        margin: 100px;
+        text-align: center;
+        background: #eee;
+        border: 1px solid #888;
+    }
+    .mgslider-limit, .mgslider-value {
+        font-variant-numeric: tabular-nums;
+    }
+    .mgslider-before {
+        height: 16px;
+        width: 100%;
+        background: #1e5bff;
+    }
+    .mgslider-feedback {
+        -webkit-user-select: none;
+        -ms-user-select: none;
+        user-select: none;
+        display: none;
+    }
+</style>
+
+<div>
     <div class="card-body">
         <p>Please rate how difficult you found the task.</p>
-        <div class="form-group">
-            {{ form.task_difficulty }}
-        </div>
+        <p><i>Click on the blue bar to reveal the slider.</i></p>
+        <div id="task_difficulty_slider"></div>
+        <p style="margin-bottom:0.5cm;"></p>
+        <p id="task_difficulty_feedback"></p>
+
+        {{ formfield_errors "task_difficulty" }}
     </div>
 </div>
 
+<script src="{{ static 'mgslider.js' }}"></script>
 <script>
-    (function () {
+    $(document).ready(function() {
+        const sliderContainer = document.getElementById('task_difficulty_slider');
+        if (!sliderContainer) {
+            return;
+        }
+
+        const slider = new mgslider('task_difficulty', 0, 100, 1);
+        slider.print(sliderContainer);
+
+        slider.hook = function (slider, value) {
+            document.getElementById('task_difficulty_feedback').innerHTML = `<b>Your selected difficulty: ${value}</b>`;
+        };
+
+        const labelContainer = document.createElement('div');
+        labelContainer.style.display = 'flex';
+        labelContainer.style.justifyContent = 'space-between';
+        labelContainer.style.width = '100%';
+        labelContainer.style.marginTop = '5px';
+
+        const leftLabel = document.createElement('span');
+        leftLabel.innerHTML = 'Not difficult at all';
+        const rightLabel = document.createElement('span');
+        rightLabel.innerHTML = 'Extremely difficult';
+
+        labelContainer.appendChild(leftLabel);
+        labelContainer.appendChild(rightLabel);
+        sliderContainer.appendChild(labelContainer);
         const existingValue = {{ existingValueJs }};
         if (existingValue !== null) {
-            const input = document.querySelector('[name="task_difficulty"]');
-            if (input) {
-                input.value = existingValue;
-            }
+            slider.set(existingValue);
         }
-    })();
+    });
 </script>
 
 {{ next_button }}
-{% endblock %}
+
+{{ endblock }}
