@@ -4,12 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="Stai-6 after location and howlong, before EWE1">
-      <change afterPath="$PROJECT_DIR$/vass_after_extra/templates/TaskDifficulty.html" afterDir="false" />
+    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="task difficulty question not working">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/db.sqlite3" beforeDir="false" afterPath="$PROJECT_DIR$/db.sqlite3" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/vass_after_extra/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/vass_after_extra/__init__.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/vass_after_extra/templates/RandomQuestionPage.html" beforeDir="false" afterPath="$PROJECT_DIR$/vass_after_extra/templates/RandomQuestionPage.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/vass_after_extra/templates/TaskDifficulty.html" beforeDir="false" afterPath="$PROJECT_DIR$/vass_after_extra/templates/TaskDifficulty.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -229,15 +228,7 @@
       <workItem from="1758628158109" duration="711000" />
       <workItem from="1758883538962" duration="205000" />
       <workItem from="1758885188507" duration="1269000" />
-      <workItem from="1759221139221" duration="6941000" />
-    </task>
-    <task id="LOCAL-00020" summary="vass_before correct (maybe)">
-      <option name="closed" value="true" />
-      <created>1740432445964</created>
-      <option name="number" value="00020" />
-      <option name="presentableId" value="LOCAL-00020" />
-      <option name="project" value="LOCAL" />
-      <updated>1740432445964</updated>
+      <workItem from="1759221139221" duration="7561000" />
     </task>
     <task id="LOCAL-00021" summary="location first">
       <option name="closed" value="true" />
@@ -623,7 +614,15 @@
       <option name="project" value="LOCAL" />
       <updated>1759226522844</updated>
     </task>
-    <option name="localTasksCounter" value="69" />
+    <task id="LOCAL-00069" summary="task difficulty question not working">
+      <option name="closed" value="true" />
+      <created>1759229840507</created>
+      <option name="number" value="00069" />
+      <option name="presentableId" value="LOCAL-00069" />
+      <option name="project" value="LOCAL" />
+      <updated>1759229840507</updated>
+    </task>
+    <option name="localTasksCounter" value="70" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -641,7 +640,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="changes review AK" />
     <MESSAGE value="mistakes do nothing final page feedback corrected" />
     <MESSAGE value="last points" />
     <MESSAGE value="how long the person has lived in that county" />
@@ -666,6 +664,7 @@
     <MESSAGE value="Captcha framework included" />
     <MESSAGE value="Location and how long before EWEs" />
     <MESSAGE value="Stai-6 after location and howlong, before EWE1" />
-    <option name="LAST_COMMIT_MESSAGE" value="Stai-6 after location and howlong, before EWE1" />
+    <MESSAGE value="task difficulty question not working" />
+    <option name="LAST_COMMIT_MESSAGE" value="task difficulty question not working" />
   </component>
 </project>

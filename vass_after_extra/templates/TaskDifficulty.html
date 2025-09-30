@@ -1,5 +1,7 @@
+{% load otree static %}
+
 {% block title %}
-<p><b>Part 2</b></p>
+Task difficulty
 {% endblock %}
 
 {% block content %}
@@ -14,12 +16,11 @@
 
 <script>
     (function () {
-        const existingValueRaw = "{{ existingValue|default_if_none:''|escapejs }}";
-        if (existingValueRaw !== '') {
-            const parsedValue = Number(existingValueRaw);
+        const existingValue = {{ existingValueJs }};
+        if (existingValue !== null) {
             const input = document.querySelector('[name="task_difficulty"]');
-            if (input && !Number.isNaN(parsedValue)) {
-                input.value = parsedValue;
+            if (input) {
+                input.value = existingValue;
             }
         }
     })();

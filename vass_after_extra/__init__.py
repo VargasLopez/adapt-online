@@ -28,7 +28,7 @@ class Player(BasePlayer):
     how_felt = models.LongStringField(blank=True)
     # New field to store the order the participant actually saw.
     seen_order = models.StringField(blank=True, default='')
-    task_difficulty = models.IntegerField(min=0, max=100, blank=True)
+    task_difficulty = models.IntegerField(blank=True)
 
 class RandomQuestionPage(Page):
     form_model = 'player'
@@ -110,8 +110,10 @@ class TaskDifficulty(Page):
 
     @staticmethod
     def vars_for_template(player: Player):
+        existing_value = player.field_maybe_none('task_difficulty')
         return {
-            'existing_value': player.field_maybe_none('task_difficulty')
+            'existingValue': existing_value,
+            'existingValueJs': 'null' if existing_value is None else json.dumps(existing_value),
         }
 
 
