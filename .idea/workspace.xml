@@ -4,11 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="Rename project">
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/db.sqlite3" beforeDir="false" afterPath="$PROJECT_DIR$/db.sqlite3" afterDir="false" />
-    </list>
+    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="Captcha framework included" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -226,15 +222,7 @@
       <workItem from="1758628158109" duration="711000" />
       <workItem from="1758883538962" duration="205000" />
       <workItem from="1758885188507" duration="1269000" />
-      <workItem from="1759221139221" duration="2099000" />
-    </task>
-    <task id="LOCAL-00016" summary="Cleaning">
-      <option name="closed" value="true" />
-      <created>1739439381127</created>
-      <option name="number" value="00016" />
-      <option name="presentableId" value="LOCAL-00016" />
-      <option name="project" value="LOCAL" />
-      <updated>1739439381127</updated>
+      <workItem from="1759221139221" duration="2506000" />
     </task>
     <task id="LOCAL-00017" summary="Informed consent done">
       <option name="closed" value="true" />
@@ -620,7 +608,15 @@
       <option name="project" value="LOCAL" />
       <updated>1756981725945</updated>
     </task>
-    <option name="localTasksCounter" value="65" />
+    <task id="LOCAL-00065" summary="Captcha framework included">
+      <option name="closed" value="true" />
+      <created>1759225075016</created>
+      <option name="number" value="00065" />
+      <option name="presentableId" value="LOCAL-00065" />
+      <option name="project" value="LOCAL" />
+      <updated>1759225075016</updated>
+    </task>
+    <option name="localTasksCounter" value="66" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -638,7 +634,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="end link google" />
     <MESSAGE value="name final" />
     <MESSAGE value="update requirements for database" />
     <MESSAGE value="changes review AK" />
@@ -663,6 +658,7 @@
     <MESSAGE value="Stai init file" />
     <MESSAGE value="Completion link to google" />
     <MESSAGE value="Rename project" />
-    <option name="LAST_COMMIT_MESSAGE" value="Rename project" />
+    <MESSAGE value="Captcha framework included" />
+    <option name="LAST_COMMIT_MESSAGE" value="Captcha framework included" />
   </component>
 </project>
