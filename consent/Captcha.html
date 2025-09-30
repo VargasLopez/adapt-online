@@ -1,0 +1,14 @@
+{% extends 'global/Page.html' %}
+
+{% block title %}
+<p><b>Verification</b></p>
+{% endblock %}
+
+{% block content %}
+<p>Please confirm that you are human by typing the word <b>HUMAN</b> in the box below.</p>
+
+{{ formfield 'captcha_response' }}
+{{ formfield_errors 'captcha_response' }}
+
+{{ next_button }}
+{% endblock %}

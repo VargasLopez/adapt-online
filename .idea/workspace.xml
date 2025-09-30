@@ -4,7 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="Completion link to google" />
+    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="Rename project">
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/db.sqlite3" beforeDir="false" afterPath="$PROJECT_DIR$/db.sqlite3" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -36,24 +40,24 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "DefaultHtmlFileTemplate": "HTML File",
-    "Django Server.adapt-online.executor": "Run",
-    "RunOnceActivity.OpenDjangoStructureViewOnStart": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "django.template.preview.state": "SHOW_EDITOR",
-    "git-widget-placeholder": "master",
-    "last_opened_file_path": "C:/Users/Vargas Lopenz/Desktop/Adrian Vargas López/Research/Charm/adapt-online-sept25",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;Django Server.adapt-online.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.OpenDjangoStructureViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;django.template.preview.state&quot;: &quot;SHOW_EDITOR&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/Vargas Lopenz/Desktop/Adrian Vargas López/Research/Charm/adapt-online-sept25&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\Vargas Lopenz\Desktop\Adrian Vargas López\Research\Charm\adapt-online-feb25\vass_after_extra\template" />
@@ -64,7 +68,7 @@
   </component>
   <component name="RunManager">
     <configuration name="adapt-online" type="Python.DjangoServer" factoryName="Django server">
-      <module name="adapt-online-feb25" />
+      <module name="adapt-online" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
       <option name="PARENT_ENVS" value="true" />
@@ -215,23 +219,14 @@
       <workItem from="1756726790349" duration="524000" />
       <workItem from="1756825091257" duration="683000" />
       <workItem from="1756898647069" duration="1012000" />
-      <workItem from="1756976815381" duration="4428000" />
-    </task>
-    <task id="LOCAL-00014" summary="Including Arizona.">
-      <option name="closed" value="true" />
-      <created>1724699923544</created>
-      <option name="number" value="00014" />
-      <option name="presentableId" value="LOCAL-00014" />
-      <option name="project" value="LOCAL" />
-      <updated>1724699923544</updated>
-    </task>
-    <task id="LOCAL-00015" summary="Including Arizona.">
-      <option name="closed" value="true" />
-      <created>1739438576718</created>
-      <option name="number" value="00015" />
-      <option name="presentableId" value="LOCAL-00015" />
-      <option name="project" value="LOCAL" />
-      <updated>1739438576718</updated>
+      <workItem from="1756976815381" duration="6600000" />
+      <workItem from="1757070040566" duration="374000" />
+      <workItem from="1757070453274" duration="1453000" />
+      <workItem from="1758099498752" duration="654000" />
+      <workItem from="1758628158109" duration="711000" />
+      <workItem from="1758883538962" duration="205000" />
+      <workItem from="1758885188507" duration="1269000" />
+      <workItem from="1759221139221" duration="2099000" />
     </task>
     <task id="LOCAL-00016" summary="Cleaning">
       <option name="closed" value="true" />
@@ -609,7 +604,23 @@
       <option name="project" value="LOCAL" />
       <updated>1756981430547</updated>
     </task>
-    <option name="localTasksCounter" value="63" />
+    <task id="LOCAL-00063" summary="Rename project">
+      <option name="closed" value="true" />
+      <created>1756981528614</created>
+      <option name="number" value="00063" />
+      <option name="presentableId" value="LOCAL-00063" />
+      <option name="project" value="LOCAL" />
+      <updated>1756981528614</updated>
+    </task>
+    <task id="LOCAL-00064" summary="Rename project">
+      <option name="closed" value="true" />
+      <created>1756981725944</created>
+      <option name="number" value="00064" />
+      <option name="presentableId" value="LOCAL-00064" />
+      <option name="project" value="LOCAL" />
+      <updated>1756981725945</updated>
+    </task>
+    <option name="localTasksCounter" value="65" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -627,7 +638,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="final" />
     <MESSAGE value="end link google" />
     <MESSAGE value="name final" />
     <MESSAGE value="update requirements for database" />
@@ -652,6 +662,7 @@
     <MESSAGE value="1. Replaced the combined STAI/PANAS module with a dedicated STAI app, keeping only anxiety-related questions and a single STAI page in the sequence.&#10;2. Added a COVID-19 experience page after the third ewe, including checkbox logic that disables incompatible options when &quot;affected me&quot; or &quot;not affected&quot; is selected.&#10;3. Removed the control treatment, leaving only week, covid, and ewe conditions and simplifying downstream modules that previously handled control-specific paths." />
     <MESSAGE value="Stai init file" />
     <MESSAGE value="Completion link to google" />
-    <option name="LAST_COMMIT_MESSAGE" value="Completion link to google" />
+    <MESSAGE value="Rename project" />
+    <option name="LAST_COMMIT_MESSAGE" value="Rename project" />
   </component>
 </project>

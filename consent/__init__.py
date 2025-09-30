@@ -22,6 +22,7 @@ class Player(BasePlayer):
                                         'eligibility criteria (i.e., you are 18 years or older, a US resident, '
                                         'and fluent in English), and agree to the outlined payment conditions. ')
     is_mobile = models.BooleanField()
+    captcha_response = models.StringField(blank=True, label='Type HUMAN to confirm you are not a robot')
 
 class Informed_Consent(Page):
     form_model = 'player'
@@ -46,4 +47,19 @@ class No_Consent(Page):
         if player.consent:
             return upcoming_apps[-1]
 
-page_sequence = [Informed_Consent, No_Consent]
+class Captcha(Page):
+    form_model = 'player'
+    form_fields = ['captcha_response']
+
+    @staticmethod
+    def is_displayed(player: Player):
+        return bool(player.consent)
+
+    @staticmethod
+    def error_message(player: Player, values):
+        answer = (values.get('captcha_response') or '').strip().lower()
+        if answer != 'human':
+            return "Please type the word <b>HUMAN</b> to confirm you are not a robot."
+
+
+page_sequence = [Informed_Consent, Captcha, No_Consent]
