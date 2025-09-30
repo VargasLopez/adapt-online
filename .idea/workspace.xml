@@ -4,12 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="task difficulty question logic working, no slider">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/db.sqlite3" beforeDir="false" afterPath="$PROJECT_DIR$/db.sqlite3" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/vass_after_extra/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/vass_after_extra/__init__.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/vass_after_extra/templates/TaskDifficulty.html" beforeDir="false" afterPath="$PROJECT_DIR$/vass_after_extra/templates/TaskDifficulty.html" afterDir="false" />
-    </list>
+    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="task difficulty with slider and working" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -228,15 +223,7 @@
       <workItem from="1758628158109" duration="711000" />
       <workItem from="1758883538962" duration="205000" />
       <workItem from="1758885188507" duration="1269000" />
-      <workItem from="1759221139221" duration="9987000" />
-    </task>
-    <task id="LOCAL-00022" summary="charity ok, but need to double-check with Ak">
-      <option name="closed" value="true" />
-      <created>1740485604330</created>
-      <option name="number" value="00022" />
-      <option name="presentableId" value="LOCAL-00022" />
-      <option name="project" value="LOCAL" />
-      <updated>1740485604330</updated>
+      <workItem from="1759221139221" duration="10291000" />
     </task>
     <task id="LOCAL-00023" summary="locations clear">
       <option name="closed" value="true" />
@@ -622,7 +609,15 @@
       <option name="project" value="LOCAL" />
       <updated>1759230377033</updated>
     </task>
-    <option name="localTasksCounter" value="71" />
+    <task id="LOCAL-00071" summary="task difficulty with slider and working">
+      <option name="closed" value="true" />
+      <created>1759232949170</created>
+      <option name="number" value="00071" />
+      <option name="presentableId" value="LOCAL-00071" />
+      <option name="project" value="LOCAL" />
+      <updated>1759232949170</updated>
+    </task>
+    <option name="localTasksCounter" value="72" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -640,7 +635,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="last points" />
     <MESSAGE value="how long the person has lived in that county" />
     <MESSAGE value="how long, working" />
     <MESSAGE value="Open questions with 140 characters and not eliminating information. Working." />
@@ -665,6 +659,7 @@
     <MESSAGE value="Stai-6 after location and howlong, before EWE1" />
     <MESSAGE value="task difficulty question not working" />
     <MESSAGE value="task difficulty question logic working, no slider" />
-    <option name="LAST_COMMIT_MESSAGE" value="task difficulty question logic working, no slider" />
+    <MESSAGE value="task difficulty with slider and working" />
+    <option name="LAST_COMMIT_MESSAGE" value="task difficulty with slider and working" />
   </component>
 </project>
