@@ -4,14 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="Captcha framework included">
-      <change afterPath="$PROJECT_DIR$/ewe1_intro/__init__.py" afterDir="false" />
+    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="Location and how long before EWEs">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/db.sqlite3" beforeDir="false" afterPath="$PROJECT_DIR$/db.sqlite3" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ewe1/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/ewe1/__init__.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ewe1/howlong.html" beforeDir="false" afterPath="$PROJECT_DIR$/ewe1_intro/howlong.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ewe1/location.html" beforeDir="false" afterPath="$PROJECT_DIR$/ewe1_intro/location.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/settings.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/stai/Stai.html" beforeDir="false" afterPath="$PROJECT_DIR$/stai/Stai.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/stai/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/stai/__init__.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -64,6 +61,7 @@
 }</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Vargas Lopenz\Desktop\Adrian Vargas López\Research\Charm\adapt-online-sept25\ewe1_intro" />
       <recent name="C:\Users\Vargas Lopenz\Desktop\Adrian Vargas López\Research\Charm\adapt-online-feb25\vass_after_extra\template" />
       <recent name="C:\Users\Vargas Lopenz\Desktop\Adrian Vargas López\Research\Charm\adapt-online-feb25\vass_before" />
       <recent name="C:\Users\Vargas Lopenz\Desktop\Adrian Vargas López\Research\Charm\adapt-online-feb25" />
@@ -230,15 +228,7 @@
       <workItem from="1758628158109" duration="711000" />
       <workItem from="1758883538962" duration="205000" />
       <workItem from="1758885188507" duration="1269000" />
-      <workItem from="1759221139221" duration="3180000" />
-    </task>
-    <task id="LOCAL-00018" summary="Project name update">
-      <option name="closed" value="true" />
-      <created>1739440116024</created>
-      <option name="number" value="00018" />
-      <option name="presentableId" value="LOCAL-00018" />
-      <option name="project" value="LOCAL" />
-      <updated>1739440116024</updated>
+      <workItem from="1759221139221" duration="3850000" />
     </task>
     <task id="LOCAL-00019" summary="All the way up to the comprehension test">
       <option name="closed" value="true" />
@@ -624,7 +614,15 @@
       <option name="project" value="LOCAL" />
       <updated>1759225097515</updated>
     </task>
-    <option name="localTasksCounter" value="67" />
+    <task id="LOCAL-00067" summary="Location and how long before EWEs">
+      <option name="closed" value="true" />
+      <created>1759225856349</created>
+      <option name="number" value="00067" />
+      <option name="presentableId" value="LOCAL-00067" />
+      <option name="project" value="LOCAL" />
+      <updated>1759225856349</updated>
+    </task>
+    <option name="localTasksCounter" value="68" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -642,7 +640,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="name final" />
     <MESSAGE value="update requirements for database" />
     <MESSAGE value="changes review AK" />
     <MESSAGE value="mistakes do nothing final page feedback corrected" />
@@ -667,6 +664,7 @@
     <MESSAGE value="Completion link to google" />
     <MESSAGE value="Rename project" />
     <MESSAGE value="Captcha framework included" />
-    <option name="LAST_COMMIT_MESSAGE" value="Captcha framework included" />
+    <MESSAGE value="Location and how long before EWEs" />
+    <option name="LAST_COMMIT_MESSAGE" value="Location and how long before EWEs" />
   </component>
 </project>
