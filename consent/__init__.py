@@ -52,6 +52,8 @@ class Player(BasePlayer):
                                         'and fluent in English), and agree to the outlined payment conditions. ')
     is_mobile = models.BooleanField()
     captcha_response = models.StringField(blank=True, label='reCAPTCHA response token')
+    captcha_verified = models.BooleanField(initial=False)
+    captcha_verification_data = models.LongStringField(blank=True)
 
 
 def _get_recaptcha_setting(primary_attr: str, default_attr: str) -> str:
@@ -121,16 +123,22 @@ class Captcha(Page):
     def error_message(player: Player, values):
         token = (values.get('captcha_response') or '').strip()
         if not token:
+            player.captcha_verified = False
+            player.captcha_verification_data = ''
             return "Please complete the reCAPTCHA verification."
 
         site_key = _get_recaptcha_setting('RECAPTCHA_SITE_KEY', '_DEFAULT_RECAPTCHA_SITE_KEY')
 
         if not site_key:
+            player.captcha_verified = False
+            player.captcha_verification_data = ''
             return "reCAPTCHA verification is not configured."
 
         secret_key = _get_recaptcha_setting('RECAPTCHA_SECRET_KEY', '_DEFAULT_RECAPTCHA_SECRET_KEY')
 
         if not secret_key:
+            player.captcha_verified = False
+            player.captcha_verification_data = ''
             return "reCAPTCHA verification is not configured."
 
         payload = urllib_parse.urlencode({
@@ -144,10 +152,16 @@ class Captcha(Page):
             with urllib_request.urlopen(request, timeout=10) as response:
                 verification = json.loads(response.read().decode())
         except Exception:
+            player.captcha_verified = False
+            player.captcha_verification_data = ''
             return "Unable to verify reCAPTCHA. Please try again."
 
+        player.captcha_verification_data = json.dumps(verification)
         if not verification.get('success'):
+            player.captcha_verified = False
             return "reCAPTCHA verification failed. Please try again."
+
+        player.captcha_verified = True
 
 
 page_sequence = [Informed_Consent, Captcha, No_Consent]
