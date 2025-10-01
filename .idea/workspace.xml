@@ -4,12 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="covid details">
+    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="captcha working and in production">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/consent/Captcha.html" beforeDir="false" afterPath="$PROJECT_DIR$/consent/Captcha.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/consent/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/consent/__init__.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/db.sqlite3" beforeDir="false" afterPath="$PROJECT_DIR$/db.sqlite3" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/settings.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -229,15 +225,8 @@
       <workItem from="1758628158109" duration="711000" />
       <workItem from="1758883538962" duration="205000" />
       <workItem from="1758885188507" duration="1269000" />
-      <workItem from="1759221139221" duration="17290000" />
-    </task>
-    <task id="LOCAL-00024" summary="locations correct and recall with copy/paste disabled.">
-      <option name="closed" value="true" />
-      <created>1740489430937</created>
-      <option name="number" value="00024" />
-      <option name="presentableId" value="LOCAL-00024" />
-      <option name="project" value="LOCAL" />
-      <updated>1740489430937</updated>
+      <workItem from="1759221139221" duration="17725000" />
+      <workItem from="1759302855398" duration="749000" />
     </task>
     <task id="LOCAL-00025" summary="errors message in EWE solved">
       <option name="closed" value="true" />
@@ -623,7 +612,15 @@
       <option name="project" value="LOCAL" />
       <updated>1759233427710</updated>
     </task>
-    <option name="localTasksCounter" value="73" />
+    <task id="LOCAL-00073" summary="captcha working and in production">
+      <option name="closed" value="true" />
+      <created>1759242039383</created>
+      <option name="number" value="00073" />
+      <option name="presentableId" value="LOCAL-00073" />
+      <option name="project" value="LOCAL" />
+      <updated>1759242039383</updated>
+    </task>
+    <option name="localTasksCounter" value="74" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -641,7 +638,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="how long, working" />
     <MESSAGE value="Open questions with 140 characters and not eliminating information. Working." />
     <MESSAGE value="Instructions tab with new setup apparently working." />
     <MESSAGE value="Reasons question after demographics" />
@@ -666,6 +662,7 @@
     <MESSAGE value="task difficulty question logic working, no slider" />
     <MESSAGE value="task difficulty with slider and working" />
     <MESSAGE value="covid details" />
-    <option name="LAST_COMMIT_MESSAGE" value="covid details" />
+    <MESSAGE value="captcha working and in production" />
+    <option name="LAST_COMMIT_MESSAGE" value="captcha working and in production" />
   </component>
 </project>
