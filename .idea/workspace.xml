@@ -4,10 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="captcha makeup details">
+    <list default="true" id="da0cf043-8959-4b43-8534-79bd3ed18f78" name="Changes" comment="captcha local verification and working">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/consent/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/consent/__init__.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/db.sqlite3" beforeDir="false" afterPath="$PROJECT_DIR$/db.sqlite3" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/stai/Stai.html" beforeDir="false" afterPath="$PROJECT_DIR$/stai/Stai.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -228,15 +227,9 @@
       <workItem from="1758883538962" duration="205000" />
       <workItem from="1758885188507" duration="1269000" />
       <workItem from="1759221139221" duration="17725000" />
-      <workItem from="1759302855398" duration="2340000" />
-    </task>
-    <task id="LOCAL-00026" summary="comprehension test question fails track complete">
-      <option name="closed" value="true" />
-      <created>1740567546428</created>
-      <option name="number" value="00026" />
-      <option name="presentableId" value="LOCAL-00026" />
-      <option name="project" value="LOCAL" />
-      <updated>1740567546428</updated>
+      <workItem from="1759302855398" duration="2761000" />
+      <workItem from="1759317515024" duration="46000" />
+      <workItem from="1759406314240" duration="1960000" />
     </task>
     <task id="LOCAL-00027" summary="OpA and OpB with error feedback corrected.">
       <option name="closed" value="true" />
@@ -622,7 +615,15 @@
       <option name="project" value="LOCAL" />
       <updated>1759304247623</updated>
     </task>
-    <option name="localTasksCounter" value="75" />
+    <task id="LOCAL-00075" summary="captcha local verification and working">
+      <option name="closed" value="true" />
+      <created>1759306164546</created>
+      <option name="number" value="00075" />
+      <option name="presentableId" value="LOCAL-00075" />
+      <option name="project" value="LOCAL" />
+      <updated>1759306164546</updated>
+    </task>
+    <option name="localTasksCounter" value="76" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -640,7 +641,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Instructions tab with new setup apparently working." />
     <MESSAGE value="Reasons question after demographics" />
     <MESSAGE value="probabilities correct in main task and in payments" />
     <MESSAGE value="Reasons up, random and working." />
@@ -665,6 +665,7 @@
     <MESSAGE value="covid details" />
     <MESSAGE value="captcha working and in production" />
     <MESSAGE value="captcha makeup details" />
-    <option name="LAST_COMMIT_MESSAGE" value="captcha makeup details" />
+    <MESSAGE value="captcha local verification and working" />
+    <option name="LAST_COMMIT_MESSAGE" value="captcha local verification and working" />
   </component>
 </project>
