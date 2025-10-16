@@ -136,6 +136,12 @@ class OpA(Page):
     def is_displayed(player: Player):
         return player.first_dec == "Adaptation Option A"
 
+    @staticmethod
+    def error_message(player: Player, values):
+        use_a = values.get('use_a')
+        if use_a in (None, ''):
+            return "Please choose how many points to invest in Option A before continuing."
+
     def before_next_page(player: Player, timeout_happened):
         set_payoffs(player)
         participant = player.participant
@@ -151,6 +157,12 @@ class OpB(Page):
     @staticmethod
     def is_displayed(player: Player):
         return player.first_dec == "Adaptation Option B"
+
+    @staticmethod
+    def error_message(player: Player, values):
+        use_b = values.get('use_b')
+        if use_b in (None, ''):
+            return "Please choose how many points to invest in Option B before continuing."
 
     def before_next_page(player: Player, timeout_happened):
         set_payoffs(player)
